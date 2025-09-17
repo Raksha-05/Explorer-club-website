@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>electroyodha.com</title>
+    <style>
+        .mainHeader {
+            color: rgb(0, 0, 0);
+            text-align: center;
+            padding: 10px;
+            font-size: 30px;
+            font-family: 'Times New Roman', Times, serif;
+            font-weight: bolder;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            position: relative;
+        }
+ 
+        .bodyAccessButtons {
+            border: none;
+            font-weight: bold;
+            width: 150px;
+            height: 40px;
+            cursor: pointer;
+            font-family: 'Times New Roman', Times, serif;
+        }
+ 
+        .bodyAccessButtons:hover {
+            background-color: #a9a9a9c8;
+        }
+ 
+        .bodyAccessButtons:active {
+            box-shadow: 1px #666;
+            transform: translateY(2px);
+        }
+ 
+        .search-container {
+            position: absolute;
+            top: 30px;
+            right: 30px;
+            display: flex;
+            align-items: center;
+        }
+ 
+        .search-icon {
+            cursor: pointer;
+            width: 30px;
+            height: 30px;
+            border: none;
+            background: none;
+            padding: 0;
+            margin-left: 5px;
+        }
+ 
+        .search-input {
+            display: none;
+            padding: 10px;
+            font-size: 16px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            margin-left: 5px;
+        }
+ 
+        .search-container:focus-within .search-input {
+            display: inline-block;
+        }
+ 
+        .electronicComponentsStyles {
+            padding-left: 50px;
+            margin-top: 20px;
+        }
+ 
+        .networkAnalysisStyles {
+            padding: 0px;
+            margin-top: 0px;
+        }
+    </style>
+</head>
+<body>
+    <div class="mainHeader">
+        <a href="homePage.html">
+            <img src="electroYodha.png" width="440px" height="90px" alt="">
+        </a>
+        <p style="font-family: 'Times New Roman', Times, serif; font-size: 15px; margin-top: 0;">Environment to meet the hardware</p>
+        <div class="search-container" tabindex="0">
+            <input type="text" placeholder="Search" class="search-input">
+            <button class="search-icon">
+                <img src="searchIcon.png" alt="Search" style="width: 100%; height: 100%;">
+            </button>
+        </div>
+    </div>
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IC GATES</title>
+    <style>
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            margin: 0;
+            padding: 0;
+            background-color: #d3d0d0;
+        }
+        .container {
+            width: 80%;
+            margin: auto;
+            text-align: center;
+            padding: 20px;
+        }
+        header {
+            background: #6b6868;
+            color: #fcf6f6;
+            padding: 20px;
+            text-align: center;
+            font-size: 24px;
+        }
+        .questions {
+            background: rgb(242, 240, 240);
+            padding: 20px;
+            box-shadow: 5px 5px 10px rgba(148, 49, 10, 0.1);
+            border-radius: 5px;
+            margin: 20px auto;
+            border: 2px solid rgb(244, 243, 243);
+            text-align: left;
+        }
+        .questions a {
+            display: block;
+            padding: 10px;
+            text-decoration: none;
+            color: #0c0b0b;
+            border-bottom: 1px solid #ccc;
+        }
+        .questions a:last-child {
+            border-bottom: none;
+        }
+        .questions a:hover {
+            color: #007bff;
+        }
+        .answers {
+            text-align: left;
+            background: #fff;
+            padding: 20px;
+            margin-top: 20px;
+            border-radius: 5px;
+        }
+        .highlight {
+            background-color: rgb(185, 185, 183);
+            transition: background-color 0.5s ease-in-out;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>IC GATES</h1>
+    </header>
+    <div class="container">
+        <div class="questions">
+            <a href="#Ic gates">What is Ic gates?</a>
+            <a href="#Types">What are the two types of Ic gates?</a>
+            <a href="#Basic gates">Briefly explain Basic gates.</a>
+            <a href="#Derived gates">Briefly explain Derived gates.</a>
+            <a href="#Universal gates">Why NAND and NOR gates are called universal gates?</a>
+            <a href="#Arithmetic circuits">How are IC gates are used in arithmetic circuits?</a>
+            <a href="#Control circuits">How are IC gates are used in Control circuits?</a>
+            <a href="#Design and implementation">How are IC gates designed and implemented?</a>
+            <a href="#Power consumption">What is the power consumption of an IC gate?</a>
+            <a href="#Advantages and Disadvantages"> What are the advantages and disadvantages of using IC gates in digital systems?</a>
+        </div>
+        <div class="answers">
+            <h2 id="Ic gates">What is Ic gates?</h2>
+            <p> A Gate is a simply an electronic circuit which operates on one or more input signals and
+                always produces an output signal.<br>. Gates are digital (two state) circuits because the input and output signals are either low voltage (0) or
+                high voltage (1).<br>. Gates are often called logic circuits because they can be analyzed with Boolean algebra.</p>
+            <h2 id="Types">What are the two types of Ic gates?</h2>
+            <p>The 2 types of Ic gates are:<br>1]Basic gates<br>2]Derived gates</p>
+            <h2 id="Basic gates">Briefly explain Basic gates.</h2>
+            <p>Basic gates are classified into three types:<br>1]NOT gate<br>2]AND gate<br>3]OR gate<br><br>1]NOT gate:<br><br>Characteristics:<br>
+                . The NOT gate produces an output that is the opposite of the input.<br>
+                . The NOT gate is a logical negation.<br>
+                . The NOT gate has a high logic level (1) if the input has a low logic level (0).<br>
+                . The NOT gate has a low logic level (0) if the input has a high logic level (1)<br><br></p>
+            <p>Logic symbol and Truth table of NOT gate:</p> 
+            <img src="NOT GATE.jpg" width="400px"> 
+            <p>Application of NOT gate:<br><br>
+                .The NOT gate is used in digital circuits to perform logical operations.<br>
+                . The NOT gate is used in arithmetic circuits to perform subtraction.<br>
+                . The NOT gate is used in control circuits to perform logical operations.<br><br></p>
+            <p>2]AND GATE:<br><br>Characteristics:<br>
+                . The AND gate produces an output of 1 only if all inputs are 1.<br>
+                . The AND gate is a logical conjunction.<br>
+                . The AND gate has a high logic level (1) only if all inputs have a high logic level (1).<br>
+                . The AND gate has a low logic level (0) if any input has a low logic level (0).<br><br></p>
+            <p>Logic symbol and Truth table of AND gate:</p> 
+            <img src="AND GATE.jpg" width="400px"> 
+            <P>Application of AND gate:<br><br>
+                . The AND gate is used in digital circuits to perform logical operations.<br>
+                . The AND gate is used in arithmetic circuits to perform multiplication.<br>
+                .The AND gate is used in control circuits to perform logical operations.<br><br></P>
+            <P>2]OR GATE:<br><br>Characteristics:<br>
+                . The OR gate produces an output of 1 if any input is 1.<br>
+                . The OR gate is a logical disjunction.<br>
+                . The OR gate has a high logic level (1) if any input has a high logic level (1).<br>
+                . The OR gate has a low logic level (0) only if all inputs have a low logic level (0).<br><br></P>
+            <p>Logic symbol and Truth table of OR gate:</p> 
+            <img src="OR GATE.jpeg" width="500px"> 
+            <P>Application of OR gate:<br><br>
+                    . The OR gate is used in digital circuits to perform logical operations.<br>
+                    . The OR gate is used in arithmetic circuits to perform addition.<br>
+                    .The OR gate is used in control circuits to perform logical operations.<br></P>
+            <h2 id="Derived gates">Briefly explain Derived gates.</h2>
+                Basic gates are classified into three types:<br>1]NOR gate<br>2]NAND gate<br>3]XOR gate<br>4]XNOR gate<br><br>1]NOR gate:<br><br>Characteristics:<br>
+                . The NOR gate produces an output of 1 only if all inputs are 0.<br>
+                . The NOR gate is a logical disjunction followed by a negation.<br>
+                . The NOR gate has a high logic level (1) if all inputs have a low logic level (0).<br>
+                . The NOR gate has a low logic level (0) if any input has a high logic level (1).<br><br></p>
+            <p>Logic symbol and Truth table of NOR gate:</p> 
+            <img src="NOR GATE.jpg" width="500px"> 
+            <P>Application of NOR gate:<br><br>
+                . The NOR gate is used in digital circuits to perform logical operations.<br>
+                . The NOR gate is used in arithmetic circuits to perform subtraction.<br>
+                . The NOR gate is used in control circuits to perform logical operations.<br></P>
+            <P>2]NAND GATE:<br><br>Characteristics:<br>
+                . The NAND gate produces an output of 0 only if all inputs are 1.<br>
+                . The NAND gate is a logical conjunction followed by a negation.<br>
+                . The NAND gate has a high logic level (1) if any input has a low logic level (0).<br>
+                . The NAND gate has a low logic level (0) only if all inputs have a high logic level (1).<br><br></P>
+            <p>Logic symbol and Truth table of NAND gate:</p> 
+            <img src="NAND GATE.jpg" width="400px"> 
+            <P>Application of NAND gate:<br><br> 
+                . The NAND gate is used in digital circuits to perform logical operations.<br>
+                . The NAND gate is used in arithmetic circuits to perform subtraction.<br>
+                . The NAND gate is used in control circuits to perform logical operations.<br></P>
+            <P>3]XOR GATE:<br><br>Characteristics:<br>
+                . The XOR gate produces an output of 1 if only one input is 1.<br>
+                . The XOR gate is a logical disjunction followed by a negation of the conjunction.<br>
+                . The XOR gate has a high logic level (1) if only one input has a high logic level (1).<br>
+                . The XOR gate has a low logic level (0) if both inputs have the same logic level.<br><br></P>
+            <p>Logic symbol and Truth table of XOR gate:</p> 
+            <img src="XOR GATE.jpg" width="400px"> 
+            <P>Application of XOR gate:<br><br> 
+                . The XOR gate is used in digital circuits to perform logical operations.<br>
+                . The XOR gate is used in arithmetic circuits to perform addition.<br>
+                . The XOR gate is used in control circuits to perform logical operations.<br></P>
+            <P>4]XNOR GATE:<br><br>Characteristics:<br>
+                . The XNOR gate produces an output of 1 if both inputs are the same.<br>
+                . The XNOR gate is a logical conjunction followed by a negation of the disjunction.<br>
+                . The XNOR gate has a high logic level (1) if both inputs have the same logic level.<br>
+                . The XNOR gate has a low logic level (0) if the inputs have different logic levels.<br><br></P>
+            <p>Logic symbol and Truth table of XNOR gate:</p> 
+            <img src="XNOR GATE.jpg" width="400px"> 
+            <P>Application of XNOR gate:<br><br> 
+                . The XNOR gate is used in digital circuits to perform logical operations.<br>
+                . The XNOR gate is used in arithmetic circuits to perform subtraction.<br>
+                . The XNOR gate is used in control circuits to perform logical operations.<br></P>
+            <h2 id="Universal gates">Why NAND and NOR gates are called universal gates?</h2>
+            <p>NAND and NOR gates are called universal gates because they can be used to implement any possible logical function. In other words, any digital circuit can be built using only NAND gates or only NOR gates.<br><br>
+
+                Why NAND Gates are Universal:<br>
+                1. NAND Gate can implement AND Gate: By connecting two NAND gates together, we can create an AND gate.<br>
+                2. NAND Gate can implement OR Gate: By connecting two NAND gates together with an inverter, we can create an OR gate.<br>
+                3. NAND Gate can implement NOT Gate: By connecting a NAND gate with its inputs tied together, we can create a NOT gate.<br>
+                4. NAND Gate can implement any Boolean Function: By combining NAND gates, we can implement any possible Boolean function.<br><br>
+                
+                Why NOR Gates are Universal:<br>
+                1. NOR Gate can implement AND Gate: By connecting two NOR gates together with an inverter, we can create an AND gate.<br>
+                2. NOR Gate can implement OR Gate: By connecting two NOR gates together, we can create an OR gate.<br>
+                3. NOR Gate can implement NOT Gate: By connecting a NOR gate with its inputs tied together, we can create a NOT gate.<br>
+                4. NOR Gate can implement any Boolean Function: By combining NOR gates, we can implement any possible Boolean function.<br><br>
+                
+                Reasons for Universality:<br>
+                1. Functional Completeness: NAND and NOR gates are functionally complete, meaning that they can implement any possible logical function.<br>
+                2. Combinational Logic: NAND and NOR gates can be combined to implement any possible combinational logic function.<br>
+                3. Simplification of Digital Circuits: Using NAND or NOR gates as universal gates simplifies the design and implementation of digital circuits.<br><br>
+                
+                In summary, NAND and NOR gates are called universal gates because they can be used to implement any possible logical function, making them a fundamental building block of digital electronics.<br></p>
+            <h2 id="Arithmetic circuits">How are IC gates are used in arithmetic circuits?</h2>
+            <p>IC gates are used in arithmetic circuits to perform mathematical operations such as addition, subtraction, multiplication, and division. Here are some ways IC gates are used in arithmetic circuits:<br>
+
+                1. Adders:<br>
+                . Half Adder: A half adder is a digital circuit that adds two single-bit binary numbers. It uses two AND gates, two XOR gates, and one OR gate.<br>
+                . Full Adder: A full adder is a digital circuit that adds three single-bit binary numbers. It uses two half adders and one OR gate.<br>
+                
+                2. Subtractors:<br>
+                . Half Subtractor: A half subtractor is a digital circuit that subtracts two single-bit binary numbers. It uses two AND gates, two XOR gates, and one OR gate.<br>
+                . Full Subtractor: A full subtractor is a digital circuit that subtracts three single-bit binary numbers. It uses two half subtractors and one OR gate.<br>
+                
+                3. Multiplexers:<br>
+                . 2-to-1 Multiplexer: A 2-to-1 multiplexer is a digital circuit that selects one of two input signals based on a select signal. It uses two AND gates, one OR gate, and one inverter.<br>
+                
+                4. Decoders:<br>
+                . 2-to-4 Decoder: A 2-to-4 decoder is a digital circuit that converts a 2-bit binary number into a 4-bit binary number. It uses four AND gates.<br>
+                
+                5. Arithmetic Logic Units (ALUs):<br>
+                . ALU: An ALU is a digital circuit that performs arithmetic and logical operations. It uses a combination of adders, subtractors, multiplexers, decoders, and other digital circuits.<br><br>
+                
+                IC Gates Used:<br>
+                . AND Gates: Used in adders, subtractors, multiplexers, and decoders.<br>
+                . OR Gates: Used in adders, subtractors, and multiplexers.<br>
+                . XOR Gates: Used in adders and subtractors.<br>
+                . NOT Gates: Used in subtractors and decoders.<br><br>
+                
+                Benefits:<br>
+                . High Speed: IC gates enable high-speed arithmetic operations.<br>
+                . Low Power Consumption: IC gates consume low power, making them suitable for battery-powered devices.<br>
+                .High Accuracy: IC gates enable accurate arithmetic operations.<br><br></p>
+            <h2 id="Control circuits">How are IC gates are used in Control circuits?</h2>
+            <p>IC gates are used in control circuits to implement logical decisions and control the flow of signals. Here are some ways IC gates are used in control circuits:<br>
+
+                1. Logic Controllers:<br>
+                .Programmable Logic Controllers (PLCs): IC gates are used in PLCs to implement logical decisions and control industrial processes.<br>
+                . Sequence Controllers: IC gates are used in sequence controllers to control the sequence of events in a process.<br>
+                
+                2. Timing and Synchronization:<br>
+                . Clock Generators: IC gates are used in clock generators to produce timing signals.<br>
+                . Synchronizers: IC gates are used in synchronizers to synchronize signals.<br>
+                
+                3. Signal Processing:<br>
+                . Signal Conditioners: IC gates are used in signal conditioners to process and condition signals.<br>
+                . Filter Circuits: IC gates are used in filter circuits to filter signals.<br>
+                
+                4. Power Control:<br>
+                . Power Switching Circuits: IC gates are used in power switching circuits to control the flow of power.<br>
+                . Motor Control Circuits: IC gates are used in motor control circuits to control the speed and direction of motors.<br>
+                
+                5. Safety and Protection:<br>
+                . Fault Detection Circuits: IC gates are used in fault detection circuits to detect faults and errors.<br>
+                . Protection Circuits: IC gates are used in protection circuits to protect against overvoltage, overcurrent, and other faults.<br><br>
+                
+                IC Gates Used:<br>
+                . AND Gates: Used in logic controllers, timing and synchronization circuits, and power control circuits.<br>
+                . OR Gates: Used in logic controllers, signal processing circuits, and power control circuits.<br>
+                . NOT Gates: Used in logic controllers, timing and synchronization circuits, and protection circuits.<br>
+                . NAND Gates: Used in logic controllers, timing and synchronization circuits, and power control circuits.<br>
+                . NOR Gates: Used in logic controllers, timing and synchronization circuits, and protection circuits.<br><br>
+                
+                Benefits:<br>
+                . High Reliability: IC gates enable high-reliability control circuits.<br>
+                . Fast Response Time: IC gates enable fast response times in control circuits.<br>
+                . Low Power Consumption: IC gates consume low power, making them suitable for battery-powered control circuits.<br><br></p>
+                <h2 id="Design and implementation">How are IC gates designed and implemented?</h2>
+                <p>IC gates are designed and implemented using a combination of digital logic design principles, semiconductor technology, and integrated circuit fabrication techniques. Here's a general overview of the design and implementation process:<br><br>
+
+                    Digital Logic Design:<br>
+                    1. Logic Function Definition: Define the desired logic function, such as AND, OR, or NOT.<br>
+                    2. Truth Table Generation: Generate a truth table that describes the logic function's input-output behavior.<br>
+                    3. Logic Gate Selection: Select the appropriate logic gates to implement the desired logic function.<br><br>
+                    
+                    Semiconductor Technology:<br>
+                    1. Transistor Selection: Select the appropriate type of transistor, such as bipolar junction transistor (BJT) or metal-oxide-semiconductor field-effect transistor (MOSFET).<br>
+                    2. Transistor Sizing: Size the transistors to ensure proper operation and minimize power consumption.<br><br>
+                    
+                    Integrated Circuit Fabrication:<br>
+                    1. Wafer Preparation: Prepare the silicon wafer for fabrication.<br>
+                    2. Layer Deposition: Deposit the necessary layers, such as insulators, conductors, and semiconductors.<br>
+                    3. Lithography: Use lithography to pattern the layers and create the desired transistor and wiring structures.<br>
+                    4. Etching and Doping: Etch and dope the transistors to create the desired electrical properties.<br>
+                    5. Metallization: Deposit metal interconnects to connect the transistors and other circuit elements.<br><br>
+                    
+                    IC Gate Implementation:<br>
+                    1. Transistor-Level Implementation: Implement the logic gates using transistors, resistors, and capacitors.<br>
+                    2. Gate-Level Implementation: Implement the logic gates using digital logic gates, such as AND, OR, and NOT.<br>
+                    3. Layout and Routing: Perform layout and routing to connect the logic gates and other circuit elements.<br>
+                    
+                    Verification and Testing:<br>
+                    1. Simulation: Simulate the IC gate's behavior using digital logic simulators.<br>
+                    2. Testing: Test the IC gate's functionality and performance using test vectors and measurement equipment.<br><br>
+                    
+                    Manufacturing:
+                    1. Wafer Testing: Test the IC gates on the wafer level.<br>
+                    2. Packaging: Package the IC gates in a suitable package, such as a dual in-line package (DIP) or a ball grid array (BGA).<br>
+                    3. Final Testing: Perform final testing on the packaged IC gates.<br><br>
+                    
+                    The design and implementation of IC gates involve a complex interplay of digital logic design, semiconductor technology, and integrated circuit fabrication techniques. The process requires careful attention to detail, precise control over manufacturing parameters, and rigorous testing to ensure reliable operation.<br><br></p>
+                <h2 id="Power consumption">What is the power consumption of an IC gate?</h2>
+                <p>The power consumption of an IC gate depends on several factors, including:<br><br>
+
+                    1. Type of IC gate: Different types of IC gates, such as TTL, CMOS, or ECL, have different power consumption characteristics.<br>
+                    2. Operating voltage: The power consumption of an IC gate increases with increasing operating voltage.<br>
+                    3. Operating frequency: The power consumption of an IC gate increases with increasing operating frequency.<br>
+                    4. Load capacitance: The power consumption of an IC gate increases with increasing load capacitance.<br><br>
+                    
+                    Typical Power Consumption Values:<br>
+                    1. TTL IC gates: 1-10 mW (milliwatts)<br>
+                    2. CMOS IC gates: 0.1-1 mW (milliwatts)<br>
+                    3. ECL IC gates: 10-100 mW (milliwatts)<br><br>
+                    
+                    Factors Affecting Power Consumption:<br>
+                    1. Switching activity: The power consumption of an IC gate increases with increasing switching activity.<br>
+                    2. Leakage current: The power consumption of an IC gate increases with increasing leakage current.<br>
+                    3. Short-circuit current: The power consumption of an IC gate increases with increasing short-circuit current.<br><br>
+                    
+                    Power Consumption Reduction Techniques:<br>
+                    1. Voltage scaling: Reducing the operating voltage can reduce power consumption.<br>
+                    2. Frequency scaling: Reducing the operating frequency can reduce power consumption.<br>
+                    3. Power gating: Turning off unused IC gates can reduce power consumption.<br>
+                    4. Sleep modes: Implementing sleep modes can reduce power consumption.<br><br>
+                    
+                    Importance of Power Consumption:<br>
+                    1. Battery life: Power consumption affects battery life in portable devices.<br>
+                    2. Heat dissipation: Power consumption affects heat dissipation and cooling requirements.<br>
+                    3. Energy efficiency: Power consumption affects energy efficiency and environmental impact.<br><br>
+                    
+                    By understanding the power consumption characteristics of IC gates, designers and engineers can develop strategies to reduce power consumption and improve energy efficiency.</p>
+                <h2 id="Advantages and Disadvantages"> What are the advantages and disadvantages of using IC gates in digital systems?</h2>    
+                <p>Advantages:<br><br>
+                    1. High Speed: IC gates can operate at high speeds, making them suitable for high-performance digital systems.<br>
+                    2. Low Power Consumption: IC gates consume low power, making them suitable for battery-powered devices and reducing heat dissipation.<br>
+                    3. High Reliability: IC gates are highly reliable and can operate for long periods without failure.<br>
+                    4. Small Size: IC gates are very small, making them suitable for compact digital systems.<br>
+                    5. Low Cost: IC gates are relatively inexpensive to manufacture, making them a cost-effective solution for digital systems.<br>
+                    6. High Integration Density: IC gates can be integrated into a single chip, reducing the number of components and increasing system reliability.<br>
+                    7. Improved Noise Immunity: IC gates can be designed to be immune to noise and interference, improving system reliability.<br><br>
+                    
+                    Disadvantages:<br><br>
+                    1. Limited Flexibility: IC gates are designed to perform specific functions, limiting their flexibility.<br>
+                    2. Sensitivity to Temperature and Voltage: IC gates can be sensitive to temperature and voltage variations, affecting their performance and reliability.<br>
+                    3. Limited Fan-Out: IC gates have limited fan-out, which can limit the number of devices that can be connected to them.<br>
+                    4. Propagation Delay: IC gates can introduce propagation delays, which can affect system performance.<br>
+                    5. Power Consumption: While IC gates consume low power, they can still generate heat and require power management.<br>
+                    6. Design Complexity: Designing IC gates can be complex and require specialized knowledge and tools.<br>
+                    7. Testing and Verification: Testing and verifying IC gates can be challenging and require specialized equipment and techniques.<br><br></p>
+                </div>
+            </div>
+        
+            <script>
+                 document.querySelectorAll(".questions a").forEach(link => {
+                    link.addEventListener("click", function(event) {
+                        event.preventDefault();
+                        let targetId = this.getAttribute("href").substring(1);
+                        let targetElement = document.getElementById(targetId);
+                        
+                        document.querySelectorAll(".answers h2").forEach(el => {
+                            el.classList.remove("highlight");
+                        });
+        
+                        targetElement.scrollIntoView({ behavior: "smooth", block: "start" });
+        
+                        setTimeout(() => {
+                            targetElement.classList.add("highlight");
+                        }, 500);
+        
+                        setTimeout(() => {
+                            targetElement.classList.remove("highlight");
+                        }, 2000);
+                    });
+                });   
+            </script>
+        </body>
+        </html>
+
+
+
+
+
+   
+
+
+
+
+
+                   
+          
+           

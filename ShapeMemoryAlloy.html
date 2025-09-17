@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>electroyodha.com</title>
+        <style>
+            .mainHeader {
+            color: rgb(0, 0, 0);
+            text-align: center;
+            padding: 10px;
+            font-size: 30px;
+            font-family: 'Times New Roman', Times, serif;
+            font-weight: bolder;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            position: relative;
+            }
+            .bodyAccessButtons {
+            border: none;
+            font-weight: bold;
+            width: 150px;
+            height: 40px;
+            cursor: pointer;
+            font-family: 'Times New Roman', Times, serif;
+            }
+            .bodyAccessButtons:hover {
+            background-color: #a9a9a9c8;
+            }
+            .bodyAccessButtons:active {
+            box-shadow: 1px #666;
+            transform: translateY(2px);
+            }
+            .search-container {
+            position: absolute;
+            top: 30px;
+            right: 30px;
+            display: flex;
+            align-items: center;
+            }
+            .search-icon {
+            cursor: pointer;
+            width: 30px;
+            height: 30px;
+            border: none;
+            background: none;
+            padding: 0;
+            margin-left: 5px;
+            }
+            .search-input {
+            display: none;
+            padding: 10px;
+            font-size: 16px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            margin-left: 5px;
+            }
+            .search-container:focus-within .search-input {
+            display: inline-block;
+            }
+            .electronicComponentsStyles {
+            padding-left: 50px;
+            margin-top: 20px;
+            }
+            .networkAnalysisStyles {
+            padding: 0px;
+            margin-top: 0px;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="mainHeader">
+            <a href="homePage.html">
+            <img src="electroYodha.png" width="440px" height="90px" alt="">
+            </a>
+            <p style="font-family: 'Times New Roman', Times, serif; font-size: 15px; margin-top: 0;">Environment to meet the hardware</p>
+            <div class="search-container" tabindex="0">
+                <input type="text" placeholder="Search" class="search-input">
+                <button class="search-icon">
+                <img src="searchIcon.png" alt="Search" style="width: 100%; height: 100%;">
+                </button>
+            </div>
+        </div>
+    </body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Battery</title>
+        <style>
+            body {
+            font-family: 'Times New Roman', Times, serif;
+            margin: 0;
+            padding: 0;
+            background-color: #d3d0d0;
+            }
+            .container {
+            width: 80%;
+            margin: auto;
+            text-align: center;
+            padding: 20px;
+            }
+            header {
+            background: #7e7d7d;
+            color: #fcf6f6;
+            padding: 20px;
+            text-align: center;
+            font-size: 24px;
+            }
+            .questions {
+            background: rgb(242, 240, 240);
+            padding: 20px;
+            box-shadow: 5px 5px 10px rgba(148, 49, 10, 0.1);
+            border-radius: 5px;
+            margin: 20px auto;
+            border: 2px solid rgb(244, 243, 243);
+            text-align: left;
+            }
+            .questions a {
+            display: block;
+            padding: 10px;
+            text-decoration: none;
+            color: #0c0b0b;
+            border-bottom: 1px solid #ccc;
+            }
+            .questions a:last-child {
+            border-bottom: none;
+            }
+            .questions a:hover {
+            color: #007bff;
+            }
+            .answers {
+            text-align: left;
+            background: #fff;
+            padding: 20px;
+            margin-top: 20px;
+            border-radius: 5px;
+            }
+            .highlight {
+            background-color: rgb(185, 185, 183);
+            transition: background-color 0.5s ease-in-out;
+            }
+            table {
+            width: 100%;
+            border-collapse: collapse;
+            }
+            th, td {
+            border: 1px solid #ddd;
+            padding: 8px;
+            text-align: left;
+            }
+            th {
+            background-color: #f2f2f2;
+            }
+            .ceneteredimg
+            {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            }
+        </style>
+    </head>
+    <body>
+        <header>
+            <h1>System Memory Alloy</h1>
+        </header>
+        <div class="container">
+        <div class="questions">
+            <a href="#SMA">What is SMA?</a>
+            <a href="#History">History of SMA</a>
+            <a href="#Manufacture">Manufacturing of SMA</a>
+            <a href="#phase">Phases of SMA</a>
+            <a href="#Characteristics">Characteristics of SMA</a>
+            <a href="#Applications">Applications of SMA</a>
+            <a href="#Advantages">Advantages of SMA</a>
+            <a href="#Disadvantages">Disadvantages of SMA</a>
+        </div>
+        <div class="answers">
+        <h2 id="SMA">What is SMA</h2>
+        <p>Shape memory alloys (SMAs), also called memory metals or smart alloys, are materials that can "remember" their original shape and return to it after being deformed, often by heating.<br> The most common example is Nitinol (nickel-titanium). </p>
+        <h2 id="History">History of SMA</h2>
+        <p>
+        <ul>
+            <li>1932 - A. Ölander discovered the pseudoelastic properties of Au-Cd alloy. </li>
+            <li>1949 - Memory effect of Au-Cd reported by Kurdjumov & Kandros.</li>
+            <li>1967 – At Naval Ordance Laboratory, Beuhler discovers shape memory effect in nickel titanium alloy, Nitinol, which proved to be a major breakthrough in the field of shape memory alloys.</li>
+            <li>1970-1980 – First reports of nickel-titanium implants were used in medical applications.</li>
+            <li>Mid-1990s – Memory metals start to become widespread in medicine and soon move to other applications.</li>
+        </ul>
+        </p>
+        <h2 id="Manufacture">Manufacturing of SMA</h2>
+        <ul>
+            <li>SMAs are typically made by casting, using vacuum arc melting or induction melting. </li>
+            <li>These special techniques help to keep impurities in the alloy to a minimum and ensure the well mixing of the metals.</li>
+            <li>The ingot is then hot rolled into longer sections and then drawn into wire. </li>
+            <li>The way in which the alloys are "trained" depends on the properties wanted. </li>
+            <li>The "training" dictates the shape that the alloy will remember when it is heated. </li>
+            <li>This occurs by heating the alloy so that the dislocations re-order into stable positions, but not so hot that the material recrystallizes.</li>
+            <li>They are heated to between 400 °C and 500 °C for 30 minutes, shaped while hot, and then are cooled rapidly by quenching in water or by cooling with air.</li>
+        </ul>
+        <h2 id="phase">Phases of SMA</h2>
+        <table>
+            <tr>
+                <th>AUSTENITE</th>
+                <th>MARTENSITE</th>
+            </tr>
+            <tr>
+                <td>
+                    <ul>
+                        <li>HIGH TEMPERATURE STATE</li>
+                        <li>HARD, FIRM</li>
+                        <li>SYMMETRIC</li>
+                        <li>INELASTIC</li>
+                        <li>RESEMBLES TITANIUM</li>
+                        <li>SIMPLE FCC STRUCTURE</li>
+                        <li>THERMAL/MECHANICAL DEFORMATION</li>
+                    </ul>
+                </td>
+                <td>
+                    <ul>
+                        <li>LOW TEMPERATURE STATE</li>
+                        <li>SOFT</li>
+                        <li>LESS SYMMETRIC</li>
+                        <li>ELASTIC</li>
+                        <li>COMPLEX STRUCTURE</li>
+                        <li>TWINNED AND UN-TWINNED</li>
+                        <li>HEAT/STRESS INDUCED TRANSFORMATION</li>
+                    </ul>
+                </td>
+            </tr>
+        </table>
+        <div class="ceneteredimg">
+            <img src="SMA1.png"  height="230px" width="350px" *style="margin-left: 35%;*">
+        </div>
+        <br>
+        <div class="ceneteredimg">
+            <img src="SMA2.png"  height="230px" width="350px" *style="margin-left: 35%;*">
+        </div>
+        <h2 id="Characteristics">Key Characteristics and Properties:</h2>
+        <h3>Shape Memory Alloy Properties:</h3>
+        <ul>
+            <li>
+                <strong>Shape Memory Effect:</strong> <br>SMAs can be deformed and then, upon heating or cooling, return to their original, pre-deformed shape.
+            </li>
+            <li>
+                <strong>Superelasticity:</strong> <br>SMAs can also exhibit super elasticity, meaning they can undergo large elastic deformations without permanent damage.
+            </li>
+            <li>
+                <strong>Biocompatibility:</strong> <br> Some SMAs, like Nitinol, are biocompatible, making them suitable for medical applications.
+            </li>
+            <li>
+                <strong>Corrosion Resistance:</strong> <br>SMAs often possess good corrosion resistance.
+            </li>
+            <li>
+                <strong>High Damping:</strong> <br>They can also have high damping properties, meaning they can absorb energy and reduce vibrations.
+            </li>
+        </ul>
+        <h3>Examples of Shape Memory Alloys:</h3>
+        <ul>
+            <li>
+                <strong>Nitinol (NiTi):</strong> <br> A widely used SMA composed of nickel and titanium.
+            </li>
+            <li>
+                <strong>Cu-Al-Mn, Cu-Al-Ni, Cu-Al-Be:</strong> <br> Copper-based ternary alloys that also exhibit shape memory effects.
+            </li>
+        </ul>
+        <h2><strong>Hysterisis</strong></h2>
+        <p>The temperature range for the martensite to austenite transformation which takes place upon heating is somewhat higher than that for the reverse transformation upon cooling.<br>
+            The difference between transition temperature upon heating and cooling is called hysteresis. The hysteresis curve for SMAS is shown in fig.
+        </p>
+        <div class="ceneteredimg">
+            <img src="SMA3.png"  height="230px" width="350px" *style="margin-left: 35%;*">
+        </div>
+        <h2 id="Applications">Applications of Shape Memory Alloys:</h2>
+        <ul>
+            <li>
+                <strong>Medical:</strong> Orthodontic wires, stents, and other medical devices.
+            </li>
+            <li>
+                <strong>Aerospace:</strong> Actuators, thermal control systems, and deployable structures.
+            </li>
+            <li>
+                <strong>Manufacturing:</strong> Actuators, sensors, and tools.
+            </li>
+            <li>
+                <strong>Consumer Products:</strong> Eyeglasses frames, and other applications.
+            </li>
+        </ul>
+        <h2 id="Advantages">Advantages of Shape Memory Alloys:</h2>
+        <ul>
+            <li>High strength</li>
+            <li>Super elasticity</li>
+            <li>Fatigue resistance</li>
+            <li>Wear resistance</li>
+            <li>Easy fabrication</li>
+            <li>High power/weight ratio</li>
+            <li>Light weight</li>
+            <li>Bio compatibility</li>
+            <li>Shape memory property</li>
+        </ul>
+        <h2 id="Disadvantages">Disadvantages of Shape Memory Alloys:</h2>
+        <ul>
+            <li>Initial investment</li>
+            <li>Sensitive fabrication</li>
+            <li>Residual stress</li>
+            <li>Lower max frequency of actuators</li>
+            <li>Non-linear actuation force</li>
+        </ul>
+        <script>
+            document.querySelectorAll(".questions a").forEach(link => {
+               link.addEventListener("click", function(event) {
+                   event.preventDefault();
+                   let targetId = this.getAttribute("href").substring(1);
+                   let targetElement = document.getElementById(targetId);
+                   
+                   document.querySelectorAll(".answers h2").forEach(el => {
+                       el.classList.remove("highlight");
+                   });
+            
+                   targetElement.scrollIntoView({ behavior: "smooth", block: "start" });
+            
+                   setTimeout(() => {
+                       targetElement.classList.add("highlight");
+                   }, 500);
+            
+                   setTimeout(() => {
+                       targetElement.classList.remove("highlight");
+                   }, 2000);
+               });
+            });   
+        </script>
+    </body>
+</html>

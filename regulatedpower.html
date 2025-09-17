@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+    <title>electroyodha.com</title>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REGULATED LINEAR POWER SUPPLY</title>
+    <style>
+        .mainHeader {
+            color: rgb(0, 0, 0);
+            text-align: center;
+            padding: 10px;
+            font-size: 30px;
+            font-family: 'Times New Roman', Times, serif;
+            font-weight: bolder;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            position: relative;
+        }
+ 
+        .bodyAccessButtons {
+            border: none;
+            font-weight: bold;
+            width: 150px;
+            height: 40px;
+            cursor: pointer;
+            font-family: 'Times New Roman', Times, serif;
+        }
+ 
+        .bodyAccessButtons:hover {
+            background-color: #a9a9a9c8;
+        }
+ 
+        .bodyAccessButtons:active {
+            box-shadow: 1px #e9e2e2;
+            transform: translateY(2px);
+        }
+ 
+        .search-container {
+            position: absolute;
+            top: 30px;
+            right: 30px;
+            display: flex;
+            align-items: center;
+        }
+ 
+        .search-icon {
+            cursor: pointer;
+            width: 30px;
+            height: 30px;
+            border: none;
+            background: none;
+            padding: 0;
+            margin-left: 5px;
+        }
+ 
+        .search-input {
+            display: none;
+            padding: 10px;
+            font-size: 16px;
+            border: 1px solid #1a1818;
+            border-radius: 5px;
+            margin-left: 5px;
+        }
+ 
+        .search-container:focus-within .search-input {
+            display: inline-block;
+        }
+ 
+        .electronicComponentsStyles {
+            padding-left: 50px;
+            margin-top: 20px;
+        }
+ 
+        .networkAnalysisStyles {
+            padding: 0px;
+            margin-top: 0px;
+        }
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f3eded;
+        }
+
+        .container {
+            width: 90%;
+            margin: auto;
+            text-align: center;
+            padding: 40px;
+        }
+
+        header {
+            background: rgb(245, 244, 244);
+            color: #0a0a0a;
+            padding: 20px;
+            text-align: center;
+            font-size: 24px;
+            margin:0px auto;
+            margin-left:60px;
+            margin-right:60px;
+            border-radius:5px;
+            border: 2px solid rgb(216, 215, 215);
+            box-shadow: 5px 5px 10px rgba(0, 0, 0.1);
+        }
+        .questions {
+            background: rgb(247, 241, 241);
+            padding: 20px;
+            box-shadow: 5px 5px 10px rgba(0, 0, 0.1);
+            border-radius: 5px;
+            margin: 20px auto;
+            border: 2px solid rgb(244, 243, 243);
+            text-align: left;
+        }
+        .questions a {
+            display: block;
+            padding: 10px;
+            text-decoration: none;
+            color: #0f0f0f;
+            border-bottom: 1px solid #343333;
+            
+        }
+        .questions a:last-child {
+            border-bottom: none;
+        }
+        .questions a:hover {
+            color: #007bff;
+        }
+
+        .answers {
+            text-align: left;
+            background: #fff;
+            padding: 10px;
+            margin-top: 20px;
+            border-radius: 5px;
+            margin-right: 60px;
+            margin-left: 60px;
+        }
+
+        .highlight {
+            background-color: rgb(165, 164, 164);
+            transition: background-color 0.5s ease-in-out;
+        }
+
+       
+        .link-heading {
+            color: rgb(8, 8, 8);
+            text-decoration: underline;
+            cursor: pointer;
+            margin-bottom: 10px;
+        }
+
+        .info-box {
+            border: 1px solid #ccc;
+            padding: 10px;
+            margin-bottom: 30px;
+            display: none;
+            margin-left: 0px;
+            margin-right: 0px;
+        }
+
+        .sub-section {
+            margin-left: 40px;
+            margin-right:40px;
+        }
+    </style>
+</head>
+<body>
+    <div class="mainHeader">
+        <a href="homePage.html">
+            <img src="electroYodha.png" width="440px" height="90px" alt="">
+        </a>
+        <p style="font-family: 'Times New Roman', Times, serif; font-size: 15px; margin-top: 0;">Environment to meet the hardware</p>
+        <div class="search-container" tabindex="0">
+            <input type="text" placeholder="Search" class="search-input">
+            <button class="search-icon">
+                <img src="searchIcon.png" alt="Search" style="width: 100%; height: 100%;">
+            </button>
+        </div>
+    </div>
+    <header>
+        <h1>GAS SENSOR</h1>
+    </header>
+    <div class="container">
+        <div class="questions">
+            <a href="#What is a gas sensor?">What is a gas sensor ?</a>
+            <a href="#How does a gas sensor work?">How does a gas sensor work?</a>
+            <a href="#What types of gases can gas sensors detect?">What types of gases can gas sensors detect?</a>
+            <a href="#What are the types of gas sensors?"> What are the types of gas sensors?</a>
+            <a href="#How long does a gas sensor last?">How long does a gas sensor last?</a>
+            <a href="#What factors affect gas sensor accuracy?">What factors affect gas sensor accuracy?</a>
+            <a href="#Can I use a gas sensor with Arduino or Raspberry Pi?">Can I use a gas sensor with Arduino or Raspberry Pi?</a>
+            <a href="#What are the safety precautions when using gas sensors?">What are the safety precautions when using gas sensors?</a>
+        </div>
+        <header>
+            <h1>GAS SENSOR</h1>
+        </header>
+        <div class="container">
+            <div class="questions">
+                <a href="#What is a gas sensor?">What is a gas sensor ?</a>
+                <a href="#How does a gas sensor work?">How does a gas sensor work?</a>
+                <a href="#What types of gases can gas sensors detect?">What types of gases can gas sensors detect?</a>
+                <a href="#What are the types of gas sensors?"> What are the types of gas sensors?</a>
+                <a href="#How long does a gas sensor last?">How long does a gas sensor last?</a>
+                <a href="#What factors affect gas sensor accuracy?">What factors affect gas sensor accuracy?</a>
+                <a href="#Can I use a gas sensor with Arduino or Raspberry Pi?">Can I use a gas sensor with Arduino or Raspberry Pi?</a>
+                <a href="#What are the safety precautions when using gas sensors?">What are the safety precautions when using gas sensors?</a>
+            </div>
+              
+        <div class="answers">
+            <h2 id="What is a gas sensor?">What is a gas sensor ?</h2>
+            <p> A gas sensor is a device that detects the presence or concentration of gases in the air and converts this
+                 information into an electronic signal.</p>
+            <h2 id="How does a gas sensor work?">How does a gas sensor work?</h2>
+            <p>Different types of gas sensors work in different ways—some detect gases through chemical reactions, changes in resistance,
+                 or absorption of infrared light. </p>
+
+            <h2 id="What types of gases can gas sensors detect?">What types of gases can gas sensors detect?</h2>
+            <p>Gas sensors can detect a wide range of gases including:<br>
+
+                        Combustible gases (e.g., methane, propane)<br>
+
+                        Toxic gases (e.g., carbon monoxide, hydrogen sulfide)<br>
+
+                        Oxygen levels (O₂)<br>
+
+                        Industrial gases (e.g., ammonia, chlorine)<br>
+
+                        VOCs (Volatile Organic Compounds)<br>
+            </p>
+            <h2 id="What are the types of gas sensors?"> What are the types of gas sensors? </h2>
+            <p>Metal-Oxide Semiconductor (MOS)<br>
+
+                Electrochemical<br>
+                
+                Infrared (IR)<br>
+                
+                Catalytic Bead<br>
+                
+                Photoionization Detector (PID)</p>
+            <h2 id="How long does a gas sensor last?">How long does a gas sensor last?</h2>
+            <p>Depending on the type and usage, gas sensors typically last 1–5 years. 
+               Electrochemical sensors often degrade over time and need replacement.</p>
+            <h2 id="What factors affect gas sensor accuracy?">What factors affect gas sensor accuracy?</h2>
+            <p>Temperature and humidity
+
+                Pressure changes
+                
+                Interfering gases
+                
+                Sensor age and calibration
+                
+            </p>
+            <h2 id="Can I use a gas sensor with Arduino or Raspberry Pi?">Can I use a gas sensor with Arduino or Raspberry Pi?</h2>
+            <p>Yes! Many gas sensors (like MQ-series) are compatible and have libraries or guides available for Arduino and Raspberry Pi integration.</p>
+            <h2 id="What are the safety precautions when using gas sensors?">What are the safety precautions when using gas sensors?</h2>
+            <p>  Regular calibration
+
+                 Proper sensor placement
+                
+                 Using certified sensors for hazardous areas
+            </p>
+
+            <h1 class="link-heading" onclick="toggleSection('Gas sensor')">Gas sensor</h1>
+            <div id="Gas sensor" class="info-box">
+               
+               <p>
+                A gas sensor is an electronic device that detects the presence and amount (concentration)
+                 of gases in the air. It is used to monitor gases that can be dangerous to health, flammable, 
+                 or harmful to the environment. Gas sensors are commonly used in homes, industries, laboratories,
+                 and vehicles for safety and environmental protection. They can detect gases like carbon monoxide (CO),
+                 methane (CH₄), hydrogen (H₂), oxygen (O₂), ammonia (NH₃), and others. When a harmful gas is detected, 
+                 the sensor can trigger an alarm or send a signal to a control system to take action, such as turning on ventilation.
+                 Different types of gas sensors use different working principles, such as electrochemical, semiconductor, or infrared methods,
+                 to sense gases accurately.
+               </p>
+            </div>  
+                          

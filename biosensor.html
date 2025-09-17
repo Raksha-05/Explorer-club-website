@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html>
+   <head>
+      <title>electroyodha.com</title>
+      <style>
+         .mainHeader {
+         color: rgb(0, 0, 0);
+         text-align: center;
+         padding: 10px;
+         font-size: 30px;
+         font-family: 'Times New Roman', Times, serif;
+         font-weight: bolder;
+         display: flex;
+         flex-direction: column;
+         align-items: center;
+         position: relative;
+         }
+         .bodyAccessButtons {
+         border: none;
+         font-weight: bold;
+         width: 150px;
+         height: 40px;
+         cursor: pointer;
+         font-family: 'Times New Roman', Times, serif;
+         }
+         .bodyAccessButtons:hover {
+         background-color: #a9a9a9c8;
+         }
+         .bodyAccessButtons:active {
+         box-shadow: 1px #666;
+         transform: translateY(2px);
+         }
+         .search-container {
+         position: absolute;
+         top: 30px;
+         right: 30px;
+         display: flex;
+         align-items: center;
+         }
+         .search-icon {
+         cursor: pointer;
+         width: 30px;
+         height: 30px;
+         border: none;
+         background: none;
+         padding: 0;
+         margin-left: 5px;
+         }
+         .search-input {
+         display: none;
+         padding: 10px;
+         font-size: 16px;
+         border: 1px solid #ccc;
+         border-radius: 5px;
+         margin-left: 5px;
+         }
+         .search-container:focus-within .search-input {
+         display: inline-block;
+         }
+         .electronicComponentsStyles {
+         padding-left: 50px;
+         margin-top: 20px;
+         }
+         .networkAnalysisStyles {
+         padding: 0px;
+         margin-top: 0px;
+         }
+         .clickable {
+         cursor: pointer;
+         }
+         .question p:hover{
+         color: #007bff;
+         }
+         .spacer {
+         height: 0px;
+         }
+         .head{
+         background: #6b6868;
+         color: #fcf6f6;
+         padding: 50px;
+         text-align: center;
+         font-size: 56px;
+         font-weight: bold;
+         margin-top: 0;
+         margin-bottom: 0;
+         }
+         .targetParagraph{
+         text-align: left;
+         background: #fff;
+         padding: 20px;
+         margin-top: 20px;
+         border-radius: 5px;
+         cursor: pointer;
+         }
+         .targetParagraph1{
+         text-align: left;
+         background: #fff;
+         padding: 20px;
+         margin-top: 20px;
+         border-radius: 5px;
+         cursor: pointer;
+         }
+         .targetParagraph2{
+         text-align: left;
+         background: #fff;
+         padding: 20px;
+         margin-top: 20px;
+         border-radius: 5px;
+         cursor: pointer;
+         }
+         .targetParagraph3{
+         text-align: left;
+         background: #fff;
+         padding: 20px;
+         margin-top: 20px;
+         border-radius: 5px;
+         cursor: pointer;
+         }
+         .targetParagraph4{
+         text-align: left;
+         background: #fff;
+         padding: 20px;
+         margin-top: 20px;
+         border-radius: 5px;
+         cursor: pointer;
+         }
+         .targetParagraph5{
+         text-align: left;
+         background: #fff;
+         padding: 20px;
+         margin-top: 20px;
+         border-radius: 5px;
+         cursor: pointer;
+         }
+         .targetParagraph6{
+         text-align: left;
+         background: #fff;
+         padding: 20px;
+         margin-top: 20px;
+         border-radius: 5px;
+         cursor: pointer;
+         }
+         .targetParagraph7{
+         text-align: left;
+         background: #fff;
+         padding: 20px;
+         margin-top: 20px;
+         border-radius: 5px;
+         cursor: pointer;
+         }
+         .question{
+         background: rgb(242, 240, 240);
+         padding: 20px;
+         box-shadow: 5px 5px 10px rgba(148, 49, 10, 0.1);
+         border-radius: 5px;
+         margin: 20px auto;
+         border: 2px solid rgb(244, 243, 243);
+         text-align: left;
+         margin-top: 0;
+         }
+         .container {
+         width: 80%;
+         margin: 0;
+         text-align: center;
+         padding: 20px;
+         }
+         body{
+         font-family: 'Times New Roman', Times, serif;
+         margin: 0;
+         padding: 0;
+         background-color: #d3d0d0;
+         }
+         .answer{
+         background-color: white;
+         }
+      </style>
+      <script>
+         function scrollToParagraph() {
+         document.getElementById('targetParagraph').scrollIntoView({ behavior: 'smooth' });
+         }
+         function scrollToParagraph1() {
+         document.getElementById('targetParagraph1').scrollIntoView({ behavior: 'smooth' });
+         }
+         function scrollToParagraph2() {
+         document.getElementById('targetParagraph2').scrollIntoView({ behavior: 'smooth' });
+         }
+         function scrollToParagraph3() {
+         document.getElementById('targetParagraph3').scrollIntoView({ behavior: 'smooth' });
+         }
+         function scrollToParagraph4() {
+         document.getElementById('targetParagraph4').scrollIntoView({ behavior: 'smooth' });
+         }
+         function scrollToParagraph5() {
+         document.getElementById('targetParagraph5').scrollIntoView({ behavior: 'smooth' });
+         }
+         function scrollToParagraph6() {
+         document.getElementById('targetParagraph6').scrollIntoView({ behavior: 'smooth' });
+         }
+         function scrollToParagraph7() {
+         document.getElementById('targetParagraph7').scrollIntoView({ behavior: 'smooth' });
+         }
+         
+      </script>
+   </head>
+   <body>
+      <div class="mainHeader">
+         <a href="homePage.html">
+         <img src="electroYodha.png" width="440px" height="90px" alt="">
+         </a>
+         <p style="font-family: 'Times New Roman', Times, serif; font-size: 15px; margin-top: 0;">Environment to meet the hardware</p>
+         <div class="search-container" tabindex="0">
+            <input type="text" placeholder="Search" class="search-input">
+            <button class="search-icon">
+            <img src="searchIcon.png" alt="Search" style="width: 100%; height: 100%;">
+            </button>
+         </div>
+      </div>
+      <div>
+      <p class="head">Biosensor</p>
+      <div style=" margin-left: 100px; margin-right:100px;">
+         <p style="font-size: 16px;" class="container">
+         <div class="question">
+            <p><span class="clickable" onclick="scrollToParagraph()"> What is a biosensor?</span></p>
+            <div class="spacer"></div>
+            <hr style="margin: 0;">
+            <p><span class="clickable" onclick="scrollToParagraph1()">Main components of a biosensor</span></p>
+            <div class="spacer"></div>
+            <hr style="margin: 0;">
+            <p><span class="clickable" onclick="scrollToParagraph2()">Types of bioreceptors</span></p>
+            <div class="spacer"></div>
+            <hr style="margin: 0;">
+            <p><span class="clickable" onclick="scrollToParagraph3()"> Surface Attachment of Biological Elements</span></p>
+            <div class="spacer"></div>
+            <hr style="margin: 0;">
+            <p><span class="clickable" onclick="scrollToParagraph4()">Types of biotransducers</span></p>
+            <div class="spacer"></div>
+            <hr style="margin: 0;">
+            <p><span class="clickable" onclick="scrollToParagraph5()">Biosensor Placement</span></p>
+            <div class="spacer"></div>
+            <hr style="margin: 0;">
+            <p><span class="clickable" onclick="scrollToParagraph6()">Applications of Biosensors  </span></p>
+            <div class="spacer"></div>
+            <hr style="margin: 0;">
+         </div>
+         <div style="background-color: white;padding-left: 30px;padding-top: 30px;padding-bottom: 30px;">
+            <p id="targetParagraph">
+            <p style="font-weight: bold;font-size: 18px">
+            <h3>What is a biosensor? </h3></p>
+            <p>
+               <br>Definition
+               <br>•	A biosensor is an analytical device used to detect a chemical substance (called analyte).
+               <br>•	It combines:
+               <br>o	A biological component (e.g., enzymes, DNA, antibodies)
+               <br>o	With a physicochemical detector (transducer).
+               </p>
+            </p>
+            <p id="targetParagraph1">
+            <p style="font-weight: bold;font-size: 18px">
+            </p>
+            <ul>
+               <br>
+               <h3> Main components of a biosensor</h3>
+               <p> <br>a. Biological Element (Bioreceptor)
+                  <br>•	Can be:
+                  <br>Tissue, microorganisms, organelles, cell receptors, enzymes, antibodies, nucleic acids, etc.
+                  <br>•	It interacts with or binds the analyte.
+                  <br>•	Can also be synthetically created using biological engineering.
+               <br>b. Transducer (Detector Element)
+                  <br>•	Converts biological response into a measurable signal.
+                  <br>•	Works using physicochemical methods like:
+                  <br>o	Optical
+                  <br>o	Piezoelectric
+                  <br>o	Electrochemical
+                  <br>o	Electrochemiluminescence
+               <br> c.Electronics and Display Unit
+                  <br>•	Signal from the transducer is amplified and processed.
+                  <br>•	Results are displayed in a user-friendly way.
+                  <br>•	Sometimes includes both the transducer + sensitive element in one unit (e.g., holographic sensor).
+                  <br>•	The reader device is often the costliest part of a biosensor.
+                  <br>•	Can be custom-designed to suit different working principles. 
+               </p>
+               <p><br>.
+               <h3> Complete Biosensor System Includes</h3>
+               <br>1.	Bioreceptor (enzyme / antibody / cell / DNA / aptamer)
+               <br>2.	Transducer (semiconducting material / nanomaterial)
+               <br>3.	Electronic system
+               <br>o	Amplifier
+               <br>o	Signal processor
+               <br>o	Display </p>
+               <br>
+               <h3>Biosensors used for screening combinatorial DNA libraries</h3>
+               </p>
+               <img src="biosensors_used_dna.png"height="230px" width="350px" style="margin-left:35%;">
+               <p>
+               <p>
+               <h3><br>Antibody/Antigen Interactions: Immunosensors</h3>
+               <br>•	Use the lock-and-key model: Antibody binds only to a specific antigen.
+               <br>•	Binding causes a physicochemical change, detected using tracers (e.g., fluorescent tags, enzymes, or radioisotopes).
+               <br>•	 Limitations:
+               <br>o	Sensitive to pH, temperature, solvents, ultrasonic waves.
+               <br>•	 Use in Diagnostics:
+               <br>o	Widely used in serology testing (e.g., COVID-19 antibody tests). </p>
+               <p>
+               <h3><br>Artificial Binding Proteins</h3>
+               <br>•	Problem with antibodies:
+               <br>o	Large, less stable, expensive, and need disulfide bonds.
+               <br>•	 Solutions:
+               <br>o	Engineered fragments (Fab, scFv, VH, VHH).
+               <br>o	Artificial proteins using display techniques (e.g., phage, yeast, ribosome display).
+               <br>•	 Benefits:
+               <br>o	Smaller, more stable, easy to mass-produce.
+               o	Ideal for biosensor development. </p>
+               <p>
+               <h3><br>. Enzymatic Interactions</h3>
+               <br>•	Enzymes act as bioreceptors due to:
+               <br>o	Specific binding + catalytic activity.
+               <br>•	 Modes of detection:
+               <br>1.	Convert analyte into a detectable product.
+               <br>2.	Detect inhibition or activation of enzyme.
+               <br>3.	Monitor enzyme property changes.
+               <br>•	 Advantages:
+               <br>o	High reaction rate, detects wide analytes, reusable, high sensitivity.
+               <br>•	Limitation: Enzyme stability affects sensor lifetime.</p>
+               <p>
+               <h3><br>Affinity Binding Receptors</h3>
+               <br>•	Work like antibodies, but with weaker binding constants (reversible).
+               <br>•	Example: Concanavalin A for glucose detection.
+               <br>•	Advantages:
+               <br>o	Non-destructive detection.
+               <br>o	Simple reversible binding allows continuous sensing.</p>
+               <p>
+               <h3><br>Nucleic Acid Interactions</h3>
+               <br>a. Genosensors : use DNA base-pairing:
+               <br>•	Target DNA/RNA binds with complementary DNA.
+               <br>•	Detected optically (e.g., fluorescence).
+               <br>b. Aptasensors : use aptamers:
+               <br>•	Aptamers = DNA/RNA molecules that bind targets (like antibodies).
+               <br>•	Detection: Fluorescence, metal nanoparticles, electrochemical methods.
+               <br>•	Can be combined with DNAzymes (signal generation + target recognition).</p>
+               <p>
+               <h3><br> Epigenetic Detection</h3>
+               <br>•	Detect DNA methylation, histone modifications using optical resonators.
+               <br>•	Potential use in cancer diagnosis from body fluids.
+               <br>•	Aim: Portable, disposable, easy-to-use devices.</p>
+            </ul>
+            </p>
+            <p id="targetParagraph2">
+            <p style="font-weight: bold;font-size: 18px">.
+            <h1>Types of bioreceptors</h1>
+            </p>
+            <ul>
+               <p>
+               <h3><br>Organelles as Bioreceptors</h3>
+               <br>•	Organelles (e.g., mitochondria) are used for:
+               <br>o	Calcium sensing - detect calcium ion concentration using mitochondrial response.
+               <br>o	Water pollution detection - mitochondrial swelling from detergent exposure changes absorbance.
+               <br>•	High sensitivity due to spatial resolution.
+               </p>
+               <p>
+               <h3><br>Cells as Bioreceptors</h3>
+               <br>•	Live cells respond to environmental changes.
+               <br>•	Advantages:
+               <br>o	Easy immobilization, longer active period, reusable.
+               <br>•	Uses:
+               <br>o	Detect toxicity, stress, herbicides, drug effects.
+               <br>o	Example: Microalgae fluorescence detects herbicide at sub-ppb level.
+               <br>o	Monitor microbial corrosion using oxygen consumption rate of bacteria.
+               </p>
+               <p> 
+               <h3><br>Tissues as Bioreceptors</h3>
+               <br>•	Used due to natural enzyme abundance.
+               <br>•	Advantages:
+               <br>o	Easy to immobilize, stable, inexpensive.
+               <br>o	No need to purify enzymes.
+               <br>o	Provide a wide range of choices for biosensing.
+               <br>•	 Disadvantages:
+               <br>o	Less specific, slower response due to internal transport.</p>
+               <h3><br>Microbial Biosensors</h3>
+               <br>•	Use bacteria that respond to specific analytes.
+               <br>•	Example: Arsenic detection using ars operon in bacteria.
+            </ul>
+            </p>
+            <p id="targetParagraph3">
+            <p style="font-weight: bold;font-size: 18px">
+            <h3> Surface Attachment of Biological Elements</h3>
+            </p><p>
+            <h3>Purpose: </h3>
+            <br>Attaching biological molecules (like proteins, cells, etc.) to a sensor surface is essential for biosensor function.
+            </p>
+            <h3>Surface Functionalization:</h3>
+            <br>o	Common on materials like silicon, polymer, or glass.
+            <br>o	Use materials like polylysine, aminosilane, epoxysilane, nitrocellulose to coat the surface.</p>
+            <p><br>
+            <h3>Fixing Agents:</h3>
+            <br>o	Layer-by-layer deposition with charged polymers can further stabilize the attachment.</p>
+            <p><br>
+            <h3>3D Lattices:</h3>
+            <br>o	Hydrogels/Xerogels are used to trap biomolecules.
+            <br>o	Sol-gel is common (uses TMOS/TEOS).
+            <br>o	Biological elements are held:
+            <br>	Chemically: Strong bonds
+            <br>	Physically: Trapped in pores</p>
+            <p><br>
+            <h3>Acrylate Hydrogels:</h3>
+            <br>o	Set under mild conditions.
+            <br>o	Polymerized by:
+            <br>	Radicals (e.g., persulfate + TEMED)
+            <br>	Light (using photoinitiators like DMPA)</p>
+            <p><br>
+            <h3>Smart Materials:</h3>
+            <br>o	Mimic biological sites and can act as biosensors using only active/catalytic parts of biomolecules.
+            <br>Sensing negatively charged exosomes bound a graphene surface</p>
+            </p>
+            <img src="Sensing_negatively_charged.png"height="230px" width="350px" style="margin-left:35%;">
+            <p>
+            </p>
+            <p id="targetParagraph4">
+            <p style="font-weight: bold;font-size: 18px">
+            <h3>Types of biotransducers</h3>
+            </p>
+            <ul>
+               <p> <br>
+               <h3>Biotransducers in Biosensors</h3>
+               <br>A biotransducer converts biological interaction into a measurable signal.</p>
+               <p><br>
+               <h3>Types of Biotransducers:</h3>
+               <br>1.	Electrochemical
+               <br>2.	Optical
+               <br>3.	Electronic
+               <br>4.	Piezoelectric
+               <br>5.	Gravimetric
+               <br>6.	Pyroelectric
+               <br>7.	Magnetic</p>
+               <p><br>
+               <h3>Electrochemical Biosensors</h3>
+               <br>1.	Working Principle:
+               <br>o	Based on redox enzyme reactions producing/consuming electrons.
+               <br>o	Measures current or voltage related to analyte concentration.
+               <br>2.	Design:
+                  <br>o	3 electrodes: Reference, Working, Counter.
+                  <br>o	May use field-effect transistors (FETs) for label-free detection.
+               <br>3.	Potentiometric Sensors:
+                  <br>o	Give logarithmic response at zero current.
+                  <br>o	Often screen-printed with conducting polymers.
+               <p><br>
+               <h3>Impedance Biosensors:</h3>
+               <br>o	Detect changes in electrical impedance (e.g., using nanoporous membranes).</p>
+               <p><br>
+               <h3>Ion Channel Switch (ICS):</h3>
+               <br>o	Ion channels in membranes respond to target binding.
+               <br>o	Conductance changes = signal.
+               <br>o	Example: Gramicidin used in tethered bilayers.</p>
+               </p>
+               <p><br>ICS open</p>
+               <img src="open ics.png"height="230px" width="350px" style="margin-left:35%;">
+               <p></p>
+               <p><br>ICS  close</p>
+               <img src="close ics.png"height="230px" width="350px" style="margin-left:35%;">
+               <p>
+               <p> <h3>Reagentless Fluorescent Biosensors (RF Biosensors)</h3>
+               <p><br>1.	Working Principle:
+                  <br>o	No extra reagents needed.
+                  <br>o	Fluorescence changes when target binds.
+                  <br>2.	Construction:
+                  <br>	Biological receptor + solvatochromic fluorophore.
+                  <br>o	Fluorophore is sensitive to local environment changes.
+                  <br>3.	How Its Made:
+                  <br>o	Modify specific amino acid (cysteine) via mutagenesis.
+                  <br>o	Attach fluorophore at this site.
+                  <br>4.	Benefits:
+                  <br>o	Works in live cells.
+                  <br>o	High sensitivity.
+                  <br>o	Works in complex mixtures (e.g., blood).
+               </p>
+               <p>
+               <h3>Magnetic Biosensors</h3>
+               <br>1.	Use magnetic particles (nano/microparticles with bioreceptors).
+               <br>2.	Detection Based on:
+               <br>o	Changes in magnetic properties.
+               <br>o	Measured using:
+               <br>	AC susceptometry
+               <br>	Hall effect sensors
+               <br>	Giant magnetoresistance devices</p>
+               <p>
+               <h3>Other Types of Biosensor</h3>
+               </p>
+               <p><br>Piezoelectric
+                  <br>•	Use quartz crystals.
+                  <br>•	Binding analyte changes crystal resonance frequency.
+                  <br>•	Surface Acoustic Wave (SAW) increases sensitivity.
+               </p>
+               <p><br>Electrochemiluminescence (ECL)
+                  <br>•	Light emitted by chemical reaction triggered by electric signal.
+                  <br>•	High signal-to-noise ratio.
+                  <br>•	Widely used in immunoassays.
+               </p>
+               <p><br> Thermometric
+                  <br>•	Rare.
+                  <br>•	Measures temperature change due to biochemical reaction.
+               </p>
+               <p><br>BioFET :MOSFET-Based Biosensors</p>
+               <br>History & Invention
+               <br>MOSFET was invented between 1955-1960 at Bell Labs.
+               <br>•	The first biosensor was made in 1962 by Leland C. Clark and Champ Lyons.
+               <br>•	BioFETs were later developed by combining biosensing with MOSFET technology.
+               <p><br>. What is a BioFET?</p>
+               <br>•	A BioFET is a biosensor that uses a MOSFET structure to detect biological or chemical substances.
+               <br>•	It works by converting biological signals into electrical signals.
+               <p><br>First BioFET -ISFET</p>
+               <br>•	Invented by Piet Bergveld in 1970.
+               <br>•	Used for electrochemical sensing (e.g., pH, glucose).
+               <br>•	Has no metal gate -replaced by:
+               <br>o	Ion-sensitive membrane
+               <br>o	Electrolyte solution
+               <br>o	Reference electrode
+               <p><br>Applications of ISFET</p>
+               <br>•	DNA hybridization detection
+               <br>•	Blood biomarker and antibody detection
+               <br>•	Glucose monitoring
+               <br>•	pH sensing
+               <br>•	Genetic testing
+               <p><br>Other BioFET Types</p>
+               <br>•	ADFET (Adsorption FET) - 1974 -detects adsorbed molecules.
+               <br>•	GASFET - gas sensor FET.
+               <br>•	PRESSFET -pressure sensor FET.
+               <br>•	ChemFET - chemical FET.
+               <br>•	REFET - reference ISFET.
+               <br>•	ENFET - enzyme-modified FET.
+               <br>•	IMFET - immunologically modified FET.
+               <br>•	DNAFET, GenFET, CPFET -for DNA, genes, and cell potential detection (developed after 2000).
+            </ul>
+            </p>      
+            <p id="targetParagraph5">
+            <p style="font-weight: bold;font-size: 18px">
+            <h3>Biosensor Placement </h3>
+            </p>
+            <ul>
+            <p>
+            <p><br>Depends on Application Area
+               <br>•	Biotechnology
+               <br>•	Agriculture
+               <br>•	Food technology
+               <br>•	Biomedicine
+            </p>
+            <p><br>
+            <h3>In Medical Applications -2 Types</h3>
+            <p><br>In Vitro Biosensors
+            <br>•	Work outside the body (in test tube or petri dish).
+            <br>•	Uses a bioreceptor and transducer.
+            <br>•	Example: glucose biosensor for blood test.
+            <br>•	Useful for Point-of-Care Testing (POCT).
+            <br>•	Example: rapid HIV test in remote areas.</p>
+            <br>In Vivo Biosensors
+               <br>•	Implanted inside the body.
+               <br>•	Used for continuous monitoring.
+               <br>•	Example: glucose monitoring in subcutaneous tissue.</p>
+            <p><br>
+            <h3>Requirements for In Vivo Biosensors</h3>
+            <br>•	Must be sterilized to avoid infection.
+            <br>•	Must be biocompatible (no harm to body).
+            <br>•	Should be long-lasting and avoid failure.
+            <br>•	Must be removable in case of failure.</p>
+            <br> Example of Implantable Biosensor
+               <br>•	Used for glucose monitoring.
+               <br>•	Made with a titanium (Ti) case, antenna, and sensor probe.
+               <br>•	Data is sent wirelessly using 402-405 MHz medical band.
+               <br>•	Designed to work for 1 year.
+            </p>
+            </p>
+            </u1>
+            <p id="targetParagraph6">
+            <p style="font-weight: bold;font-size: 18px">
+            <h3>Applications of Biosensors </h3>
+            </p>
+            <ul>
+               <p>
+               <p>
+               <h3>Medical & Clinical Applications</h3>
+               <br>•	Blood Glucose Monitoring: Using glucose oxidase for diabetes management.
+               <br>•	COVID-19 Detection: Face mask biosensors and ROSALIND 2.0 to detect SARS-CoV-2.
+               <br>•	Cancer Detection:
+               <br>o	Breast Cancer: Detecting metastatic cells using quartz crystal microbalance.
+               <br>o	Brain Tumor Diagnosis: Using graphene field-effect transistors (GFETs).
+               <br>•	Cellular Signaling Monitoring:
+               <br>o	Detecting molecules like cAMP in living cells using protein-based biosensors.
+               <br>•	Drug Discovery:
+               <br>o	Protein biosensors help in screening drugs by monitoring cellular reactions.
+               </p>
+               <p>
+               <h3>Environmental Monitoring</h3>
+               <br>•	Water Quality Testing:
+               <br>o	Detecting toxins, pollutants, and bacterial contamination.
+               <br>o	ROSALIND 2.0 detects industrial pollutants like copper and pharmaceuticals in water.
+               <br>•	Airborne Pathogen Detection:
+               <br>o	Portable air samplers + biosensors for eDNA detection (environmental DNA).
+               <br>•	Pesticide Detection:
+               <br>	Detecting harmful chemicals in water and air samples.
+               </p>
+               <p>
+                <br> Food and Agriculture
+                <br>•	Milk Quality Check:
+                <br>	Detecting milk proteins using gold-absorbing optical biosensors.
+                <br>•	Food Toxin Detection:
+                <br>o	Detecting glucose and toxins in food via fluorescent biosensors.
+                <br>•	Agricultural Monitoring:
+                <br>o	Detecting pesticide residues or plant diseases using aptamer-based biosensors.
+               </p>
+               <p>
+                <br>Research & Laboratory Use
+                <br>•	Biomolecular Interaction Studies:
+                <br>o	SPR and IRIS sensors used in studying protein-DNA or antibody-antigen interactions.
+                <br>•	Pathogen and DNA Mutation Analysis:
+                <br>o	DNA nanoantennas help detect changes in DNA shape or function.
+               </p>
+               <p><br>
+               <h3>Wearable & Smart Devices</h3>
+               <br>•	Wearable Health Sensors:
+               <br>o	Face masks, patches, and smart wearables to detect viruses, bacteria, or chemical exposure.
+               <br>•	Electronic Skins & Robots:
+               <br>o	Biosensors embedded in artificial skin for human-robot interfaces or medical touch sensing.
+               </p>
+               <p><br>
+               <h3>Future Technologies</h3>
+               <br>•	Graphene-based FETs: For ultra-sensitive cancer diagnostics.
+               <br>•	DNA Origami Sensors: For designing smart nanoscale biosensors.
+               <br>•	Optical Nanoantennas: For real-time conformation sensing of biomolecules.
+               <p></p>
+               </p>
+            </ul>
+         </div>
+         </p>
+      </div>
+   </body>
+</html>

@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>electroyodha.com</title>
+        <style>
+            .mainHeader {
+            color: rgb(0, 0, 0);
+            text-align: center;
+            padding: 10px;
+            font-size: 30px;
+            font-family: 'Times New Roman', Times, serif;
+            font-weight: bolder;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            position: relative;
+            }
+            .bodyAccessButtons {
+            border: none;
+            font-weight: bold;
+            width: 150px;
+            height: 40px;
+            cursor: pointer;
+            font-family: 'Times New Roman', Times, serif;
+            }
+            .bodyAccessButtons:hover {
+            background-color: #a9a9a9c8;
+            }
+            .bodyAccessButtons:active {
+            box-shadow: 1px #666;
+            transform: translateY(2px);
+            }
+            .search-container {
+            position: absolute;
+            top: 30px;
+            right: 30px;
+            display: flex;
+            align-items: center;
+            }
+            .search-icon {
+            cursor: pointer;
+            width: 30px;
+            height: 30px;
+            border: none;
+            background: none;
+            padding: 0;
+            margin-left: 5px;
+            }
+            .search-input {
+            display: none;
+            padding: 10px;
+            font-size: 16px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            margin-left: 5px;
+            }
+            .search-container:focus-within .search-input {
+            display: inline-block;
+            }
+            .electronicComponentsStyles {
+            padding-left: 50px;
+            margin-top: 20px;
+            }
+            .networkAnalysisStyles {
+            padding: 0px;
+            margin-top: 0px;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="mainHeader">
+            <a href="homePage.html">
+            <img src="electroYodha.png" width="440px" height="90px" alt="">
+            </a>
+            <p style="font-family: 'Times New Roman', Times, serif; font-size: 15px; margin-top: 0;">Environment to meet the hardware</p>
+            <div class="search-container" tabindex="0">
+                <input type="text" placeholder="Search" class="search-input">
+                <button class="search-icon">
+                <img src="searchIcon.png" alt="Search" style="width: 100%; height: 100%;">
+                </button>
+            </div>
+        </div>
+    </body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Battery</title>
+        <style>
+            body {
+            font-family: 'Times New Roman', Times, serif;
+            margin: 0;
+            padding: 0;
+            background-color: #d3d0d0;
+            }
+            .container {
+            width: 80%;
+            margin: auto;
+            text-align: center;
+            padding: 20px;
+            }
+            header {
+            background: #7e7d7d;
+            color: #fcf6f6;
+            padding: 20px;
+            text-align: center;
+            font-size: 24px;
+            }
+            .questions {
+            background: rgb(242, 240, 240);
+            padding: 20px;
+            box-shadow: 5px 5px 10px rgba(148, 49, 10, 0.1);
+            border-radius: 5px;
+            margin: 20px auto;
+            border: 2px solid rgb(244, 243, 243);
+            text-align: left;
+            }
+            .questions a {
+            display: block;
+            padding: 10px;
+            text-decoration: none;
+            color: #0c0b0b;
+            border-bottom: 1px solid #ccc;
+            }
+            .questions a:last-child {
+            border-bottom: none;
+            }
+            .questions a:hover {
+            color: #007bff;
+            }
+            .answers {
+            text-align: left;
+            background: #fff;
+            padding: 20px;
+            margin-top: 20px;
+            border-radius: 5px;
+            }
+            .highlight {
+            background-color: rgb(185, 185, 183);
+            transition: background-color 0.5s ease-in-out;
+            }
+            table {
+            width: 100%;
+            border-collapse: collapse;
+            }
+            th, td {
+            border: 1px solid #ddd;
+            padding: 8px;
+            text-align: left;
+            }
+            th {
+            background-color: #f2f2f2;
+            }
+        </style>
+    </head>
+    <body>
+        <header>
+            <h1>Computer Power Supply Unit (PSU)</h1>
+        </header>
+        <div class="container">
+        <div class="questions">
+            <a href="#PSU">What is PSU?</a>
+            <a href="#principle">How a Computer PSU Works (SMPS Principle)</a>
+            <a href="#chars">Key Characteristics and Considerations:</a>
+            <a href="#ATX">ATX Standard (Latest Versions)</a>
+        </div>
+        <div class="answers">
+        <h2 id="PSU">What is PSU?</h2>
+        <p>A Computer Power Supply Unit (PSU) is a critical component in any desktop computer. Its primary function is to convert the alternating current (AC) electricity from your wall socket into the various low-voltage direct current (DC) voltages that the computer's components (motherboard, CPU, GPU, hard drives, etc.) require to operate. Modern computer PSUs universally use switched-mode power supply (SMPS) technology for high efficiency. </p>
+        <h2 id="principle">How a Computer PSU Works (SMPS Principle)</h2>
+        <p>
+        <p>A computer Power Supply Unit (PSU) efficiently converts incoming AC power into the various DC voltages needed by your computer's components. It achieves this through a series of stages, primarily utilizing Switch Mode Power Supply (SMPS) principles:</p>
+        <ul>
+            <li>
+                <strong>AC to DC Rectification:</strong> The incoming AC power (for example, 230V from the wall in India) is first converted into high-voltage Direct Current (DC). This is the essential first step to prepare the power for subsequent processing.
+            </li>
+            <li>
+                <strong>Switching:</strong> This high-voltage DC is then rapidly switched on and off by power transistors at a very high frequency, typically ranging from tens to hundreds of kilohertz. This rapid switching is key to the PSU's high efficiency, as it minimizes energy loss as heat.
+            </li>
+            <li>
+                <strong>Transformer (for Isolation and Voltage Conversion):</strong> The high-frequency pulsating DC is fed into a high-frequency transformer. This transformer performs two crucial roles:
+                <ul>
+                    <li>It steps down the voltage to the various low DC levels required by computer components, such as +12V, +5V, +3.3V, and a +5V standby voltage.</li>
+                    <li>It provides essential electrical isolation between the dangerous high-voltage mains power and the sensitive, user-accessible computer components, enhancing safety.</li>
+                </ul>
+            </li>
+            <li>
+                <strong>Output Rectification and Filtering:</strong> The stepped-down AC output from the transformer's secondary windings is then rectified back into Direct Current (DC). This DC is heavily filtered using capacitors and inductors to remove any ripple and noise, resulting in a clean, stable DC voltage supply for the computer's components.
+            </li>
+            <li>
+                <strong>Regulation and Feedback:</strong> A sophisticated control circuit continuously monitors the PSU's output voltages. This circuit adjusts either the switching frequency or, more commonly, the duty cycle (the proportion of time the switching transistor is "on") to ensure the output voltages remain constant and within specified tolerances, even when the computer's components demand varying amounts of power.
+            </li>
+            <li>
+                <strong>Standby Power:</strong> Modern ATX PSUs always provide a 5V standby ($5VSB$) power rail. This feature allows the motherboard to stay partially powered even when the computer appears to be "off," enabling convenient functions like "Wake-on-LAN" or allowing the system to quickly boot up from a low-power state.
+            </li>
+        </ul>
+        </p>
+        <h2 id="chars">Key Characteristics and Considerations:</h2>
+        <h3>1. Wattage (Power Rating):</h3>
+        <ul>
+            <li>This refers to the maximum continuous power the Power Supply Unit (PSU) can reliably deliver.</li>
+            <li>The required wattage depends heavily on your PC's components, such as the CPU, GPU, and the number of drives. For instance, high-end gaming PCs with powerful graphics cards typically need PSUs ranging from <strong>750W to 1200W+</strong>, while a basic office PC might only require <strong>300-500W</strong>.</li>
+            <li>It's generally recommended to choose a PSU that offers a bit more wattage than your estimated peak system consumption. This provides crucial headroom for future upgrades and allows the PSU to operate within its most efficient range, which is typically between <strong>50-75% load</strong>.</li>
+        </ul>
+        <h3>2. Form Factors:</h3>
+        <p>Computer PSUs come in various physical sizes, known as form factors, to accommodate different PC case designs:</p>
+        <ul>
+            <li><strong>ATX (Advanced Technology Extended):</strong> This is the most common form factor for standard desktop PCs. Its typical dimensions are 150mm (W) x 86mm (H) x 140mm (D), though the depth can vary.</li>
+            <li><strong>SFX (Small Form Factor):</strong> Significantly smaller than ATX, SFX PSUs are specifically designed for compact Mini-ITX or other small form factor (SFF) cases. Their typical dimensions are 125mm (W) x 63.5mm (H) x 100mm (D).</li>
+            <li><strong>SFX-L:</strong> A slightly longer version of the SFX standard (125mm W x 63.5mm H x 130mm D). This extended length allows for higher wattage capabilities while still maintaining a compact footprint, suitable for powerful SFF builds.</li>
+            <li><strong>TFX and Flex ATX:</strong> These are even smaller and less common form factors. They are primarily used in highly specialized or ultra-compact pre-built systems where space constraints are extremely tight.</li>
+        </ul>
+        <h3>3. Efficiency Ratings (80 PLUS Certification):</h3>
+        <p>The "80 PLUS" certification program rates a PSU's energy efficiency. A higher efficiency rating means less power is wasted as heat during the AC-to-DC conversion, which offers several benefits:</p>
+        <ul>
+            <li>It leads to lower electricity bills</strong> as less energy is wasted.</li>
+            <li>It results in less heat generated inside your PC case, which can improve component longevity and potentially reduce fan noise.</li>
+            <li>The certification tiers, from least to most efficient, are: 80 PLUS Standard, Bronze, Silver, Gold, Platinum, and Titanium.</li>
+            <li>For example, an 80 PLUS Gold PSU is guaranteed to achieve at least 87% efficiency at 20% load, 90% at 50% load, and 87% at 100% load (based on 115V input).</li>
+            <li>While more efficient PSUs may have a higher upfront cost, the long-term energy savings can often offset this initial investment.</li>
+        </ul>
+        <h3>4. Modularity:</h3>
+        <p>Modularity describes how the cables are attached to the PSU, impacting cable management and internal aesthetics:</p>
+        <ul>
+            <li><strong>Non-Modular:</strong> All cables are permanently attached to the PSU. This is typically the most affordable option, but it can lead to significant cable clutter inside your PC case, potentially affecting airflow and aesthetics.</li>
+            <li><strong>Semi-Modular:</strong> With semi-modular PSUs, essential cables (like the 24-pin motherboard and 4/8-pin CPU connectors) are permanently attached, while other cables (PCIe, SATA, Molex) are detachable. This offers a good balance between cost and improved cable management.</li>
+            <li><strong>Fully Modular:</strong> In a fully modular PSU, all cables are detachable. This provides the best possible cable management, allowing you to connect only the cables you need. It also significantly improves airflow and aesthetics, though it's typically the most expensive option.</li>
+        </ul>
+        <h3>5. Connectors:</h3>
+        <p>Computer PSUs come with a variety of connectors to power different components within your system:</p>
+        <ul>
+            <li><strong>20+4 Pin ATX (Main Motherboard Power):</strong> This is the primary connector providing power to the motherboard. Its 20+4 pin design ensures compatibility with both older 20-pin and modern 24-pin motherboard power sockets.</li>
+            <li><strong>4+4 Pin EPS (CPU Power):</strong> This connector delivers dedicated power to the CPU. Many modern high-end CPUs often require an 8-pin connector, which is formed by combining these two 4-pin sections.</li>
+            <li><strong>6+2 Pin PCIe (Graphics Card Power):</strong> These connectors supply power to dedicated graphics cards. High-end GPUs may require multiple 8-pin or 6+2 pin connectors. The latest standard for very high-power graphics cards, integrated into the ATX 3.0/3.1 specifications, is the <strong>12V-2x6</strong> connector (formerly known as 12VHPWR).</li>
+            <li><strong>SATA Power:</strong> These are flat, L-shaped connectors specifically designed to provide power to SATA hard drives, Solid State Drives (SSDs), and optical drives.</li>
+            <li><strong>Molex (4-pin Peripheral):</strong> An older type of connector, less common for drives today, but still used for some case fans, lighting strips, or older peripheral devices.</li>
+            <li><strong>Floppy Drive Connector (Berg):</strong> This connector is almost entirely obsolete and rarely found in modern PC builds, though some older PSUs might still include one for legacy compatibility.</li>
+        </ul>
+        <h2 id="ATX">ATX Standard (Latest Versions)</h2>
+        <p>Intel's ATX (Advanced Technology Extended) standard is crucial as it dictates the layout and power requirements for motherboards and Power Supply Units (PSUs). This standard has undergone significant evolution to keep pace with advancing hardware technology:</p>
+        <h3>1. ATX 2.x:</h3>
+        <ul>
+            <li>This was the most widely used previous standard for PSUs.</li>
+            <li>Its primary focus was on ensuring good efficiency and stability for the computing hardware of its time.</li>
+        </ul>
+        <h3>2. ATX 3.0 (March 2022) & ATX 3.1 (September 2023):</h3>
+        <p>These are significant updates designed to address the increasing power demands and severe transient power spikes of modern high-end graphics cards, particularly those in Nvidia's RTX 30 and 40 series. Key features and improvements include:</p>
+        <ul>
+            <li>
+                <strong>12V-2x6 (formerly 12VHPWR) Connector:</strong>
+                <ul>
+                    <li>This is a new 12-pin power connector (with 4 additional sense pins) specifically designed to deliver substantial power, capable of providing up to 600W to a single graphics card.</li>
+                    <li>The updated 12V-2x6 specification in ATX 3.1 includes design improvements aimed at enhancing safety and connection reliability.</li>
+                </ul>
+            </li>
+            <li>
+                <strong>Increased Transient Power Delivery:</strong>
+                <ul>
+                    <li>ATX 3.0/3.1 compliant PSUs are required to handle extreme power spikes. They must be able to deliver up to 200% of their nominal power for very short durations (e.g., 100 microseconds) without tripping overload protection or causing system instability.</li>
+                </ul>
+            </li>
+            <li>
+                <strong>Improved Efficiency at Low Loads:</strong>
+                <ul>
+                    <li>The new standards also emphasize better efficiency when the system is idling or under very light loads, contributing to overall energy savings in common usage scenarios.</li>
+                </ul>
+            </li>
+        </ul>
+        <h3>Choosing Your Computer Power Supply</h3>
+        <p>When selecting a computer power supply, it's essential to consider several factors to ensure optimal performance, stability, and longevity for your system:</p>
+        <ul>
+            <li>Always evaluate your current and future component needs to determine the appropriate wattage.</li>
+            <li>Think about your desired cable management. Fully modular PSUs offer the best aesthetics and airflow, while non-modular options are more budget-friendly.</li>
+            <li>Consider your budget, but remember that investing in a quality PSU with a good efficiency rating can lead to significant long-term benefits.</li>
+        </ul>
+        <p>Ultimately, a high-quality PSU can save you money on electricity, provide more stable and reliable power to your components, and potentially extend the overall lifespan of your entire computer system.</p>
+        <script>
+            document.querySelectorAll(".questions a").forEach(link => {
+               link.addEventListener("click", function(event) {
+                   event.preventDefault();
+                   let targetId = this.getAttribute("href").substring(1);
+                   let targetElement = document.getElementById(targetId);
+                   
+                   document.querySelectorAll(".answers h2").forEach(el => {
+                       el.classList.remove("highlight");
+                   });
+            
+                   targetElement.scrollIntoView({ behavior: "smooth", block: "start" });
+            
+                   setTimeout(() => {
+                       targetElement.classList.add("highlight");
+                   }, 500);
+            
+                   setTimeout(() => {
+                       targetElement.classList.remove("highlight");
+                   }, 2000);
+               });
+            });    
+        </script>
+    </body>
+</html>

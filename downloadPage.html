@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>HTML Topic-wise Downloads</title>
+  <style>
+    body {
+        font-family: 'Times New Roman', Times, serif;
+        background-color: #d3d0d0 ;
+        margin: 0;
+        padding: 0;
+    }
+
+    h1 {
+        text-align: center;
+        color: #2c3e50;
+        margin: 0%;
+    }
+
+    .container {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .card {
+        background-color: #fff;
+        border-radius: 12px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        width: 300px;
+        transition: transform 0.2s;
+        align-items: center;
+        padding: 20px;
+        text-align: center;
+    }
+
+    .card:hover {
+        transform: translateY(-5px);
+    }
+
+    .card h2 {
+        font-size: 20px;
+        color: #007acc;
+        margin-bottom: 15px;
+    }
+
+    .download-btn {
+        display: inline-block;
+        margin: 5px 5px 5px 0;
+        padding: 10px 14px;
+        background-color: #28a745;
+        color: white;
+        border-radius: 5px;
+        text-decoration: none;
+        font-size: 14px;
+    }
+
+    .download-btn:hover {
+        background-color: #218838;
+    }
+
+    @media (max-width: 768px) 
+    {
+      .card 
+      {
+            width: 100%;
+      }
+    }
+    .mainHeader {
+            color: rgb(0, 0, 0);
+            text-align: center;
+            padding: 10px;
+            font-size: 30px;
+            font-family: 'Times New Roman', Times, serif;
+            font-weight: bolder;
+            display: flex; 
+            flex-direction: column; 
+            align-items: center;
+            position: relative;
+        }
+
+        .bodyAccessButtons {
+            border: none; 
+            font-weight: bold;
+            width: 150px;
+            height: 40px;
+            cursor: pointer;
+            font-family: 'Times New Roman', Times, serif;
+        }
+
+        .bodyAccessButtons:hover {
+            background-color: #a9a9a9c8;
+        }
+
+        .bodyAccessButtons:active {
+            box-shadow: 1px #666;
+            transform: translateY(2px);
+        }
+
+        .search-container {
+            position: absolute; 
+            top: 30px; 
+            right: 30px; 
+            display: flex; 
+            align-items: center;
+        }
+
+        .search-icon {
+            cursor: pointer;
+            width: 30px; 
+            height: 30px; 
+            border: none;
+            background: none;
+            padding: 0;
+            margin-left: 5px; 
+        }
+
+        .search-input {
+            display: none; 
+            padding: 10px;
+            font-size: 16px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            margin-left: 5px;
+        }
+
+        .search-container:focus-within .search-input {
+            display: inline-block; 
+        }
+
+
+        .zoom-img 
+        {
+            
+            overflow: hidden;
+        }
+
+        .zoom-img img 
+        {
+            transition: all .3s ease;
+        }
+
+        .zoom-img img:hover 
+        {
+            transform: scale(1.1);
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+        }
+    </style>
+    <script>
+        document.getElementById("home_page").onclick = function () 
+        {
+            window.location.href = "homePage.html";
+        };
+    </script>
+</head>
+<body>
+    <div class="mainHeader">
+        <a href="homePage.html">
+            <img src="electroYodha.png" width="440px" height="90px" alt="">
+        </a>
+        <p style="font-family: 'Times New Roman', Times, serif; font-size: 15px; margin-top: 0;">Environment to meet the hardware</p>
+        <div class="search-container" tabindex="0"> 
+            <input type="text" placeholder="Search" class="search-input">
+            <button class="search-icon">
+                <img src="searchIcon.png" alt="Search" style="width: 100%; height: 100%;">
+            </button>
+        </div>
+        <div style="text-align: center; padding: 10px;">
+            <button class="bodyAccessButtons" onclick="location.href='homePage.html'">Home</button>
+            <button class="bodyAccessButtons" onclick="location.href='downloadPage.html'">Downloads</button>
+            <button class="bodyAccessButtons" onclick="location.href='aboutUsPage.html'">About Us</button>
+            <button class="bodyAccessButtons" onclick="location.href='contactUsPage.html'">Contact Us</button>
+        </div>
+
+  <h1>Notes Download Page <br><p style="font-size: 35px;">Electronic Components</p></h1>
+
+    <div class="container">
+        <div class="card">
+                <h2>Diodes</h2>
+                <a class="download-btn" href="DiodePdf.pdf" download>Download Notes</a>
+            </div>
+
+            <div class="card">
+                <h2>Battery</h2>
+                <a class="download-btn" href="batteryPdf.pdf" download>Download Notes</a>
+            </div>
+
+            <div class="card">
+                <h2>Capacitors</h2>
+                <a class="download-btn" href="CapacitorPdf.pdf" download>Download Notes</a>
+            </div>
+
+            <div class="card">
+                <h2>Electric Switches</h2>
+                <a class="download-btn" href="electricSwitchPdf.pdf" download>Download Notes</a>
+            </div>
+
+            <div class="card">
+                <h2>Electro Magnets</h2>
+                <a class="download-btn" href="ElectromagnetsPdf.pdf" download>Download Notes</a>
+            </div>
+
+            <div class="card">
+                <h2>IC Gates</h2>
+                <a class="download-btn" href="ICgatePdf.pdf" download>Download Notes</a>
+            </div>
+
+            <div class="card">
+                <h2>Inductors</h2>
+                <a class="download-btn" href="inductorPdf.pdf" download>Download Notes</a>
+            </div>
+
+            <div class="card">
+                <h2>Integrated Circuits</h2>
+                <a class="download-btn" href="IntegratedCircuitsPdf.pdf" download>Download Notes</a>
+            </div>
+
+            <div class="card">
+                <h2>Resistor</h2>
+                <a class="download-btn" href="" download>Download Notes</a>
+            </div>
+
+            <div class="card">
+                <h2>Transformer</h2>
+                <a class="download-btn" href="TransformerPdf.pdf" download>Download Notes</a>
+            </div>
+            
+            <div class="card">
+                <h2>Transistor</h2>
+                <a class="download-btn" href="TransistorPdf.pdf" download>Download Notes</a>
+            </div>
+        </div>
+    </div>
+    <h1><br><p style="font-size: 35px;">Sensors</p></h1>
+    <div class="container">
+        <div class="card">
+            <h2>Accelerometer</h2>
+            <a class="download-btn" href="AccelerometerPdf.pdf" download>Download Notes</a>
+        </div>
+
+        <div class="card">
+            <h2>BioSensor</h2>
+            <a class="download-btn" href="BiosensorPdf.pdf" download>Download Notes</a>
+        </div>
+
+        <div class="card">
+            <h2>Force and Load Sensors</h2>
+            <a class="download-btn" href="forceloadSensorPdf.pdf" download>Download Notes</a>
+        </div>
+
+        <div class="card">
+            <h2>Gas Sensors</h2>
+            <a class="download-btn" href="gassensorPdf.pdf" download>Download Notes</a>
+        </div>
+
+        <div class="card">
+            <h2>Humidity Sensors</h2>
+            <a class="download-btn" href="" download>Download Notes</a>
+        </div>
+
+        <div class="card">
+            <h2>Light Sensor</h2>
+            <a class="download-btn" href="lightsensorPdf.pdf" download>Download Notes</a>
+        </div>
+
+        <div class="card">
+            <h2>Magnetic Sensor</h2>
+            <a class="download-btn" href="MagneticSensorPdf.pdf" download>Download Notes</a>
+        </div>
+
+        <div class="card">
+            <h2>Motion Sensor</h2>
+            <a class="download-btn" href="motionsensorPdf.pdf" download>Download Notes</a>
+        </div>
+
+        <div class="card">
+            <h2>PH Sensor</h2>
+            <a class="download-btn" href="PhSensorPdf.pdf" download>Download Notes</a>
+        </div>
+
+        <div class="card">
+            <h2>Pressure Sensor</h2>
+            <a class="download-btn" href="pressureSensorPdf.pdf" download>Download Notes</a>
+        </div>
+
+        <div class="card">
+            <h2>Sound Sensor</h2>
+            <a class="download-btn" href="SoundSensorPdf.pdf" download>Download Notes</a>
+        </div>
+
+        <div class="card">
+            <h2>Temperature Sensor</h2>
+            <a class="download-btn" href="TemperatureSensorPdf.pdf" download>Download Notes</a>
+        </div>
+
+        <div class="card">
+            <h2>Usage & Difference of Actuator and Sensor</h2>
+            <a class="download-btn" href="usageDiffActuSensorPdf.pdf" download>Download Notes</a>
+        </div>
+    </div>
+    <h1><br><p style="font-size: 35px;">Actuators</p></h1>
+    <div class="container">
+        <div class="card">
+            <h2>Artificial muscle actuators</h2>
+            <a class="download-btn" href="ArtificialMuscleActuatorsPdf.pdf" download>Download Notes</a>
+        </div>
+
+        <div class="card">
+            <h2>Comparison of hydraulic and pneumatic actuators</h2>
+            <a class="download-btn" href="comparisonOfHydrauliAndPnematicActuatorsPdf.pdf" download>Download Notes</a>
+        </div>
+
+        <div class="card">
+            <h2>Electroactive polymer actuators</h2>
+            <a class="download-btn" href="ElectroactivePolymerActuatorPdf.pdf" download>Download Notes</a>
+        </div>
+
+        <div class="card">
+            <h2>Electromagnetic Actuators</h2>
+            <a class="download-btn" href="ElcectromagnetiActuatorsPdf.pdf" download>Download Notes</a>
+        </div>
+
+        <div class="card">
+            <h2>Hydraulic Actuators</h2>
+            <a class="download-btn" href="HydraulicActuatorPdf.pdf" download>Download Notes</a>
+        </div>
+
+        <div class="card">
+            <h2>Piezoelectric Materials</h2>
+            <a class="download-btn" href="PiezoelectricMaterialsPdf.pdf" download>Download Notes</a>
+        </div>
+
+        <div class="card">
+            <h2>Pneumatic Actuators</h2>
+            <a class="download-btn" href="pneumaticActuatorsPdf.pdf" download>Download Notes</a>
+        </div>
+
+        <div class="card">
+            <h2>Relay Actuators</h2>
+            <a class="download-btn" href="relayActuatorPdf.pdf" download>Download Notes</a>
+        </div>
+
+        <div class="card">
+            <h2>Shape memory alloy</h2>
+            <a class="download-btn" href="shapeMemoryAlloyPdf.pdf" download>Download Notes</a>
+        </div>
+
+        <div class="card">
+            <h2>Solenoid Actuators</h2>
+            <a class="download-btn" href="solenoidActuatorPdf.pdf" download>Download Notes</a>
+        </div>
+        
+        <div class="card">
+            <h2>Proximity Sensor</h2>
+            <a class="download-btn" href="ProximitysensorPdf.pdf" download>Download Notes</a>
+        </div>
+
+        <div class="card">
+            <h2>Thermal Expansion actuators</h2>
+            <a class="download-btn" href="" download>Download Notes</a>
+        </div>
+
+        <div class="card">
+            <h2>Usage & Difference of Actuator and Sensor</h2>
+            <a class="download-btn" href="usageDiffActuSensorPdf.pdf" download>Download Notes</a>
+        </div>
+    </div>
+    <h1><br><p style="font-size: 35px;">Power Supply</p></h1>
+    <div class="container">
+        <div class="card">
+            <h2>Computer Power Supply</h2>
+            <a class="download-btn" href="ComputerPowerSupplyUnitPdf.pdf" download>Download Notes</a>
+        </div>
+
+        <div class="card">
+            <h2>DC Power Supply</h2>
+            <a class="download-btn" href="dcpowersupplyPdf.pdf" download>Download Notes</a>
+        </div>
+
+        <div class="card">
+            <h2>Programmable Power Supply</h2>
+            <a class="download-btn" href="programpowersupplyPdf.pdf" download>Download Notes</a>
+        </div>
+
+        <div class="card">
+            <h2>Regulated Linear Power</h2>
+            <a class="download-btn" href="regulatedLinearPowerSupplyPdf.pdf" download>Download Notes</a>
+        </div>
+
+        <div class="card">
+            <h2>Supply (UPS Power Supply)</h2>
+            <a class="download-btn" href="uninterruptiblepowerPdf.pdf" download>Download Notes</a>
+        </div>
+
+        <div class="card">
+            <h2>Switch Mode Power Supply (SMPS)</h2>
+            <a class="download-btn" href="SwitchModePowerSupplyPdf.pdf" download>Download Notes</a>
+        </div>
+
+        <div class="card">
+            <h2>Uninterruptible Power</h2>
+            <a class="download-btn" href="uninterruptiblepowerPdf.pdf" download>Download Notes</a>
+        </div>
+
+        <div class="card">
+            <h2>Unregulated Linear Power Supply</h2>
+            <a class="download-btn" href="UnregulatedLinearPowerSupplyPdf.pdf" download>Download Notes</a>
+        </div>
+
+        <div class="card">
+            <h2>Variable AC Power Supply</h2>
+            <a class="download-btn" href="VariableAcPowerPdf.pdf" download>Download Notes</a>
+        </div>
+    </div>
+</body>
+</html>

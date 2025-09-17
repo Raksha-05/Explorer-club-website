@@ -1,0 +1,678 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resistor Guide </title>
+    <style>
+        :root {
+            --primary: #000000;
+            --secondary: #ffffff;
+            --accent: #222222;
+            --text: #000000;
+            --light-text: #666;
+        }
+        
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text);
+            background-color: #f5f5f5;
+        }
+        
+        header {
+            background-color: var(--secondary);
+            color: rgb(0, 0, 0);
+            padding: 1.5rem 0;
+            box-shadow: 0 2px 10px rgb(255, 255, 255);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+    
+        }
+        
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: rgb(0, 0, 0);
+        }
+        
+        .nav-links {
+            display: flex;
+            list-style: none;
+        }
+        
+        .nav-links li {
+            margin-left: 2rem;
+        }
+        
+        .nav-links a {
+            color: rgb(0, 0, 0);
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        
+        .nav-links a:hover {
+            color: var(--accent);
+        }
+        
+        .hero {
+            background: linear-gradient(135deg, var(--primary), #2c3e50);
+            color: rgb(0, 0, 0);
+            padding: 4rem 0;
+            text-align: center;
+        }
+        
+        .hero h1 {
+            font-size: 2.8rem;
+            margin-bottom: 1rem;
+        }
+        
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        
+        h1, h2, h3, h4 {
+            color: var(--primary);
+        }
+        
+        h2 {
+            font-size: 2.2rem;
+            margin: 2.5rem 0 1.5rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid var(--primary);
+        }
+        
+        h3 {
+            font-size: 1.8rem;
+            margin: 2rem 0 1rem;
+        }
+        
+        h4 {
+            font-size: 1.4rem;
+            margin: 1.5rem 0 0.5rem;
+        }
+        
+        .content-section {
+            background-color: rgb(255, 255, 255);
+            padding: 2.5rem;
+            margin: 2rem 0;
+            border-radius: 8px;
+            
+            box-shadow: 0 2px 15px rgba(0,0,0,0.05);
+        }
+        
+        .card {
+            background-color: var(--secondary);
+            border-radius: 8px;
+            padding: 1.5rem;
+            margin: 1.5rem 0;
+            border-left: 4px solid var(--accent);
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1.5rem 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+        
+        th, td {
+            border: 1px solid #ddd;
+            padding: 0.8rem;
+            text-align: left;
+        }
+        
+        th {
+            background-color: var(--primary);
+            color: white;
+            font-weight: 500;
+        }
+        
+        tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+        
+        .color-code-display {
+            display: flex;
+            justify-content: center;
+            margin: 2rem 0;
+            flex-wrap: wrap;
+        }
+        
+        .color-band {
+            width: 50px;
+            height: 100px;
+            margin: 0 3px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            color: white;
+            text-shadow: 0 0 2px rgba(0,0,0,0.7);
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        
+        .calculator {
+            background-color: var(--secondary);
+            padding: 2rem;
+            border-radius: 8px;
+            margin: 2rem 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+        
+        .form-group {
+            margin-bottom: 1.2rem;
+        }
+        
+        label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+            color: var(--primary);
+        }
+        
+        select, input {
+            width: 100%;
+            padding: 0.8rem;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-size: 1rem;
+        }
+        
+        button {
+            background-color: var(--accent);
+            color: rgb(255, 255, 255);
+            border: none;
+            padding: 0.8rem 1.5rem;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 1rem;
+            font-weight: 600;
+            transition: background-color 0.3s;
+            margin-top: 0.5rem;
+        }
+        
+        button:hover {
+            background-color: #e66b4a;
+        }
+        
+        .result {
+            margin-top: 1.5rem;
+            padding: 1.2rem;
+            background-color: #e8f4f8;
+            border-radius: 4px;
+            display: none;
+        }
+        
+        .example {
+            background-color: #f0f7ff;
+            padding: 1.5rem;
+            border-radius: 8px;
+            margin: 1.5rem 0;
+        }
+        
+        .example h4 {
+            color: var(--primary);
+            margin-bottom: 0.8rem;
+        }
+        
+        .resistor-types {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin: 1.5rem 0;
+        }
+        
+        .resistor-type {
+            background-color: white;
+            border-radius: 8px;
+            padding: 1.5rem;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            border-top: 3px solid var(--accent);
+        }
+        
+        footer {
+            background-color: var(--primary);
+            color: white;
+            text-align: center;
+            padding: 2rem 0;
+            margin-top: 3rem;
+        }
+        
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+            
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+            
+            h2 {
+                font-size: 1.8rem;
+            }
+            
+            .resistor-types {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+   
+  <header>
+        <div class="container">
+          
+           <center> <a class="logo" href="homePage.html">
+                <img src="electroYodha.png" width="440px" height="90px" alt="">
+            </a></center>
+            <nav>
+                
+                <ul class="nav-links">
+                    <li><a href="#basics">Basics</a></li>
+                    <li><a href="#types">Types</a></li>
+                    <li><a href="#color-code">Color Code</a></li>
+                    <li><a href="#calculators">Calculators</a></li>
+                    <li><a href="#connections">Connections</a></li>
+                </ul>
+            </nav>
+        </div>
+      </header>
+   
+    
+
+    <div class="container">
+        <section id="basics" class="content-section">
+            <h2>Resistor Basics</h2>
+            
+            <div class="card">
+                <h3>What is a Resistor?</h3>
+                <p>A resistor is a passive two-terminal electrical component that implements electrical resistance as a circuit element. In electronic circuits, resistors are used to:</p>
+                <ul>
+                    <li>Reduce current flow</li>
+                    <li>Adjust signal levels</li>
+                    <li>Divide voltages</li>
+                    <li>Bias active elements</li>
+                    <li>Terminate transmission lines</li>
+                </ul>
+                <p>They are used in many electronic devices like torches, computers, bulbs, etc.</p>
+            </div>
+            
+            <div class="card">
+                <h3>Ohm's Law</h3>
+                <p>The fundamental relationship between voltage, current and resistance is given by Ohm's Law:</p>
+                <div style="text-align: center; margin: 1.5rem 0;">
+                    <p style="font-size: 1.8rem; font-weight: bold;">V = I × R</p>
+                </div>
+                <p>Where:</p>
+                <ul>
+                    <li><strong>V</strong> is the voltage across the conductor (in volts)</li>
+                    <li><strong>I</strong> is the current through the conductor (in amperes)</li>
+                    <li><strong>R</strong> is the resistance of the conductor (in ohms)</li>
+                </ul>
+                
+                <h4>Example Problems</h4>
+                <div class="example">
+                    <h4>Example 1</h4>
+                    <p>If the resistance of an electric iron is 50Ω and a current of 3.2A flows through the resistance. Find the voltage between two points?</p>
+                    <p><strong>Solution:</strong> V = I × R = 3.2A × 50Ω = 160V</p>
+                </div>
+                
+                <div class="example">
+                    <h4>Example 2</h4>
+                    <p>An EMF source of 8V is connected to a purely resistive electrical appliance. An electric current of 2A flows through it. Calculate the resistance offered by the electrical appliance.</p>
+                    <p><strong>Solution:</strong> R = V/I = 8V/2A = 4Ω</p>
+                </div>
+            </div>
+            
+            <div class="card">
+                <h3>Resistance Properties</h3>
+                <h4>Relation Between Resistance, Length and Cross-Sectional Area</h4>
+                <p>The resistance of a conductor is directly proportional to its length and inversely proportional to its cross-sectional area:</p>
+                <div style="text-align: center; margin: 1.5rem 0;">
+                    <p style="font-size: 1.5rem; font-weight: bold;">R = (ρ × L)/A</p>
+                </div>
+                <p>Where:</p>
+                <ul>
+                    <li><strong>R</strong> is resistance (ohms)</li>
+                    <li><strong>ρ</strong> (rho) is the resistivity of the material (Ω·m)</li>
+                    <li><strong>L</strong> is the length of the conductor (m)</li>
+                    <li><strong>A</strong> is the cross-sectional area (m²)</li>
+                </ul>
+                
+                <h4>Power Dissipation</h4>
+                <p>The power dissipated by a resistor can be calculated using:</p>
+                <div style="text-align: center; margin: 1rem 0;">
+                    <p style="font-size: 1.2rem;">P = I²R = V²/R</p>
+                </div>
+                <p>Where P is power in watts (W).</p>
+            </div>
+        </section>
+        
+        <section id="types" class="content-section">
+            <h2>Types of Resistors</h2>
+            
+            <div class="resistor-types">
+                <div class="resistor-type">
+                    <h3>Fixed Resistors</h3>
+                    <h4>Carbon Composition</h4>
+                    <p><strong>Construction:</strong> Carbon powder with binder</p>
+                    <p><strong>Tolerance:</strong> ±5% to ±10%</p>
+                    <p><strong>Applications:</strong> General purpose circuits</p>
+                    
+                    <h4>Metal Film</h4>
+                    <p><strong>Construction:</strong> Thin metal film on ceramic</p>
+                    <p><strong>Tolerance:</strong> ±1% or better</p>
+                    <p><strong>Applications:</strong> Precision circuits</p>
+                </div>
+                
+                <div class="resistor-type">
+                    <h3>Variable Resistors</h3>
+                    <h4>Potentiometers</h4>
+                    <p><strong>Construction:</strong> Resistive element with sliding contact</p>
+                    <p><strong>Applications:</strong> Volume controls, brightness controls</p>
+                    
+                    <h4>Rheostats</h4>
+                    <p><strong>Construction:</strong> Two-terminal variable resistor</p>
+                    <p><strong>Applications:</strong> Motor speed controls</p>
+                </div>
+                
+                <div class="resistor-type">
+                    <h3>Special Resistors</h3>
+                    <h4>Thermistors</h4>
+                    <p><strong>Types:</strong> NTC (resistance decreases with temperature), PTC (resistance increases)</p>
+                    <p><strong>Applications:</strong> Temperature sensing</p>
+                    
+                    <h4>LDRs</h4>
+                    <p><strong>Characteristics:</strong> Resistance decreases with light intensity</p>
+                    <p><strong>Applications:</strong> Automatic lighting</p>
+                </div>
+                
+                <div class="resistor-type">
+                    <h3>Power Resistors</h3>
+                    <h4>Wire-Wound</h4>
+                    <p><strong>Construction:</strong> Wire wound around ceramic core</p>
+                    <p><strong>Power Rating:</strong> 5W to 50W+</p>
+                    <p><strong>Applications:</strong> Power supplies, amplifiers</p>
+                    
+                    <h4>Metal Oxide</h4>
+                    <p><strong>Characteristics:</strong> High thermal stability</p>
+                    <p><strong>Applications:</strong> High-power circuits</p>
+                </div>
+            </div>
+        </section>
+        
+        <section id="color-code" class="content-section">
+            <h2>Resistor Color Coding</h2>
+            
+            <div class="card">
+                <h3>Color Code Chart</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Color</th>
+                            <th>Digit Value</th>
+                            <th>Multiplier</th>
+                            <th>Tolerance</th>
+                            <th>Temp. Coeff.</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td style="background-color: black; color: white;">Black</td>
+                            <td>0</td>
+                            <td>1</td>
+                            <td>-</td>
+                            <td>-</td>
+                        </tr>
+                        <tr>
+                            <td style="background-color: #964B00; color: white;">Brown</td>
+                            <td>1</td>
+                            <td>10</td>
+                            <td>±1%</td>
+                            <td>±100 ppm/°C</td>
+                        </tr>
+                        <tr>
+                            <td style="background-color: red; color: white;">Red</td>
+                            <td>2</td>
+                            <td>100</td>
+                            <td>±2%</td>
+                            <td>±50 ppm/°C</td>
+                        </tr>
+                        <tr>
+                            <td style="background-color: orange; color: white;">Orange</td>
+                            <td>3</td>
+                            <td>1,000</td>
+                            <td>-</td>
+                            <td>-</td>
+                        </tr>
+                        <tr>
+                            <td style="background-color: yellow;">Yellow</td>
+                            <td>4</td>
+                            <td>10,000</td>
+                            <td>-</td>
+                            <td>-</td>
+                        </tr>
+                        <tr>
+                            <td style="background-color: green; color: white;">Green</td>
+                            <td>5</td>
+                            <td>100,000</td>
+                            <td>±0.5%</td>
+                            <td>±20 ppm/°C</td>
+                        </tr>
+                        <tr>
+                            <td style="background-color: blue; color: white;">Blue</td>
+                            <td>6</td>
+                            <td>1,000,000</td>
+                            <td>±0.25%</td>
+                            <td>±10 ppm/°C</td>
+                        </tr>
+                        <tr>
+                            <td style="background-color: purple; color: white;">Violet</td>
+                            <td>7</td>
+                            <td>10,000,000</td>
+                            <td>±0.1%</td>
+                            <td>±5 ppm/°C</td>
+                        </tr>
+                        <tr>
+                            <td style="background-color: gray; color: white;">Gray</td>
+                            <td>8</td>
+                            <td>100,000,000</td>
+                            <td>±0.05%</td>
+                            <td>-</td>
+                        </tr>
+                        <tr>
+                            <td style="background-color: white;">White</td>
+                            <td>9</td>
+                            <td>1,000,000,000</td>
+                            <td>-</td>
+                            <td>-</td>
+                        </tr>
+                        <tr>
+                            <td style="background-color: gold;">Gold</td>
+                            <td>-</td>
+                            <td>0.1</td>
+                            <td>±5%</td>
+                            <td>-</td>
+                        </tr>
+                        <tr>
+                            <td style="background-color: silver;">Silver</td>
+                            <td>-</td>
+                            <td>0.01</td>
+                            <td>±10%</td>
+                            <td>-</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            
+            <div class="card">
+                <h3>How to Read Color Codes</h3>
+                
+                <h4>4-Band Resistor Example</h4>
+                <p>Let's decode a resistor with these color bands: Red, Blue, Yellow, Gold</p>
+                
+                <div class="color-code-display">
+                    <div class="color-band" style="background-color: red;">Red</div>
+                    <div class="color-band" style="background-color: blue;">Blue</div>
+                    <div class="color-band" style="background-color: yellow;">Yellow</div>
+                    <div class="color-band" style="background-color: gold;">Gold</div>
+                </div>
+                
+                <ol>
+                    <li>Red (1st band): 2</li>
+                    <li>Blue (2nd band): 6</li>
+                    <li>Yellow (3rd band): Multiplier 10,000 (10<sup>4</sup>)</li>
+                    <li>Gold (4th band): Tolerance ±5%</li>
+                </ol>
+                
+                <p><strong>Calculation:</strong> 26 × 10,000 = 260,000Ω (260kΩ) ±5%</p>
+                <p>The actual resistance could be between 247kΩ and 273kΩ.</p>
+                
+                <h4>5-Band Resistor Example</h4>
+                <p>Let's decode: Green, Blue, Brown, Red, Brown</p>
+                
+                <div class="color-code-display">
+                    <div class="color-band" style="background-color: green;">Green</div>
+                    <div class="color-band" style="background-color: blue;">Blue</div>
+                    <div class="color-band" style="background-color: #964B00;">Brown</div>
+                    <div class="color-band" style="background-color: red;">Red</div>
+                    <div class="color-band" style="background-color: #964B00;">Brown</div>
+                </div>
+                
+                <ol>
+                    <li>Green (1st band): 5</li>
+                    <li>Blue (2nd band): 6</li>
+                    <li>Brown (3rd band): 1</li>
+                    <li>Red (4th band): Multiplier 100 (10<sup>2</sup>)</li>
+                    <li>Brown (5th band): Tolerance ±1%</li>
+                </ol>
+                
+                <p><strong>Calculation:</strong> 561 × 100 = 56,100Ω (56.1kΩ) ±1%</p>
+            </div>
+        </section>
+        
+        <section id="calculators" class="content-section">
+            <h2>Resistor Calculators</h2>
+            
+            <div class="calculator">
+                <h3>Color Code Calculator</h3>
+                <div class="form-group">
+                    <label for="band-number">Number of Bands:</label>
+                    <select id="band-number">
+                        <option value="4">4 Bands</option>
+                        <option value="5">5 Bands</option>
+                        <option value="6">6 Bands</option>
+                    </select>
+                </div>
+                
+                <div id="band-selectors"></div>
+                
+                <button id="calculate-btn">Calculate Resistance</button>
+                
+                <div id="result" class="result">
+                    <h4>Result:</h4>
+                    <p id="resistance-value"></p>
+                    <p id="tolerance-value"></p>
+                    <p id="tempco-value" style="display: none;"></p>
+                </div>
+            </div>
+            
+            <div class="calculator">
+                <h3>Ohm's Law Calculator</h3>
+                <div class="form-group">
+                    <label>Calculate:</label>
+                    <select id="ohm-calc-type">
+                        <option value="voltage">Voltage (V = I × R)</option>
+                        <option value="current">Current (I = V ÷ R)</option>
+                        <option value="resistance">Resistance (R = V ÷ I)</option>
+                        <option value="power">Power (P = I²R or V²/R)</option>
+                    </select>
+                </div>
+                
+                <div id="ohm-inputs"></div>
+                
+                <button id="ohm-calculate-btn">Calculate</button>
+                
+                <div id="ohm-result" class="result">
+                    <h4>Result:</h4>
+                    <p id="ohm-result-value"></p>
+                </div>
+            </div>
+        </section>
+        
+        <section id="connections" class="content-section">
+            <h2>Resistor Connections</h2>
+            
+            <div class="card">
+                <h3>Series Connection</h3>
+                <p>When resistors are connected in series, the same current flows through each resistor, but the total resistance increases.</p>
+                
+                <h4>Key Points:</h4>
+                <ul>
+                    <li>Same current flows through all resistors</li>
+                    <li>Total resistance is the sum of individual resistances: R<sub>total</sub> = R<sub>1</sub> + R<sub>2</sub> + R<sub>3</sub> + ... + R<sub>n</sub></li>
+                    <li>Total voltage is the sum of voltages across each resistor</li>
+                </ul>
+                
+                <h4>Example Problem</h4>
+                <div class="example">
+                    <p>A 100Ω resistor is connected in series with a 200Ω resistor. What is the total resistance?</p>
+                    <p><strong>Solution:</strong> R<sub>total</sub> = 100Ω + 200Ω = 300Ω</p>
+                </div>
+            </div>
+            
+            <div class="card">
+                <h3>Parallel Connection</h3>
+                <p>In parallel circuits, multiple resistors are connected across the same two points, meaning each resistor has the same voltage.</p>
+                
+                <h4>Key Points:</h4>
+                <ul>
+                    <li>Same voltage across all resistors</li>
+                    <li>Total current is the sum of currents through each resistor</li>
+                    <li>Total resistance is calculated by: 1/R<sub>total</sub> = 1/R<sub>1</sub> + 1/R<sub>2</sub> + 1/R<sub>3</sub> + ... + 1/R<sub>n</sub></li>
+                    <li>Total resistance is always less than the smallest resistor</li>
+                </ul>
+                
+                <h4>Applications</h4>
+                <ul>
+                    <li>Household electrical systems</li>
+                    <li>Lighting circuits</li>
+                    <li>Power distribution</li>
+                </ul>
+            </div>
+        </section>
+    </div>
+    
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 ResistorGuide. </p>
+            <h5>Developed by  Explorer Team</h5>
+        </div>
+    </footer>
+</body>
+</html>
+    
+    

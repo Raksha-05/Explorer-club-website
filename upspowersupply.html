@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>electroyodha.com</title>
+        <style>
+            .mainHeader {
+            color: rgb(0, 0, 0);
+            text-align: center;
+            padding: 10px;
+            font-size: 30px;
+            font-family: 'Times New Roman', Times, serif;
+            font-weight: bolder;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            position: relative;
+            }
+            .bodyAccessButtons {
+            border: none;
+            font-weight: bold;
+            width: 150px;
+            height: 40px;
+            cursor: pointer;
+            font-family: 'Times New Roman', Times, serif;
+            }
+            .bodyAccessButtons:hover {
+            background-color: #a9a9a9c8;
+            }
+            .bodyAccessButtons:active {
+            box-shadow: 1px #666;
+            transform: translateY(2px);
+            }
+            .search-container {
+            position: absolute;
+            top: 30px;
+            right: 30px;
+            display: flex;
+            align-items: center;
+            }
+            .search-icon {
+            cursor: pointer;
+            width: 30px;
+            height: 30px;
+            border: none;
+            background: none;
+            padding: 0;
+            margin-left: 5px;
+            }
+            .search-input {
+            display: none;
+            padding: 10px;
+            font-size: 16px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            margin-left: 5px;
+            }
+            .search-container:focus-within .search-input {
+            display: inline-block;
+            }
+            .electronicComponentsStyles {
+            padding-left: 50px;
+            margin-top: 20px;
+            }
+            .networkAnalysisStyles {
+            padding: 0px;
+            margin-top: 0px;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="mainHeader">
+            <a href="homePage.html">
+            <img src="electroYodha.png" width="440px" height="90px" alt="">
+            </a>
+            <p style="font-family: 'Times New Roman', Times, serif; font-size: 15px; margin-top: 0;">Environment to meet the hardware</p>
+            <div class="search-container" tabindex="0">
+                <input type="text" placeholder="Search" class="search-input">
+                <button class="search-icon">
+                <img src="searchIcon.png" alt="Search" style="width: 100%; height: 100%;">
+                </button>
+            </div>
+        </div>
+    </body>
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Battery</title>
+        <style>
+            body {
+            font-family: 'Times New Roman', Times, serif;
+            margin: 0;
+            padding: 0;
+            background-color: #d3d0d0;
+            }
+            .container {
+            width: 80%;
+            margin: auto;
+            text-align: center;
+            padding: 20px;
+            }
+            header {
+            background: #7e7d7d;
+            color: #fcf6f6;
+            padding: 20px;
+            text-align: center;
+            font-size: 24px;
+            }
+            .questions {
+            background: rgb(242, 240, 240);
+            padding: 20px;
+            box-shadow: 5px 5px 10px rgba(148, 49, 10, 0.1);
+            border-radius: 5px;
+            margin: 20px auto;
+            border: 2px solid rgb(244, 243, 243);
+            text-align: left;
+            }
+            .questions a {
+            display: block;
+            padding: 10px;
+            text-decoration: none;
+            color: #0c0b0b;
+            border-bottom: 1px solid #ccc;
+            } .questions a:last-child {
+            border-bottom: none;
+            }
+            .questions a:hover {
+            color: #007bff;
+            }
+            .answers {
+            text-align: left;
+            background: #fff;
+            padding: 20px;
+            margin-top: 20px;
+            border-radius: 5px;
+            }
+            .highlight {
+            background-color: rgb(185, 185, 183);
+            transition: background-color 0.5s ease-in-out;
+            }
+        </style>
+    </head>
+    <body>
+        <header>
+            <h1>Unterriptible Power</h1>
+        </header>
+        <div class="container">
+            <div class="questions">
+                <a href="#battery">What is Uninterruptible power?</a>
+                <a href="#cell">Why is uninterruptible power important?</a>
+                <a href="#components">What devices are used to provide uninterruptible power?</a>
+                <a href="#cell_vs_battery"> How does a UPS provide uninterruptible power?</a>
+                <a href="#classification">What is the typical time duration a UPS can supply uninterruptible power?</a>
+                <a href="#reserve_batteries">What are the consequences of not using uninterruptible power in critical systems?</a>
+                <a href="#zinccarbonbattery">What is the role of an inverter in uninterruptible power supply?</a>
+                <a href="#mercuric"> What are the key components of an uninterruptible power supply system?</a>
+                <a href="#cadmium">What are common sources of uninterruptible power?</a>
+                <a href="#silver oxide battery">What are the main applications of uninterruptible power?</a> 
+                <a href="#airbattery">What happens if uninterruptible power is not available?</a>
+                <a href="#maganesebattery">How is uninterruptible power different from regular power supply?</a>
+                <a href="#magnesiumbattery">Can solar power provide uninterruptible power?</a>
+                <a href="#aluminumbattery">Is uninterruptible power always clean and stable?</a>
+                <a href="#lithiumbattery">What technologies help maintain uninterruptible power?</a>
+                <a href="#functions">How does uninterruptible power benefit industries?</a>
+                <a href="#advantages">what are the disadvantages of Uninterruptible power ?</a>
+                <a href="#disadvantages">what are the advantages of Uninterruptible power ?</a>
+            </div>
+            <div class="answers">
+                <h2 id="battery">What is Uninterruptible power?</h2>
+                <img src="upspowersupply1.png" height="230px" width="350px" style="margin-left: 35%;">
+                <p>Uninterruptible power refers to a continuous and stable power supply that remains active even when the main electricity source fails, typically provided by a UPS (Uninterruptible Power Supply) system.</p>
+                <h2 id="cell">Why is uninterruptible power important?</h2>
+                <p>It is essential for critical systems like computers, servers, medical equipment, and communication networks to avoid data loss, downtime, or damage during power interruptions.</p>
+                <h2 id="components">What devices are used to provide uninterruptible power?</h2>
+                <p><strong></strong>– Converts AC to DC for battery charging.</p>
+                <p>
+                <li>UPS (Uninterruptible Power Supply)</li>
+                </p>
+                <p>
+                <li>Generators (for extended backup)</li>
+                </p>
+                <p>
+                <li>Battery Energy Storage Systems (BESS)</li>
+                </p>
+                <h2 id="cell_vs_battery"> How does a UPS provide uninterruptible power?</h2>
+                <p>
+                <li>A UPS uses batteries to store energy and inverters to supply AC power. When the main power fails, the UPS instantly switches to battery power without any interruption to the load.</li>
+                </p>
+                <h2 id="classification">What is the typical time duration a UPS can supply uninterruptible power?</h2>
+                <p>
+                <li>Most UPS systems provide backup for 5–30 minutes, enough to shut down equipment safely or switch to a generator. High-capacity UPS systems can last hours if required.</li>
+                </p>
+                <h2 id="reserve_batteries">What are the consequences of not using uninterruptible power in critical systems?</h2>
+                <p>
+                <li>Data loss</li>
+                <li>Equipment damage</li>
+                <li>System crashes</li>
+                <li>Loss of productivity</li>
+                <li>Safety risks (especially in hospitals or industrial systems)</li>
+                </p>
+                <h2 id="zinccarbonbattery"><strong>What is the role of an inverter in uninterruptible power supply?</strong></h2>
+                <p>The inverter converts DC from the batteries into AC, ensuring that the connected equipment receives standard voltage and frequency during an outage.</p>
+                <h2 id="mercuric"><strong>What are the key components of an uninterruptible power supply system?</strong></h2>
+                <p>
+                <li>Rectifier (converts AC to DC for charging)</li>
+                <li>Battery (stores energy)</li>
+                <li>Inverter (converts DC back to AC)</li>
+                <li>Static switch (for seamless switching)</li>
+                </p>
+                <h2 id="cadmium"><strong>What are common sources of uninterruptible power?</strong></p></h2>
+                <p>
+                <li>UPS systems (short-term backup)</li>
+                <li>Generators (long-term backup)</li>
+                <li>Battery Energy Storage Systems (BESS)</li>
+                <li>Solar+Battery hybrid systems</li>
+                </p>
+                <h2 id="silver oxide battery"><strong>What are the main applications of uninterruptible power?</strong></h2>
+                <p>
+                <li>Life support machines in hospitals</li>
+                <li>Server rooms and IT infrastructure</li>
+                <li>Emergency lighting</li>
+                <li>Industrial automation systems</li>
+                <li>Banking and financial systems (ATMs, stock exchanges)</li>
+                </p>
+                <h2 id="airbattery"><strong>What happens if uninterruptible power is not available?</strong></h2>
+                <ul>
+                    <li>System crashes and data loss</li>
+                    <li>Equipment damage</li>
+                    <li>Loss of communication</li>
+                    <li>Safety risks (in hospitals or manufacturing)</li>
+                </ul>
+                <h2 id="maganesebattery"><strong>How is uninterruptible power different from regular power supply?</strong></h2>
+                <p>Uninterruptible power ensures zero downtime, even during blackouts, while regular power can be lost during outages or grid issues.</p>
+                <p>
+                <h2 id="magnesiumbattery"><strong>Can solar power provide uninterruptible power?</strong></h2>
+                <p>  Yes, when combined with batteries and inverters, solar energy can offer 24/7 uninterruptible power, even during night or cloudy conditions.          </p>
+                <p>
+                <h2 id="aluminumbattery"><strong> Is uninterruptible power always clean and stable?</strong></h2>
+                Yes, systems designed for uninterruptible power often include voltage regulation and filtering, providing clean, surge-free, and constant voltage.</h></p>
+                <p>
+                <h2 id="lithiumbattery"><strong>What technologies help maintain uninterruptible power?</strong></h2>
+                </p>
+                <p>
+                <li>Online double-conversion systems</li>
+                <li>Battery storage</li>
+                <li>Hybrid solar+grid+storage setups</li>
+                <li>Automatic transfer switches (ATS)</li>
+                </p>
+                <h2 id="functions">How does uninterruptible power benefit industries?</h2>
+                <p>
+                <li>Avoids production losses</li>
+                </p>
+                <p>
+                <li>Prevents equipment damage</li>
+                </p>
+                <p>
+                <li>Increases operational safety</li>
+                </p>
+                <p>
+                <li>Maintains real-time process control</li>
+                </p>
+                <h2 id="advantages">what are the disadvantages of Uninterruptible power ?</h2>
+                <p>
+                <li><strong>High Initial Cost:</strong></li>
+                Systems that guarantee uninterruptible power (like online UPS or hybrid solar setups) can be expensive to install.
+                <li><strong>Maintenance Requirements:</strong>Batteries and inverters require regular checks, replacements, and testing.</li>
+                <li><strong>Limited Backup Duration:</strong>Battery-based systems provide only short-term power unless extended with additional sources like generators.</li>
+                <li><strong>Space and Installation Complexity:</strong></li>
+                Systems may require dedicated space, ventilation, and technical setup, especially in industrial environments.
+                <li><strong>Environmental Concerns:</strong></li>
+                Disposal of lead-acid or lithium batteries can pose environmental and health risks.
+                <li><strong>Energy Losses:</strong></li>
+                Double-conversion systems consume more energy due to continuous AC–DC–AC conversion, resulting in efficiency loss.
+                <h2 id="disadvantages"><strong>what are the advantages of UPS power supply?</strong></h2>
+                <p>
+                <li><strong>Zero Downtime:</strong></li>
+                Provides continuous power with no interruption, ensuring smooth operation of critical systems.
+                <li><strong>Prevents Data Loss:</strong></li>
+                Keeps servers, computers, and communication devices running, avoiding data corruption or loss during outages.
+                <li><strong>Protects Equipment:</strong></li>
+                Shields sensitive electronics from power surges, voltage drops, and electrical noise.
+                <li><strong>Enhances Safety:</strong></li>
+                In places like hospitals or industrial plants, uninterrupted power helps prevent life-threatening or hazardous situations.
+                <li><strong>Supports Smooth Shutdowns:</strong></li>
+                Gives users time to safely shut down systems during extended outages.
+                <li><strong>Increases Productivity:</strong>Prevents disruption in work or manufacturing processes, leading to less downtime and higher efficiency.</li>
+                <li><strong>Power Quality Improvement:</strong>Often comes with voltage regulation, frequency control, and surge protection — ensuring clean and stable power.</li>
+            </div>
+        </div>
+        <script>
+            document.querySelectorAll(".questions a").forEach(link => {
+               link.addEventListener("click", function(event) {
+                   event.preventDefault();
+                   let targetId = this.getAttribute("href").substring(1);
+                   let targetElement = document.getElementById(targetId);
+                   
+                   document.querySelectorAll(".answers h2").forEach(el => {
+                       el.classList.remove("highlight");
+                   });
+            
+                   targetElement.scrollIntoView({ behavior: "smooth", block: "start" });
+            
+                   setTimeout(() => {
+                       targetElement.classList.add("highlight");
+                   }, 500);
+            
+                   setTimeout(() => {
+                       targetElement.classList.remove("highlight");
+                   }, 2000);
+               });
+            });   
+        </script>
+    </body>
+</html>

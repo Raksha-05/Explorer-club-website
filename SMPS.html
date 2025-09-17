@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>electroyodha.com</title>
+        <style>
+            .mainHeader {
+            color: rgb(0, 0, 0);
+            text-align: center;
+            padding: 10px;
+            font-size: 30px;
+            font-family: 'Times New Roman', Times, serif;
+            font-weight: bolder;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            position: relative;
+            }
+            .bodyAccessButtons {
+            border: none;
+            font-weight: bold;
+            width: 150px;
+            height: 40px;
+            cursor: pointer;
+            font-family: 'Times New Roman', Times, serif;
+            }
+            .bodyAccessButtons:hover {
+            background-color: #a9a9a9c8;
+            }
+            .bodyAccessButtons:active {
+            box-shadow: 1px #666;
+            transform: translateY(2px);
+            }
+            .search-container {
+            position: absolute;
+            top: 30px;
+            right: 30px;
+            display: flex;
+            align-items: center;
+            }
+            .search-icon {
+            cursor: pointer;
+            width: 30px;
+            height: 30px;
+            border: none;
+            background: none;
+            padding: 0;
+            margin-left: 5px;
+            }
+            .search-input {
+            display: none;
+            padding: 10px;
+            font-size: 16px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            margin-left: 5px;
+            }
+            .search-container:focus-within .search-input {
+            display: inline-block;
+            }
+            .electronicComponentsStyles {
+            padding-left: 50px;
+            margin-top: 20px;
+            }
+            .networkAnalysisStyles {
+            padding: 0px;
+            margin-top: 0px;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="mainHeader">
+            <a href="homePage.html">
+            <img src="electroYodha.png" width="440px" height="90px" alt="">
+            </a>
+            <p style="font-family: 'Times New Roman', Times, serif; font-size: 15px; margin-top: 0;">Environment to meet the hardware</p>
+            <div class="search-container" tabindex="0">
+                <input type="text" placeholder="Search" class="search-input">
+                <button class="search-icon">
+                <img src="searchIcon.png" alt="Search" style="width: 100%; height: 100%;">
+                </button>
+            </div>
+        </div>
+    </body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Battery</title>
+        <style>
+            body {
+            font-family: 'Times New Roman', Times, serif;
+            margin: 0;
+            padding: 0;
+            background-color: #d3d0d0;
+            }
+            .container {
+            width: 80%;
+            margin: auto;
+            text-align: center;
+            padding: 20px;
+            }
+            header {
+            background: #7e7d7d;
+            color: #fcf6f6;
+            padding: 20px;
+            text-align: center;
+            font-size: 24px;
+            }
+            .questions {
+            background: rgb(242, 240, 240);
+            padding: 20px;
+            box-shadow: 5px 5px 10px rgba(148, 49, 10, 0.1);
+            border-radius: 5px;
+            margin: 20px auto;
+            border: 2px solid rgb(244, 243, 243);
+            text-align: left;
+            }
+            .questions a {
+            display: block;
+            padding: 10px;
+            text-decoration: none;
+            color: #0c0b0b;
+            border-bottom: 1px solid #ccc;
+            }
+            .questions a:last-child {
+            border-bottom: none;
+            }
+            .questions a:hover {
+            color: #007bff;
+            }
+            .answers {
+            text-align: left;
+            background: #fff;
+            padding: 20px;
+            margin-top: 20px;
+            border-radius: 5px;
+            }
+            .highlight {
+            background-color: rgb(185, 185, 183);
+            transition: background-color 0.5s ease-in-out;
+            }
+            table {
+            width: 100%;
+            border-collapse: collapse;
+            }
+            th, td {
+            border: 1px solid #ddd;
+            padding: 8px;
+            text-align: left;
+            }
+            th {
+            background-color: #f2f2f2;
+            }
+        </style>
+    </head>
+    <body>
+        <header>
+            <h1>Switch Mode Power Supply (SMPS)</h1>
+        </header>
+        <div class="container">
+        <div class="questions">
+            <a href="#SMPS">What is SMPS?</a>
+            <a href="#work">How a Switch Mode Power Supply (SMPS) Works</a>
+            <a href="#adj">Advantages of SMPS</a>
+            <a href="#disadj">Disadvantages of SMPS</a>
+            <a href="#types">Types of SMPS Topologies</a>
+            <a href="#appl">Applications of SMPS</a>
+        </div>
+        <div class="answers">
+        <h2 id="SMPS">What is SMPS?</h2>
+        <p>A Switch Mode Power Supply (SMPS), also known as a switching power supply or switcher, is an electronic power supply that efficiently converts electrical power. Unlike traditional linear power supplies that dissipate excess voltage as heat, SMPS utilizes a switching regulator to minimize energy waste. </p>
+        <h2 id="work">How a Switch Mode Power Supply (SMPS) Works</h2>
+        <p>The core principle of an SMPS involves rapidly turning a switching device (like a MOSFET or BJT) on and off at a high frequency. This process typically involves several stages:</p>
+        <h3>1. Input Rectification and Filtering (for AC input)</h3>
+        <ul>
+            <li>If the input is Alternating Current (AC), such as mains power (e.g., 230V from the wall in India), it's first rectified. This process converts the AC into pulsating Direct Current (DC) typically using a diode bridge.</li>
+            <li>This pulsating DC is then filtered by capacitors to smooth out voltage ripples, creating a more stable high-voltage DC supply.</li>
+            <li>It's important to note that for PSUs receiving a Direct Current (DC) input, this rectification and initial filtering stage is skipped.</li>
+        </ul>
+        <h3>2. Switching/Inverter Stage</h3>
+        <ul>
+            <li>The smoothed DC voltage from the previous stage is fed into a high-frequency switching element</strong>, commonly a power transistor.</li>
+            <li>This transistor is rapidly turned on and off</strong> by a precise control circuit, often a Pulse Width Modulator (PWM). This rapid switching action converts the DC into a high-frequency pulsating DC or AC, which is essential for efficient power conversion.</li>
+        </ul>
+        <h3>3. Transformer (for Isolation and Voltage Conversion)</h3>
+        <ul>
+            <li>
+                The high-frequency pulsating DC is then directed to a high-frequency transformer. This component serves two vital functions:
+                <ul>
+                    <li><strong>Voltage Conversion:</strong> It steps down the voltage to the various lower levels required by different computer components, such as +12V, +5V, +3.3V, and a +5V standby rail.</li>
+                    <li><strong>Electrical Isolation:</strong> Crucially, this transformer provides electrical isolation, creating a protective barrier between the hazardous high-voltage mains power and the sensitive, low-voltage internal components of your computer.</li>
+                </ul>
+            </li>
+        </ul>
+        <h3>4. Output Rectification and Filtering</h3>
+        <ul>
+            <li>The stepped-down AC or pulsating DC emerging from the transformer's secondary windings is then rectified again, usually with diodes.</li>
+            <li>Following rectification, it undergoes heavy filtering using a combination of capacitors and inductors. This rigorous filtering process ensures a clean, stable, and regulated DC output voltage with minimal electrical ripple, which is vital for the reliable operation of sensitive computer hardware.</li>
+        </ul>
+        <h3>6. Regulation/Feedback Loop</h3>
+        <ul>
+            <li>A sophisticated feedback circuit continuously monitors the output voltages (and sometimes the output current) from the PSU.</li>
+            <li>This feedback signal is relayed back to the control circuit. Based on this information, the control circuit dynamically adjusts the switching frequency or the "duty cycle" (the ratio of the transistor's "on-time" to its "off-time"). This mechanism ensures that the output voltages remain constant and within specified tolerances, even when the power demands from the computer's components fluctuate significantly.</li>
+        </ul>
+        <h3>7. Standby Power</h3>
+        <ul>
+            <li>Modern ATX PSUs are designed to always provide a continuous 5V standby (5VSB) power rail.</li>
+            <li>This allows the motherboard to remain partially powered even when the computer appears to be "off." This enables convenient features like "Wake-on-LAN" (remote startup) or faster system boot-ups from a low-power state.</li>
+        </ul>
+        <h2 id="adj">Advantages of SMPS:</h2>
+        <ul>
+            <li>
+                <strong>High Efficiency:</strong> SMPS are significantly more efficient (typically 70-95%) than traditional linear power supplies. This is because the switching element spends very little time in the high-dissipation transitional states, minimizing energy loss as heat.
+            </li>
+            <li>
+                <strong>Compact Size and Lightweight:</strong> Due to their high efficiency, SMPS generate less heat, which means they require smaller and lighter heat sinks. The high switching frequency also allows for the use of smaller transformers and filter components, leading to a much more compact and lightweight overall design for the PSU.
+            </li>
+            <li>
+                <strong>Wide Input Voltage Range:</strong> Many SMPS designs are capable of operating efficiently over a broad range of input voltages. This makes them highly suitable for global applications where mains voltages can vary significantly.
+            </li>
+            <li>
+                <strong>Versatility:</strong> SMPS can be flexibly designed to perform various voltage conversions, including stepping up (boost converters), stepping down (buck converters), or even inverting (buck-boost converters) the input voltage. This offers great flexibility in power conversion needs.
+            </li>
+            <li>
+                <strong>Multiple Outputs:</strong> A single SMPS unit is often capable of providing multiple regulated output voltages from a single input, serving the diverse power requirements of different computer components efficiently.
+            </li>
+        </ul>
+        <h2 id="disadj">Disadvantages of SMPS:</h2>
+        <ul>
+            <li>
+                <strong>Complexity:</strong> SMPS circuits are generally more complex to design and troubleshoot compared to simpler linear power supplies. This complexity arises from the need for more components and sophisticated control circuits.
+            </li>
+            <li>
+                <strong>High-Frequency Noise (EMI/RFI):</strong> The rapid switching action inherent in SMPS designs can generate electromagnetic interference (EMI) and radio frequency interference (RFI). This noise can potentially affect other sensitive electronic devices if not properly mitigated through careful design, shielding, and filtering.
+            </li>
+            <li>
+                <strong>Output Ripple and Noise:</strong> While filtering is applied, the output of an SMPS can still exhibit a higher ripple voltage and more high-frequency noise compared to a very well-designed linear supply. This characteristic might be problematic for very sensitive analog circuits that require extremely clean power.
+            </li>
+            <li>
+                <strong>Higher Cost (Initial):</strong> Due to their inherent complexity and the requirement for specialized components and filtering measures, the initial manufacturing cost of an SMPS can be higher than that of a linear power supply.
+            </li>
+        </ul>
+        <h2 id="types">Types of SMPS Topologies:</h2>
+        <p>SMPS circuits are broadly categorized into two main types based on their isolation from the input, and then further by their specific circuit configuration:</p>
+        <h3>Non-Isolated Converters (Input and output share a common ground)</h3>
+        <ul>
+            <li><strong>Buck Converter (Step-Down):</strong> This topology is used to reduce the input voltage to a lower, regulated output voltage.</li>
+            <li><strong>Boost Converter (Step-Up):</strong> This topology is designed to increase the input voltage to a higher, regulated output voltage.</li>
+            <li><strong>Buck-Boost Converter:</strong> This versatile topology can either step up or step down the input voltage. It typically also inverts the polarity of the output voltage relative to the input.</li>
+        </ul>
+        <h3>Isolated Converters (Input and output are galvanically isolated, typically using a transformer)</h3>
+        <ul>
+            <li><strong>Flyback Converter:</strong> This is a simple and widely used topology, particularly for low-to-medium power applications. Energy is stored in the transformer when the switch is "on" and then transferred to the output when the switch turns "off."</li>
+            <li><strong>Forward Converter:</strong> Unlike the flyback, the forward converter transfers energy directly to the output during the "on" time of the switch. This makes it suitable for medium to high-power applications.</li>
+            <li><strong>Half-Bridge Converter:</strong> This topology uses two switching transistors and two capacitors to drive a transformer. It offers good efficiency and is typically used for moderate power levels.</li>
+            <li><strong>Full-Bridge Converter:</strong> Utilizing four switching transistors to drive a transformer, the full-bridge converter offers very high power capability and excellent efficiency, often found in high-power PSUs.</li>
+            <li><strong>Push-Pull Converter:</strong> This topology employs two switching transistors and a center-tapped transformer. It's known for its ability to deliver relatively high power.</li>
+        </ul>
+        <h2 id="appl">Applications of SMPS:</h2>
+        <p>SMPS are ubiquitous in modern electronics due to their high efficiency and compact size. They are widely used across various industries and devices:</p>
+        <ul>
+            <li>
+                <strong>Consumer Electronics:</strong> This includes devices such as laptops, smartphones, tablets, televisions, gaming consoles, and various chargers.
+            </li>
+            <li>
+                <strong>Computers:</strong> Found in desktop and server power supplies, and for internal power conversion within components like graphics cards.
+            </li>
+            <li>
+                <strong>Telecommunications:</strong> Essential for powering base stations, routers, switches, and other network infrastructure, ensuring reliable communication.
+            </li>
+            <li>
+                <strong>Industrial Automation:</strong> Used in Programmable Logic Controllers (PLCs), industrial control systems, sensors, actuators, and robotics, providing stable power for demanding environments.
+            </li>
+            <li>
+                <strong>Medical Devices:</strong> Critical for diagnostic equipment, patient monitoring systems, and imaging systems (e.g., CT scanners, MRI machines) where consistent and clean power is paramount.
+            </li>
+            <li>
+                <strong>Automotive:</strong> Employed in on-board chargers for electric vehicles, LED lighting systems, and various DC-DC converters within vehicle electronics.
+            </li>
+            <li>
+                <strong>Renewable Energy Systems:</strong> Integral to solar inverters (converting DC from solar panels to AC), wind turbine converters, and battery charging systems.
+            </li>
+            <li>
+                <strong>LED Drivers:</strong> Specifically designed to provide stable and efficient power for a wide range of LED lighting applications, ensuring consistent brightness and longevity.
+            </li>
+        </ul>
+        <script>
+            document.querySelectorAll(".questions a").forEach(link => {
+               link.addEventListener("click", function(event) {
+                   event.preventDefault();
+                   let targetId = this.getAttribute("href").substring(1);
+                   let targetElement = document.getElementById(targetId);
+                   
+                   document.querySelectorAll(".answers h2").forEach(el => {
+                       el.classList.remove("highlight");
+                   });
+            
+                   targetElement.scrollIntoView({ behavior: "smooth", block: "start" });
+            
+                   setTimeout(() => {
+                       targetElement.classList.add("highlight");
+                   }, 500);
+            
+                   setTimeout(() => {
+                       targetElement.classList.remove("highlight");
+                   }, 2000);
+               });
+            });   
+        </script>
+    </body>
+</html>

@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>electroyodha.com</title>
+    <style>
+        .mainHeader {
+            color: rgb(0, 0, 0);
+            text-align: center;
+            padding: 10px;
+            font-size: 30px;
+            font-family: 'Times New Roman', Times, serif;
+            font-weight: bolder;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            position: relative;
+        }
+ 
+        .bodyAccessButtons {
+            border: none;
+            font-weight: bold;
+            width: 150px;
+            height: 40px;
+            cursor: pointer;
+            font-family: 'Times New Roman', Times, serif;
+        }
+ 
+        .bodyAccessButtons:hover {
+            background-color: #a9a9a9c8;
+        }
+ 
+        .bodyAccessButtons:active {
+            box-shadow: 1px #666;
+            transform: translateY(2px);
+        }
+ 
+        .search-container {
+            position: absolute;
+            top: 30px;
+            right: 30px;
+            display: flex;
+            align-items: center;
+        }
+ 
+        .search-icon {
+            cursor: pointer;
+            width: 30px;
+            height: 30px;
+            border: none;
+            background: none;
+            padding: 0;
+            margin-left: 5px;
+        }
+ 
+        .search-input {
+            display: none;
+            padding: 10px;
+            font-size: 16px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            margin-left: 5px;
+        }
+ 
+        .search-container:focus-within .search-input {
+            display: inline-block;
+        }
+ 
+        .electronicComponentsStyles {
+            padding-left: 50px;
+            margin-top: 20px;
+        }
+ 
+        .networkAnalysisStyles {
+            padding: 0px;
+            margin-top: 0px;
+        }
+    </style>
+</head>
+<body>
+    <div class="mainHeader">
+        <a href="homePage.html">
+            <img src="electroYodha.png" width="440px" height="90px" alt="">
+        </a>
+        <p style="font-family: 'Times New Roman', Times, serif; font-size: 15px; margin-top: 0;">Environment to meet the hardware</p>
+        <div class="search-container" tabindex="0">
+            <input type="text" placeholder="Search" class="search-input">
+            <button class="search-icon">
+                <img src="searchIcon.png" alt="Search" style="width: 100%; height: 100%;">
+            </button>
+        </div>
+    </div>
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PNEUMATIC ACTUATORS</title>
+    <style>
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            margin: 0;
+            padding: 0;
+            background-color: #d3d0d0;
+        }
+        .container {
+            width: 80%;
+            margin: auto;
+            text-align: center;
+            padding: 20px;
+        }
+        header {
+            background: #6b6868;
+            color: #fcf6f6;
+            padding: 20px;
+            text-align: center;
+            font-size: 24px;
+        }
+        .questions {
+            background: rgb(242, 240, 240);
+            padding: 20px;
+            box-shadow: 5px 5px 10px rgba(148, 49, 10, 0.1);
+            border-radius: 5px;
+            margin: 20px auto;
+            border: 2px solid rgb(244, 243, 243);
+            text-align: left;
+        }
+        .questions a {
+            display: block;
+            padding: 10px;
+            text-decoration: none;
+            color: #0c0b0b;
+            border-bottom: 1px solid #ccc;
+        }
+        .questions a:last-child {
+            border-bottom: none;
+        }
+        .questions a:hover {
+            color: #007bff;
+        }
+        .answers {
+            text-align: left;
+            background: #fff;
+            padding: 20px;
+            margin-top: 20px;
+            border-radius: 5px;
+        }
+        .highlight {
+            background-color: rgb(185, 185, 183);
+            transition: background-color 0.5s ease-in-out;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>SOUND SENSORS</h1>
+    </header>
+    <div class="container">
+        <div class="questions">
+            <a href="#sound sensor">What is sound sensors?</a>
+            <a href="#Working">How does sound sensors Work?</a>
+            <a href="#Types">What are the types of sound sensors?</a>
+            <a href="#Applications">What are the applications of sound sensors?</a>
+        </div>
+        <div class="answers">
+            <h2 id="sound sensor">What is sound sensors?</h2>
+            <p>The sound sensor is a module that monitors and detects the sound signals like voice,
+                 claps, snaps, knocks, etc. It is also known as an acoustic sensor or sound detector.<br><br>
+                  Used in various applications such as security systems, monitoring systems, radios, 
+                  telephones, mobile phones, computers, home automation systems, consumer electronic appliances, 
+                  etc. It contains a microphone, power amplifier, and output actuator. <br><br>
+                  The microphone that acts as an input sensor receives the sound signal and converts 
+                  it into an electrical signal. Then this signal is amplified by the power amplifier and
+                   its amplitude is detected by the peak detector. <br><br>The output actuator, like a loudspeaker,
+                    converts this amplified electrical signal into a sound signal for listening.<br><br>
+                The sound sensors can detect sound signals in the frequency range of 3kHz to 6kHz and
+                 it operates at a DC voltage of 3.3V to 6V. It is a small and cost-effective sensor.<br><br> </p>
+            <img src="soundsensoric.jpg" width="400px" style="margin-left:35%;"> <br><br>
+            <h2 id="Working">How does a sound sensors Work?</h2>
+            <p>The sound sensor working principle is simple and very easy. It works like a human ear.<br><br>
+                 The sound sensor module consists of a small circuit board that is a microphone of 50 Hz-10 kHz
+                  and operates with the sensor detector module for detection. <br><br>Other external
+                   processing circuitry components convert sound waves into electrical signals.<br><br>
+                Another important hardware component is the high precision comparator LM393N.<br><br>
+                 This device is mandatory to digitize the electrical signal to the digital output D0.<br><br>
+                To adjust the sensitivity of the digital output D0, the sound sensor module contains 
+                the built-in potentiometer.<br><br>The sound sensor contains a microphone called a condenser
+                microphone with 2 charged  plates- one is a diaphragm and the other is a backplate.<br><br>
+                 These plates seem like a capacitor.If the sound signals (claps, snaps, knocking, alarms) or
+                  audio signals travel through the air and strike the microphone’s diaphragm, then the distance between the 2 charged plates 
+                 changes due to the vibration of the diaphragm.<br><br>Therefore, this change in the capacitance between
+                 the plates generates the  output electrical signal. <br><br>This output signal is proportional to the input sound signal 
+                received by the microphone. <br><br>Finally, the output signal is amplified by the amplifier and 
+                digitized to determine the intensity of the incoming sound signal.
+                <br></p>
+            
+            <h2 id="Types">What are the types of sound sensors?</h2>
+            <p>There are 4 sound sensor types, which are dynamic microphone, carbon microphone, 
+                ribbon microphone, and piezoelectric microphone. These are explained below.<br><br></p>
+            <p><strong>1]Dynamic Microphone:</strong><br><br>This type of sound sensor is most
+                 commonly used in musical and stage performances and many other applications. <br>
+                 It is a simple and cost-effective standalone microphone.<br> It works on the 
+                 principle of electromagnetic induction. <br>It is designed with the diaphragm to
+                  which a magnet and coil are fixed. <br>When the sound wave hits the membrane, the
+                   coil moves back and forth in the magnetic field due to the induced electric 
+                   current of the incoming sound vibration. <br>This type of microphone is durable
+                    and can handle high-frequency sounds without any distortions and an internal amplifier.<br><br></p>
+            <p><strong>2]Carbon Microphone:</strong><br><br>
+                This is the earliest and first microphone form of sound sensor. <br>Its working depends
+                 on changes in resistance due to carbon granules. <br>When the carbon granules are compressed,
+                the resistance decreases and provides good electrical contact. compression reduces the
+              drag of the carbon particles.<br> It contains carbon particles in a container enclosed in 
+                 When a sound wave hits a microphone membrane or diaphragm, it vibrates and exerts 
+                varying pressure on the carbon. <br>These different pressures (changes) are converted 
+                into different resistance levels, which in turn change the current flowing via the microphone.<br>
+                 The alternating current can be passed through a capacitor or transformer for use in an amplifier
+                  or telephone.<br> This type of sound transducer has a limited frequency response over a narrow
+                  range and produces electrical and crackling noises, which can be eliminated by shaking or 
+                  enabling the carbon granules to produce a steady current.</p>
+            <P><strong>3]Ribbon Microphone:</strong><br><br></r>
+                It consists of a strip of aluminum ribbon along the edge between the magnet poles.<br>
+                 The small gap between the ribbon edges on the sides of the magnet, allows it to move 
+                 at the speed of air rather than the negative pressure acting on the magnet. <br>So, 
+                 this microphone is also called a speed/velocity microphone. <br>This has a simple electrical 
+                 design without any active components. <br>Historically, it has been very popular for 
+                 high-quality audio applications.</P>
+                 <P><strong>4]Condenser Microphone:</strong><br><br></P>
+                    It has a wide frequency response and is capable of producing high-quality sound. <br>
+                    It consists of a thin membrane near a rigid metal plate that acts like a metal
+                    diaphragm and is electrically conductive. <br>Older microphone types used thin metal foil,
+                    while newer microphone types used plastic, gold, or aluminum-coated microphones. <br>
+                    For example, sputtered mylar with gold.<br> The configuration produces capacitors ranging
+                    from 10-50 pF. <br>This sensor requires a constant power supply (DC), which can be 
+                    supplied by a battery or coaxial line. <br>If the power is supplied over a coaxial line,
+                    then it is phantom power. <br>The applied voltage pulls the membrane tightly.
+                     When a sound wave hits the microphone, the membrane moves back and forth.<br> This 
+                     results in a change in capacitance. <br>This change in capacitance, in turn, causes a 
+                    change in voltage. <br>These microphones require a buffer amplifier due to the high 
+                    impedance. <br>It is not as powerful as a dynamic microphone as its internal construction
+                     is very smooth. <br>It doesn’t work perfectly in humid environments because high humidity 
+                    conditions can cause internal flames between the microphone element back plate. <br>
+                    This microphone is very sensitive and can be overloaded with loud sounds. <br>Therefore, 
+                    care should be taken when selecting this type of sound transducer for non-overloaded applications.</P>
+            <h2 id="Applications">What are the applications ofsound sensors?</h2>
+            <p>He following are the sound sensor applications,<br><br> 
+                •	Home automation systems like controlling the lighting of the bulbs by detecting the claps/whistles sounds.<br>
+                •	Recording studios to record the audio.<br>
+                •	Communication devices like mobile phones, laptops, robotics, music players, etc.<br>
+                •	Spy systems, security systems, and monitoring systems such as door alarms, burglar alarms, etc.<br>
+                •	Audio amplifiers, sound level, and ambient sound recognition systems.<br>
+                •	Used in sound pressure level devices.<br>
+                </p><br>
+            </div>
+        </div>
+    
+        <script>
+             document.querySelectorAll(".questions a").forEach(link => {
+                link.addEventListener("click", function(event) {
+                    event.preventDefault();
+                    let targetId = this.getAttribute("href").substring(1);
+                    let targetElement = document.getElementById(targetId);
+                    
+                    document.querySelectorAll(".answers h2").forEach(el => {
+                        el.classList.remove("highlight");
+                    });
+    
+                    targetElement.scrollIntoView({ behavior: "smooth", block: "start" });
+    
+                    setTimeout(() => {
+                        targetElement.classList.add("highlight");
+                    }, 500);
+    
+                    setTimeout(() => {
+                        targetElement.classList.remove("highlight");
+                    }, 2000);
+                });
+            });   
+        </script>
+    </body>
+    </html>
+
+
+
+
+
+

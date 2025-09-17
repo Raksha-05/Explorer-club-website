@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>electroyodha.com</title>
+        <style>
+            .mainHeader {
+            color: rgb(0, 0, 0);
+            text-align: center;
+            padding: 10px;
+            font-size: 30px;
+            font-family: 'Times New Roman', Times, serif;
+            font-weight: bolder;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            position: relative;
+            }
+            .bodyAccessButtons {
+            border: none;
+            font-weight: bold;
+            width: 150px;
+            height: 40px;
+            cursor: pointer;
+            font-family: 'Times New Roman', Times, serif;
+            }
+            .bodyAccessButtons:hover {
+            background-color: #f4f8f7;
+            }
+            .bodyAccessButtons:active {
+            box-shadow: 1px #666;
+            transform: translateY(2px);
+            }
+            .search-container {
+            position: absolute;
+            top: 30px;
+            right: 30px;
+            display: flex;
+            align-items: center;
+            }
+            .search-icon {
+            cursor: pointer;
+            width: 30px;
+            height: 30px;
+            border: none;
+            background: none;
+            padding: 0;
+            margin-left: 5px;
+            }
+            .search-input {
+            display: none;
+            padding: 10px;
+            font-size: 16px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            margin-left: 5px;
+            }
+            .search-container:focus-within .search-input {
+            display: inline-block;
+            }
+            .electronicComponentsStyles {
+            padding-left: 50px;
+            margin-top: 20px;
+            }
+            .networkAnalysisStyles {
+            padding: 0px;
+            margin-top: 0px;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="mainHeader">
+            <a href="homePage.html">
+            <img src="electroYodha.png" width="440px" height="90px" alt="">
+            </a>
+            <p style="font-family: 'Times New Roman', Times, serif; font-size: 15px; margin-top: 0;">Environment to meet the hardware</p>
+            <div class="search-container" tabindex="0">
+                <input type="text" placeholder="Search" class="search-input">
+                <button class="search-icon">
+                <img src="searchIcon.png" alt="Search" style="width: 100%; height: 100%;">
+                </button>
+            </div>
+        </div>
+    </body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Battery</title>
+        <style>
+            body {
+            font-family: 'Times New Roman', Times, serif;
+            margin: 0;
+            padding: 0;
+            background-color: #d3d0d0;
+            }
+            .container {
+            width: 80%;
+            margin: auto;
+            text-align: center;
+            padding: 20px;
+            }
+            header {
+            background: #6b6868;
+            color: #fcf6f6;
+            padding: 20px;
+            text-align: center;
+            font-size: 24px;
+            }
+            .questions {
+            background: rgb(242, 240, 240);
+            padding: 20px;
+            box-shadow: 5px 5px 10px rgba(148, 49, 10, 0.1);
+            border-radius: 5px;
+            margin: 20px auto;
+            border: 2px solid rgb(244, 243, 243);
+            text-align: left;
+            }
+            .questions a {
+            display: block;
+            padding: 10px;
+            text-decoration: none;
+            color: #0c0b0b;
+            border-bottom: 1px solid #ccc;
+            }
+            .questions a:last-child {
+            border-bottom: none;
+            }
+            .questions a:hover {
+            color: #007bff;
+            }
+            .answers {
+            text-align: left;
+            background: #fff;
+            padding: 20px;
+            margin-top: 20px;
+            border-radius: 5px;
+            }
+            .highlight {
+            background-color: rgb(185, 185, 183);
+            transition: background-color 0.5s ease-in-out;
+            }
+        </style>
+    </head>
+    <body>
+        <header>
+            <h1>Electric switch</h1>
+        </header>
+        <div class="container">
+        <div class="questions">
+            <a href="#electricswitch">What is Electric switch?</a>
+            <a href="#properties">Properties of Electric switches</a>
+            <a href="#Contruction">Contruction of Electric switch.</a>
+            <a href="#Working">Working of an Electric Switch.</a>
+            <a href="#Types">Types of Switches.</a>
+            <a href="#PNPandNPN"> PNP and NPN transistors work as switches.</a>
+            <a href="#Why"> why do We Need Electric Switch?</a>
+            <a href="#Contactors">What are Contactors in Electric Switches?</a>
+            <a href="#Advantages and Disadvantages">Advantages and Disadvantages of Electric switch.</a>
+            <a href="#Applications">Applications of Electric Switch</a>
+        </div>
+        <div class="answers">
+        <h2 id="electricswitch">What is a Electric switch?</h2>
+        <p>  An electric switch is a simple device that controls the flow of electricity in a circuit. It can turn a device on or off by opening or closing the circuit. Think of it as a gate. When the gate is open, electricity cannot pass, and the device stays off. When the gate is closed, electricity flows, and the device works.</p>
+        <p> •	If the electric switch which is in the "ON" position completes the circuit and permits current to flow through</p>
+        <p> •	If the electric switch which is in the "OFF" position closes the circuit and prevents current from flowing through it.</p>
+        <p> •	As switches play an important role in the controlling systems, this way, you may notice them everywhere even for tiny devices as well as large appliances.</p>
+        <p> •	There are multiple applications of switches such as basic light and toggle switches for ON and OFF operations for lighting points, fans, computers, printers, blowers in the residential and commercial buildings, automobiles, computers & mobiles, robotic and sensitive aerospace and military applications.</p>
+        <p> •	As there are multiple types of switches which are used for different and designed applications. For example, a single pole switch can be used to control the OFF and ON operation of a light bulb. Similarly, a two pole (2-Way Switch) can be used to control two circuits or two operations of a device. Additionally, Intermediate switches (4-Way switch) are used to control the lighting from two different locations e.g. staircase wiring, corridor & hallway wiring, hostel wiring, godown wiring, tunnel wiring, hospital wiring etc. and so on.</p>
+        <p> •	As a switch is used to control the ON & OFF operation of the device, the various types of switches are designed for different applications based on the characteristics, properties and features of switches.</p>
+        <img src="ElectricSwitch.png" height="230px" width="350px" style="margin-left: 35%;"> 
+        </p>
+        <p id="properties">
+        <h3>Properties of Electric switches</h3>
+        <p>Some of the properties of switches are mentioned below </p>
+        <p> •	Electric switch On/Off condition: An Electric switch main property is to switch an electrical circuit from "on" to "off" condition or "off" to "on" condition.</p>
+        <p> •Electric switch switching speed: This property of electric switch describes how fast an electric switch may establish or break a connection. Certain electric switches are made to operate at fast speeds in electrical circuits.</p>
+        <p> •	Electric switch durability: Electric switch durability refers to the number of cycles an electric switch can endure before malfunctioning or requiring replacement.</p>
+        <p>•	Electric switch contact resistance: The resistance that the current encounters as it passes through the electric switch contacts is known as the contact resistance of the switch; this resistance must be as low as far as feasible to guarantee a functional circuit.</p>
+        <p> •	Actuation Force of Electric Switch: This property of electric switch refers to the force required to physically operate a switch, for as by pressing a button or pulling a lever.   </p>
+        <p> •	Environmental Protection of Electric Switch: This property of electric switch refers to the fact that certain electrical switches are designed to withstand harsh environmental conditions, such as extreme heat or cold, moisture, and dust.</p>
+        <p id="Contruction">
+        <h3>Construction of Electric Switch</h3>
+        <p> The construction of electric switch consists of following components which works in its own way and these components are present internally or externally in it:   </p>
+        <p>•Actuator or Toggle: This is the part of the switch that you physically operate to make or break the connection. It can be a lever, button, or rocker, depending on the switch type.</p>
+        <p>•Contacts: Contacts are conductive elements inside the electric switch which can make or break electrical connections. In an electrical switch, there are two contacts, one stationary and one movable. When the electric switch is in the "on" position, the movable contact touches the stationary contact, which allows the electric current to flow.</p>
+        <p>•Terminals: These are the points to which electrical wires are connected. In an SPST switch, there are two terminals, one for each contact.</p>
+        <p>•Housing: The switch components are enclosed in a housing made of insulating material to protect against electrical shock and environmental factors.</p>
+        <img src="Constructionofelectricswitch.png" height="230px" width="350px" style="margin-left: 35%;"> 
+        </p>
+        <p id="Working">
+        <h3>Working of  Electric Switch.</h3>
+        <p>The controlling operation of a switch can be defined by its “Pole” and “Throw“. A Pole represents the number of operations controlled by a single switch. The Throw indicates the number of contacts in a switch. For example, the NO (Normally Open) and NC (Normally Closed) are Single Throw which is used to control the circuit by making/breaking contacts of the switch.Similarly, The intermediate and changeover switches are Double Throw which is used to control the two way operation of the circuit by closing/opening contacts of the switches which is used to divert the flow of current from one circuit to another. In simple words, A Single-Pole-Single Throw (SPST) switch is known for controlling a single circuit (e.g. ON/OFF) per operation. This way, the number of poles and throws are used to represent the controlling process of a switch.</p>
+        <p>Based on the above explanation, standard number of poles and throws switches are available such as Single Pole, Single Throw (SPST), Double Pole, Double Throw (DPDT), Two Poles, Six Throw (2P6T) and Three Poles, Multiple Throw (3PMT) for selectors and rotary switches etc.</p>
+        <p>The operation of switch can be defined via two ways i.e. Latching Switches & Momentary Switches.</p>
+        <p>A Latched Switch (Aka Maintained Switch or Locked Switch) is known to be a switch which maintains its last state until it is automatically or manually forced to change the position. Examples: Push to Make, Push to Break or a common example as a light switch. In short, the latch switch holds its state whether ON or OFF until the new commands initiated.</p>
+        <p>A Momentary Switch is a switch which maintains its state as long as the button is pressed and actuated. When the pressure is removed, it returns to the previous state both in position and operation. Examples: Push buttons, electric drill, push-down buttons in the blowers etc. In simple words, momentary switch holds the state only when the specific command is presented only. </p>
+        <img src="working of an electric switch.png" height="230px" width="350px" style="margin-left: 35%;"> 
+        <p id="Types">
+        <h3>Types of  Switch</h3>
+        <h4>mechanical switches</h4>
+        <h4>Electrical & Electronic Switches</h4>
+        <p>Both of these types of switches are widely used in electrical and electronics applications where the selection of switch type depends on the system requirements and system needs in which they are going to be incorporated. Switches can also be categories on many different bases and factors. Now let’s discuss them in detail one by one in this article.</p>
+        <img src="typesofelectromechanicalswitches.png" height="230px" width="350px" style="margin-left: 35%;"> 
+        <p>Mechanical switch is a switch in which two metal plates (switch contacts) touch each other to make a physical contact for the current to flow through it and separate from each other to interrupt the flow of current.</p>
+        <p>There are different types of mechanical switches which can be additionally categorized on the basis of power handling capacity, number of poles & throws (SPST, SPDT, DPST, DPDT, DPMT etc), construction and operation, number of contacts, holding state (Locked & Momentary).</p>
+        <p>The contact material for electromechanical switches is chosen by keeping in mind that the metal oxides which are produced due to corrosion, are mostly insulators and layers of such oxides on the switch plates will hinder the normal operation of the switch. This way, hard drawn copper or forged copper is a good option as contact material which holds and carries the rated current.</p>
+        <h3>Mechanical Switches can be categories on the basis of different factors, design and operation as follow:</h3>
+        <p>•Single Pole</p>
+        <p>•Double Pole</p>
+        <p>•Rotary & Selector Switches</p>
+        <p>•Intermediate Switch – 4-Way Switch</p>
+        <p>•Toggle Switch</p>
+        <p>•Slide Switch</p>
+        <p>•Push Buttons Switch</p>
+        <p>•Limit Switch</p>
+        <p>•Flow Switch </p>
+        <p>•Pressure Switch</p>
+        <p>•Joystick Switch</p>
+        <p>•Temperature & Thermal Switches </p>
+        <p>•Timer Switch</p>
+        <h3>Electrical & Electronic Switches</h3>
+        <p>Diode as a Switch </p>
+        <p>BJT Transistors as a switch:</p>
+        <p>MOSFET As a Switch:</p>
+        <p>SCR as a Switch</p>
+        <p>IGBT as a Switch</p>
+        <P>GTO as a Switch</P>
+        <p>DIAC as a Switch</p>
+        <p>TRIAC as a Switch</p>
+        <p>DIP Switches</p>
+        <p>Relay as a Switch</p>
+        <h1>Mechanical Switches</h1>
+        <h3>•Single Pole</h3>
+        <h4>SPST (Single Pole Single Throw)</h4>
+        <p>This is a simple ON/OFF switch commonly found in our homes for lighting circuits and small load appliances as well as computers and devices. It is also called a “One Way” or “Single Way” Switch (known as Two-Way Switch in the US). It controls single operation in a circuit e.g. it makes or breaks the circuit. Generally, the contact of the SPST switch can be either NO (Normally Open) for OFF position or NC (Normally Closed) for ON position.</p>
+        <p>An open switch indicates a break in the circuit i.e. it stops the flow of current in it. A closed switch represent</p>
+        <img src="singlepolesinglethrow.png" height="230px" width="350px" style="margin-left: 35%;"> 
+        <p>The following fig shows the construction and working of a SPST (Single Pole Single Throw) switch also known as one way switch in UK & IEC following countries while it is knowns as a two-way switch in the US & Canada (NEC & CEC). It has mainly two terminals viz Line IN (as source), Line Out (to the load point) and an extra but optional pin as ground terminal.</p>
+        <img src="SinglePoleSingleThrow(SPST).png"height="230px" width="350px" style="margin-left: 35%;"> 
+        <h3>applications of a Single Pole Single Throw (SPST) switch:</h3>
+        <h5>1.	On/Off Switch for Appliances:</h5>
+        <p>Used in basic appliances like lamps, fans, toasters, etc., to control power.</p>
+        <h5>2.	Power Control in Circuits:</h5>
+        <p>Acts as a simple on/off control for electronic circuits or devices.</p>
+        <h5>3.Lighting Control:</h5>
+        <p>Commonly used to control lighting systems in homes or offices. </p>
+        <h5> 4.Battery Operated Devices</h5>
+        <p>Found in battery-powered devices such as remote controls, toys, and flashlights for on/off functionality.</p>
+        <h5>5.Circuit Breakers or Fuses:</h5>
+        <p>Used in safety applications to control the flow of current or act as a simple circuit breaker.</p>
+        <h5>6.Automotive Applications:</h5>
+        <p>Used for controlling smaller functions in vehicles, like the horn or dashboard lights.</p>
+        <h5>7.Simple Control in DIY Projects:</h5>
+        <p>Popular in hobbyist and DIY projects for controlling small electronic components like LEDs or motors.</p>
+        <h5>8.Security Systems:</h5>
+        <p>Applied in security systems for enabling or disabling alarms and other security functions.</p>
+        <h5>9.Wiring for HVAC Systems:</h5>
+        <p>Used to control the on/off function in heating, ventilation, and air conditioning (HVAC) systems.</p>
+        <p>This format helps outline the main uses of SPST switches across various fields. </p>
+        <h4>SPST (Single Pole double Throw)</h4>
+        <p>SPDT switch has mainly three pins (terminals) and an extra as ground terminal. The input terminal is known and used as “common” which is also called a Two-Way Switch (known as Three-Way Switch in the US). The remaining two terminals are called travelers (output terminals).</p>
+        <p>A two circuits can be controlled at the same time while using this switch. Because of this functionality e.g. changeover operations, SPDT switches are also known as selector switches.</p>
+        <p>Other switches related to SPDT are SPCO (Single Pole Changeover) and SPTT (Single Pole Center Off or Single Pole Triple Throw).</p>
+        <img src="singlepoledoublethrow.png" height="230px" width="350px" style="margin-left: 35%;"> 
+        <h4>DPST (Double Pole, Single Throw)</h4>
+        <p>DPST switch is basically two SPST switches in one package and can be operated by a single lever. This switch is mostly used where both ground and line need to be broken (or closed) at the same time, same as the operation of a 2-Pole breaker. It short, It has two poles i.e. it can control two circuits (Hot and Neutral) and a Single Throw i.e. it can only make one operation e.g. ON or OFF.</p>
+        <img src="doublepolesinglethrow.png" height="230px" width="350px" style="margin-left: 35%;"> 
+        <p>Double Pole, Single Throw switch has four terminal pins i.e. 2 as Input and the rest of 2 as output. DPST switches are used to control a single circuit while both the contacts are needed to be actuated. For example, a DPST switch is used to break both the Line and Neutral wire for the ON & OFF operation of the connected device to it. Both the contacts are open in case of OFF position while both contacts are closed in case of ON position. In simple words, It either switches ON or OFF the two circuits at the same time.</p>
+        <img src="doublepolesinglethrow(DPST).png" height="230px" width="350px" style="margin-left: 35%;"> 
+        <h4>DPST (Double Pole, double Throw)</h4>
+        <p>This switch is equivalent to two SPDT switches packaged in one unit. This switch has two common pins and four signal pins (total of 6 terminals). Total four different combinations of signals can be applied to the input pins of this switch. Another switch related to DPDT is DPCO (Double Pole Changeover or Double Pole, Centre Off).</p>
+        <img src="doublepoledoublethrow.png" height="230px" width="350px" style="margin-left: 35%;"> 
+        <p>DPDT switches are used to control two different electric circuits at the same time. While it has a common lever for both operations, It can be used for two different operation i.e. ON & OFF positions.</p>
+        <img src="doublepoledoublethrow(DPDT).png" height="230px" width="350px" style="margin-left: 35%;"> 
+        <h4>Rotary & Selector Switches</h4>
+        <p>Selectors switches are rotary switches with a knob which rotates around its axis and switches and connects the common terminal to many of the output terminals. It is the same as a knob switch in the digital or analog multimeter based on the working principle of demultiplexer, electrical measurement tools and metering, radio bands selectors, channel selectors in a communication system etc.</p>
+        <img src="selectorandrotar.png" height="230px" width="350px" style="margin-left: 35%;"> 
+        <p>A rotary switch may have multiple poles and throws for different circuits. The selector switches are available in different ranges i.e. 1P-12 way, 2P- 6 ways (2P6T), 3P-4 Ways & 4P-3 ways etc. It has multiple moving and statutory contacts where the rotating knob is used to divert the switching operation of the switch from one to another.</p>
+        <h4>Intermediate Switch – 4-Way Switch</h4>
+        <p>Intermediate switch is also known as a four way switch in the US (and Three way switch in the UK & EU). It has four terminals which are used to divert the flow of current from one position to another. These switches are used to control a single appliance such as a light bulb point from different locations. For example, to control a light bulb from two different locations or simply a stair case wiring configuration.</p>
+        <img src="intermmediate.png" height="230px" width="350px" style="margin-left: 35%;"> 
+        <p>An intermediate switch is also called a changeover or crossover switch.</p>
+        <img src="intermediate.png" height="230px" width="350px" style="margin-left: 35%;"> 
+        <p>We have previously published a detailed post about the Intermediate Switch, its construction, working and applications.</p>
+        <h4>Four Way</h4>
+        <p>•Four-way switches have four terminals, two terminals are for traveler wires which are coming in, and two for traveler wires which are going out.</p>
+        <p>•The device will usually indicate which two terminals are for "incoming" and "outgoing" wires.</p>
+        <p>•By using Four-way switches we can control lighting from three or more locations. There are four terminals that provide two sets of toggle positions on a Four-way switch.</p>
+        <p>•There are four terminals that provide two sets of toggle positions on a 4-way switch. Each set of terminals is one of the toggle positions.</p>
+        <p>•When the switch is in the up position, the current can flow through two terminals. In the down position, the current flows through the other two terminals.</p>
+        <img src="fourwayswitch.png" height="230px" width="350px" style="margin-left: 35%;"> 
+        <h5>Applications of Four-Way Switches</h5>
+        <p>•Four-way switch is used to control lighting from three or more locations.</p>
+        <p>•Four-way switch is used in typical applications include multi-floor stairways which are centrally illuminated. Four Way Switch Circuit Symbol</p>
+        <p>•Four-way switch is used to control the lighting on any floor level.</p>
+        <h4>Toggle Switch</h4>
+        <p>Toggle switches are latched type of switches which are actuated by a lever angled in one or more directions. This switch is stable in state and remains in that state unless or until the lever is pushed in another direction. Most of all household applications (such as lighting control switches) have toggle switch and it can fall into any category as mentioned above e.g. SPST, DPDT, DPST, DPDT etc.</p>
+        <p>They are available for high current applications up to 30+ amperes and can be used for small current switching operations. The rating, shape and design may vary depending on the circuit requirement and applications.</p>
+        <img src="toggleswitch.png" height="230px" width="350px" style="margin-left: 35%;"> 
+        <h4>Slide Switch</h4>
+        <p>As the name shows, a slide switch uses a slider as actuator which slides back and forth to make and break the contacts. The following fig shows the SPDT (single pole double throw) slide switch which is used to control the flow of current in a circuit.</p>
+        <img src="slideswitch.png" height="230px" width="350px" style="margin-left: 35%;"> 
+        <p>It is used to control the ON and OFF operation of the circuit while the other versions e.g. double poles and throws etc. are used to divert the current flow from one direction to another and control many functions in switching operations.</p>
+        <h4>Push Buttons Switch</h4>
+        <p>As the name suggests, push buttons are momentary switches which are operated by pressings (put a pressure by pushing) it for a while. The spring mechanism for the actuator inside it is used to close or open the circuit for OFF and ON operation.</p>
+        <p>When a pushbutton switch is pressed, the movable contacts attached to the button make sure to connect the static (stationary or stable) contacts in series to make the circuit. When the pressure is released, contacts of the pins are detached and the circuit operation returns back to the first position either ON or OFF.</p>
+        <p>They are generally NO, NC or double acting which is used to control two different circuits. Examples of push-button switches are drills, blowers and doorbells etc.</p>
+        <img src="pushbutton.png"height="230px" width="350px" style="margin-left: 35%;"> 
+        <h4>Limit Switch</h4>
+        <p>A limit switch is operated automatically (by mechanical parts or machine) or manually by an object in control systems. The bumper arm in the switch is used as actuator and when pressed or comes in contact with an object, it changes the direction of the flowing current hence it changes the position and operation of the circuit.</p>
+        <p>Some examples of limit switches are Push Button Limit Switch which are actuated by the motion of mechanical parts of machines or other objects. Another example is Push Button Double Pole Limit Switch with two poles which is used to control two separate circuits e.g. it breaks one circuit and closes the other one at once.</p>
+        <img src="limitswitch.png"height="230px" width="350px" style="margin-left: 35%;"> 
+        <h4>Flow Switch</h4>
+        <p>Flow switches are used to detect and control the flow of air or the movement of liquid (such as water, oil etc.) in the connected ducts and pipes. When the air or liquid flows above the limits in the metal or plastic pipes, the snap action by spring mechanism moves the metal arm of the micro switch which leads to makes or breaks the contacts, hence the operation of the system changes.</p>
+        <p>Flow switches can be both Normally Closed and Normally Open which are used to control the air flow or liquids movement in the pipes, ducts and tanks etc.</p>
+        <h4>Float Switch</h4>
+        <p>As the name indicates, a float switch is a floating switch that controls a circuit or machine inside a tank full of liquid (such as a water tank). It detects the level of the liquid and switches ON or OFF when the liquid level rises or falls according to the requirements.</p>
+        <p>For example, when the level of water falls below the designated line, the contact arms and rod makes the contacts which trigger the circuit, hence, the motor pump (AC or DC Motor) is activated and the water tank again starts to full of the liquid. Similarly, When the water tank is full, the lever disconnects the terminal contacts and motor pumps automatically switched OFF. The whole process is automatic and simultaneous with the help of using a float switch.</p>
+        <h4>Pressure Switch</h4>
+        <p>Pressure switches are used to sense and operate by air or gas under pressure in industrial applications. The different types of (such as metal bellow, piston type and diaphragm operated pressure) switches  are widely used in the pneumatic devices and hydraulic systems to measure a range of levels of pressures.</p>
+        <p>The single pole or double pole pressure switches are operated by pressure detection elements which trigger the contract to open or close to change the position of the system.</p>
+        <h4>Joystick Switch</h4>
+        <p>Joystick (also known as flight stick or Hat switch) is a switch with a lever connected to it. The lever freely moves where the directional movement connects the different terminals of the switch to control the circuit. The switch contacts can be actuated by moving the stick in the right, left, upper and lover positions.</p>
+        <p>They are mainly used in gaming controller pads, building machinery, portable control equipment, camera motion control, trucks, excavators and cranes in the industries.</p>
+        <h4>Temperature & Thermal Switches</h4>
+        <p>Thermal and Temperature switches depend on temperature where the heat sensing element (such as bimetallic strip) is bent by thermal expansion i.e. when exposed to the heat. For example, when the temperature rises and crosses the preset level, the bimetallic strip expands and breaks the contact, hence the circuit is open.</p>
+        <p>When the temperature is reduced below the level, the bimetallic strip shrinks (and returns to the normal position) which leads to making contacts, thus the contacts are connected to close the circuit.</p>
+        <p>Examples of thermal switches are NC thermal switch, NO thermal switch. mercury glass tube and thermal relays etc. which is used for overload protection of electrical machines.</p>
+        <h4>Timer Switch</h4>
+        <p>Both digital and analog timer switches (also known as timer) are used for time delay for specific applications. A time switch can be configured using the mechanical timer clockwork where it makes or breaks the contact when the (set-up) time runs out and hence ON or OFF the connected circuit from the supply.</p>
+        <p>Timer switches with the help of contactor and relays are used in power circuits, water heater timer, central heating control, vehicles, sleep timer in the TV sets etc. which operate on timing mechanism. The digital timers (e.g. ST01 Timer or Dusk-dawn timers) are used to control automatic ON-OFF operation of the light fixture based on configured time during the day or Night.</p>
+        <h4>Electrical & Electronic Switches</h4>
+        <p>Electrical and mostly electronic switches are solid-state devices based on semiconductor materials with fast response, accurate operation and small in size as compared to mechanical and electromechanical switches. The solid state switches are based on the basic components such </p>
+        <p>as diodes, SCR, MOSFET, GTO, IGBT, transistors, and relays etc.</p>
+        <p>Electronic switches have no physical contacts or moving parts and can be automatically operated by electric signals or programmed circuits like microcontroller or microprocessor. They are precise in operation for stability and reliability of the system without noise of switching operation.</p>
+        <p>They are used in many modern applications such as VFD drives for motors, HVAC & in industrial, automation, automotive, aerospace, robotic and many more commercial applications.</p>
+        <h3>Let’s discuss some of the basic types of electronic switches one by one as follows.</h3>
+        <h4>Diode as a Switch</h4>
+        <p>A basic PN junction diode can be used as a switch. The diode in forward bias acts as a closed switch while it acts as an open switch in case of reverse bias.</p>
+        <p>The PN junction diode is made of Silicon or Germanium (semiconductor materials). When 0.7V (0.3V in case of Germanium) is applied to the diode which is the threshold limit, it operates in High state i.e. forward bias e.g. closed circuit and current starts flowing through it. For high load appliances, power diodes and rectifiers are used for switching operations.</p>
+        <p>These are the following two switching operations of a diode.</p>
+        <p>•Forward Bias: If positive signal applied to the Anode terminal and cathode is negative, the diode is forward biased, hence it acts as a closed switch.</p>
+        <p>•Reverse Bias: If the negative signal applied to the Anode and cathode is positive, the diode is in reverse biased, thus it acts as an open switch.</p>
+        <h4>BJT Transistors as a switch:</h4>
+        <p>Bipolar Junction Transistors (BJT) can be used as normal switches as they are able to block or pass the flowing of electric current in different modes of operations. For example:</p>
+        <p>•Saturation Region: In this mode, both of the junctions of the BJT transistors are in forward bias. This region is used for the ON-state of a switch where ic = isat.</p>
+        <p id="PNPandNPN"></p>
+        <h4> PNP and NPN transistors work as switches?</h4>
+        <h5>NPN Transistor as a Switch</h5>
+        <p>When the input to the inverter is high “+5V”, the NPN transistor is saturated and its output is low “≈0V”. When the input to the inverter is low, the transistor is cut-off and its output is high. In short,</p>
+        <p>•In the saturation region, it is “ON” like a closed switch</p>
+        <p>•In the cut-off region, it is “OFF” like an open switch.</p>
+        <h4>PNP Transistor as a Switch </h4>
+        <p>In this switching circuit, the emitter is connected to the consonant voltage source, the collector is connected to the load (LED) and then ground while the input is the same as PNP Transistor i.e. base terminal. In this configuration, the current flows from the source through the transistor to the load and lastly to the ground.</p>
+        <p>•If the Base voltage is negative (ground or low) = The Transistor is ON like Closed Switch.</p>
+        <p>•If the Base voltage is Positive (high) = The Transistor is OFF like an Open Switch.</p>
+        <h4>MOSFET As a Switch:</h4>
+        <p>Similarly to transistors, MOSFETs are widely used as switching devices in power electronics even for high frequencies in MHz.</p>
+        <p>A MOSFET (Metal Oxide Semiconductor Field Effect Transistor) has three terminals.</p>
+        <h5>1.Gate (Input)</h5>
+        <h5>2.Drain (Output)</h5>
+        <h5>3.Source (Common)</h5>
+        <p>A MOSFET (P-Channel or N-Chanel) is a voltage controlled device, the ON and OFF operation of a MOSFET as a switching device can be controlled by controlling the Gate to Source (Input) voltage. The switching operation of a MOSFET is as follows:</p>
+        <p>•Cutoff Region: In this region, the MOSFET remains turned off and there is no drain current ID. When MOSFET is used as a switch, it utilizes this region as OFF-state or Opened Switch.</p>
+        <p>•Saturation Region: In the saturation region, the MOSFET allows a constant current between source and drain. It acts as the ON-state or Closed Switch.</p>
+        <h4>SCR as a Switch</h4>
+        <p>An SCR stands for Silicon Controlled Rectifier as a thyristor used in high speed switching applications such as rectifiers and power control in the industries. It has three terminals viz Anode, Cathode & Gate.</p>
+        <p>SCR is a four-layered and three junctions unidirectional device i.e. PNPN and J1, J2 & J3. They are also known as PN PN Junction or Latching switches (similar to digital latches) where it can be used as an ON and OFF switch by controlling its gate input voltage and biasing operations.</p>
+        <h4>IGBT as a Switch</h4>
+        <p>IGBT stands for Insulated Gate Bipolar Transistor which is the combination of BJT transistors and MOSFET. It has three terminals namely, emitter, collector and gate. They are used for high speed switching applications.</p>
+        <p>Similar to the the BJT transistors and MOSFET, An IGBT can be used as ON and OFF switch as follows:</p>
+        <p>•	When the VGE is 0v, there is no IC and the device remains switched off like Open switch.</p>
+        <p>•	When the VGE exceeds the threshold limit, the I¬C starts to increase and the device switches ON.</p>
+        <h4>GTO as a Switch</h4>
+        <p>A GTO stands for Gate Turn OFF is a thyristor based semiconductor and fully controlled unidirectional switching device. It has three terminals namely Anode, Cathode and Gate. </p>
+        <p>A GTO can be used as a switch for ON and OFF applications where the switching operation can be controlled through the gate terminal.</p>
+        <h4>DIAC AS A SWITCH</h4>
+        <p>DIAC is an acronym which stands for Diode for AC. It is a bidirectional semiconductor uncontrolled switch capable of conducting current in both directions.</p>
+        <p>It is a two-terminal (namely Main Terminals MT1 & MT2) device made from a combination of two SCRs without the gate terminals.</p>
+        <p>A DIAC starts conduction when the applied voltage increases above the break-over voltage VBO. The main function of a DIAC is to help in triggering and activating TRIAC to perform symmetrical switching operations.</p>
+        <h4>TRIAC as a Switch</h4>
+        <p>TRIAC is abbreviated as “Triode for Alternating Current”. Similarly to the DIAC, It is a bidirectional semiconductor controlled switch capable of conducting current in both directions.</p>
+        <p>It has three terminals (namely Main Terminals MT1 & MT2 & Gate) having 4-layers device with back to back connected SCRs in a single unit which is used for regulating power in AC circuits, speed control of fans and motors, dimmers in lamps and lights, etc.</p>
+        <h4>DIP Switches</h4>
+        <p>DIP abbreviated as Dual Inline Package is a compact size container where multiple switches are packed together in a dual inline package which is mainly used in breadboards and Printed circuit boards (PCB).</p>
+        <p>The electromechanical version of a series of switches in a single DIP unit is operated by manually moving the ON and OFF actuator. The digital version automatically toggle the switch and change the operation of the circuit based on the input signals.</p>
+        <h4>Relay as a Switch</h4>
+        <p>a relay is an electrical switch that controls (switch ON and OFF) a high voltage circuit using a low voltage source. A relay completely isolates the low voltage circuit from the high voltage circuit, hence it may be used as a protective device.
+            Both electrotechnical and SSR relays are available in multiple poles and throws such as ( SPST NO – Form A, SPST NC – Form B, SPDT – SSR – Form C & DPDT etc).
+        </p>
+        <p>The working principle for switching  operation is different for both solid-state  and typical relays such as EMR, SSR, Hybrid, Reed and Thermal relays. The switching properties of a relay are dependent and can be used on the system requirement such as Instant ON SSR Relay, Zero Switching, Peak Switching SSR Relay & Analog Switching SSR Relay.</p>
+        <p>The following circuit diagram shows the basic relay switch circuit diagram for an electronic switch.</p>
+        <h4>Symbols of Switches</h4>
+        <p>The following chart shows the different symbols used for switches.</p>
+        <h4>Electric Switch Loads</h4>
+        <p>An electrical switch is a device that allows or stops the flow of electrical electricity by opening or closing a circuit. The appliances or electrical equipment that a switch regulates are known as loads when they are attached to a switch. Switch loads refer to the electrical equipment or devices that a switch controls. Switches are used to open or close the flow of current to the associated load by opening or closing an electrical circuit. Lights, motors, heaters, fans, and other electrical appliances are some examples of common switch loads.Integrated load switches are electronic switches that can be used to turn on and turn off power supply rails. in systems, similar to a relay or a discrete FET. Load switches offer many other benefits to the system. some including protection features that are often difficult to implement with discrete components.</p>
+        <p>Electrical Switches are rated according to their electrical characteristics. The rating of a switch is determined by different factors such as contact size, contact material, and contact spacing.There are two basic types to an electric switch rating such as the current and voltage rating:</p>
+        <h4>Rating of Electric Switches</h4>
+        <p>Electrical Switches are rated according to their electrical characteristics. The rating of a switch is determined by different factors such as contact size, contact material, and contact spacing.There are two basic types to an electric switch rating such as the current and voltage rating:</p>
+        <p>•Current rating of electric switch</p>
+        <p>•Voltage rating of electric switch</p>
+        <h4>Current Rating of Electric Switch</h4>
+        <p>•The current rating of a switch refers to the maximum current the switch is designed to carry. This rating is dependent on the voltage of the circuit in which the switch is used.</p>
+        <p>•The current rating of a switch should never be exceeded. If the current rating of a switch is exceeded, the contacts may "weld" together making it impossible to open the circuit.</p>
+        <h4>Voltage Rating of Electric Switch</h4>
+        <p>•The voltage rating of a switch refers to the maximum voltage allowable in the circuit in which the switch is used. The voltage rating may be given as an ac voltage, a dc voltage, or both.</p>
+        <p>•The voltage rating of a switch should never be exceeded. If a voltage higher than the voltage rating of the switch is applied to the switch, the voltage may be able to "jump" the open contacts of the switch.</p>
+        <p>•	This would make it impossible to control the circuit in which the switch was used.</p>
+        <h6>example</h6>
+        <p>A switch may be rated at 250 volts dc, 10 amperes. Some switches have more than one rating. For example, a single switch may be rated at 250 volts dc, 10 amperes; 500 volts ac, 10 amperes; and 28 volts dc, 20 amperes. This rating indicates a current rating that depends upon the voltage applied.</p>
+        <p id="Why">
+        <h3>why do we need electric switch</h3>
+        <p>We need electric switch to operate any electrical gadgets in our home or anywhere. Without electric switch the gadgets we use in our daily life becomes useless. Without electric switch operating the gadgets become difficult. An electric switch is used to complete or break an electric circuit in order to use any electric appliance. When an electric switch is in the ON position, it completes the circuit and allows current to flow through. if the electrical switch is in the OFF position when it breaks the circuit and prevents current from passing through. Electric lamps, coolers, washing machines, table fans, TVs, radios, and other electrical devices have built-in switches and can be operated using electrical switches.</p>
+        <p id="Contactors"></p>
+        <h4>What are Contactors in Electric Switches?</h4>
+        <p>Contactors are a type of electric switch, are made for handling heavy loads in circuits Contactors are made for operating and controlling heavy loads in industrial applications. They are large and heavy than regular standard switches and are more robust than standard electric switches. They are widely used in controlling motors, transformers, and other high-power devices. Contactors have multiple sets of contacts and have main contacts used for carrying the load current and auxiliary contacts for control and feedback purposes.</p>
+        <p id="Advantages and Disadvantages"></p>
+        <h3>Advantages and Disadvantages of Electric switch.</h3>
+        <p>The list of advantages and disadvantages of electric switch are given below:</p>
+        <h4>Advantages</h4>
+        <p>Some advantages of electric switch are:</p>
+        <p>•	They increment the accessible data transfer capacity of the organization.</p>
+        <p>•	They help in lessening the outstanding burden on individual host PCs.</p>
+        <p>•	They increment the presentation of the organization.</p>
+        <p>•	Networks that use switches will have fewer casing impacts. This is because of the way that switches make impact areas for every association.</p>
+        <p>•	Switches can be associated straightforwardly with workstations.</p>
+        <p>•	It increases the available bandwidth of the network.</p>
+        <h4>Disadvantages</h4>
+        <p>Some disadvantages of electric switch are:</p>
+        <p>•	They are more costly in contrast with network spans.</p>
+        <p>•	Network availability issues are hard to be followed through the organization switch.</p>
+        <p>•	Proper planning and arrangement are required to deal with multicast parcels.</p>
+        <p>•	The switch’s mechanical component can wear out with time.</p>
+        <p>•	Must have physical contact with the object to be actuated.</p>
+        <p id="Applications"></p>
+        <h4>Applications of Electric Switch</h4>
+        <p>   Some applications of electric switch are:</p>
+        <p>•	Electric Switch have many applications which we use in our daily life.</p>
+        <p>•	Electrical gadgets that have switches in-built into them are:</p>
+        <p>•	Used in Fan, Refrigerator, Television, Microwave oven, Electric cookers</p>
+        <p>•	Electric switches are used in home appliances like coolers, Electric lamps.</p>
+        <script>
+            document.querySelectorAll(".questions a").forEach(link => {
+               link.addEventListener("click", function(event) {
+                   event.preventDefault();
+                   let targetId = this.getAttribute("href").substring(1);
+                   let targetElement = document.getElementById(targetId);
+                   
+                   document.querySelectorAll(".answers h2").forEach(el => {
+                       el.classList.remove("highlight");
+                   });
+            
+                   targetElement.scrollIntoView({ behavior: "smooth", block: "start" });
+            
+                   setTimeout(() => {
+                       targetElement.classList.add("highlight");
+                   }, 500);
+            
+                   setTimeout(() => {
+                       targetElement.classList.remove("highlight");
+                   }, 2000);
+               });
+            });   
+        </script>
+    </body>
+</html>

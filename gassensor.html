@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>electroyodha.com</title>
+    <style>
+        .mainHeader {
+            color: rgb(0, 0, 0);
+            text-align: center;
+            padding: 10px;
+            font-size: 30px;
+            font-family: 'Times New Roman', Times, serif;
+            font-weight: bolder;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            position: relative;
+        }
+ 
+        .bodyAccessButtons {
+            border: none;
+            font-weight: bold;
+            width: 150px;
+            height: 40px;
+            cursor: pointer;
+            font-family: 'Times New Roman', Times, serif;
+        }
+ 
+        .bodyAccessButtons:hover {
+            background-color:  #a9a9a9c8;
+        }
+ 
+        .bodyAccessButtons:active {
+            box-shadow: 1px  #666;
+            transform: translateY(2px);
+        }
+ 
+        .search-container {
+            position: absolute;
+            top: 30px;
+            right: 30px;
+            display: flex;
+            align-items: center;
+        }
+ 
+        .search-icon {
+            cursor: pointer;
+            width: 30px;
+            height: 30px;
+            border: none;
+            background: none;
+            padding: 0;
+            margin-left: 5px;
+        }
+ 
+        .search-input {
+            display: none;
+            padding: 10px;
+            font-size: 16px;
+            border: 1px solid  #ccc;
+            border-radius: 5px;
+            margin-left: 5px;
+        }
+ 
+        .search-container:focus-within .search-input {
+            display: inline-block;
+        }
+ 
+        .electronicComponentsStyles {
+            padding-left: 50px;
+            margin-top: 20px;
+        }
+ 
+        .networkAnalysisStyles {
+            padding: 0px;
+            margin-top: 0px;
+        }
+    </style>
+</head>
+<body>
+    <div class="mainHeader">
+        <a href="homePage.html">
+            <img src="electroYodha.png" width="440px" height="90px" alt="">
+        </a>
+        <p style="font-family: 'Times New Roman', Times, serif; font-size: 15px; margin-top: 0;">Environment to meet the hardware</p>
+        <div class="search-container" tabindex="0">
+            <input type="text" placeholder="Search" class="search-input">
+            <button class="search-icon">
+                <img src="searchIcon.png" alt="Search" style="width: 100%; height: 100%;">
+            </button>
+        </div>
+    </div>
+</body>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diode</title>
+    <style>
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            margin: 0;
+            padding: 0;
+            background-color: #d3d0d0 ;
+        }
+        .container {
+            width: 80%;
+            margin: auto;
+            text-align: center;
+            padding: 20px;
+        }
+        header {
+            background:  #7e7d7d;
+            color:  #fcf6f6;
+            padding: 20px;
+            text-align: center;
+            font-size: 24px;
+        }
+        .questions {
+            background: rgb(242, 240, 240);
+            padding: 20px;
+            box-shadow: 5px 5px 10px rgba(148, 49, 10, 0.1);
+            border-radius: 5px;
+            margin: 20px auto;
+            border: 2px solid rgb(244, 243, 243);
+            text-align: left;
+        }
+        .questions a {
+            display: block;
+            padding: 10px;
+            text-decoration: none;
+            color: #0c0b0b;
+            border-bottom: 1px solid #ccc;
+        } .questions a:last-child {
+            border-bottom: none;
+       
+        }
+        .questions a:hover {
+            color: #007bff;
+        }
+        .answers {
+            text-align: left;
+            background:  #fff;
+            padding: 20px;
+            margin-top: 20px;
+            border-radius: 5px;
+        }
+        .highlight {
+            background-color: rgb(185, 185, 183);
+            transition: background-color 0.5s ease-in-out;
+        }
+    </style>
+</head>
+
+<body>
+   <header>          <h1>GAS SENSOR</h1>
+        </header>
+        <div class="container">
+            <div class="questions">
+                <a href="#What is a gas sensor?">What is a gas sensor ?</a>
+                <a href="#How does a gas sensor work?">How does a gas sensor work?</a>
+                <a href="#What types of gases can gas sensors detect?">What types of gases can gas sensors detect?</a>
+                <a href="#What are the types of gas sensors?"> What are the types of gas sensors?</a>
+                <a href="#How long does a gas sensor last?">How long does a gas sensor last?</a>
+                <a href="#What factors affect gas sensor accuracy?">What factors affect gas sensor accuracy?</a>
+                <a href="#Can I use a gas sensor with Arduino or Raspberry Pi?">Can I use a gas sensor with Arduino or Raspberry Pi?</a>
+                <a href="#What are the safety precautions when using gas sensors?">What are the safety precautions when using gas sensors?</a>
+            </div>
+            <div class="answers">
+                <h2 id="What is a gas sensor?">What is a gas sensor ?</h2>
+                <p> A gas sensor is a device that detects the presence or concentration of gases in the air and converts this
+                    information into an electronic signal.
+                </p>
+                <h2 id="How does a gas sensor work?">How does a gas sensor work?</h2>
+                <p>Different types of gas sensors work in different ways—some detect gases through chemical reactions, changes in resistance,
+                    or absorption of infrared light. 
+                </p>
+                <h2 id="What types of gases can gas sensors detect?">What types of gases can gas sensors detect?</h2>
+                <p>Gas sensors can detect a wide range of gases including:<br>
+                    Combustible gases (e.g., methane, propane)<br>
+                    Toxic gases (e.g., carbon monoxide, hydrogen sulfide)<br>
+                    Oxygen levels (O₂)<br>
+                    Industrial gases (e.g., ammonia, chlorine)<br>
+                    VOCs (Volatile Organic Compounds)<br>
+                </p>
+                <h2 id="What are the types of gas sensors?"> What are the types of gas sensors? </h2>
+                <p>Metal-Oxide Semiconductor (MOS)<br>
+                    Electrochemical<br>
+                    Infrared (IR)<br>
+                    Catalytic Bead<br>
+                    Photoionization Detector (PID)
+                </p>
+                <h2 id="How long does a gas sensor last?">How long does a gas sensor last?</h2>
+                <p>Depending on the type and usage, gas sensors typically last 1–5 years. 
+                    Electrochemical sensors often degrade over time and need replacement.
+                </p>
+                <h2 id="What factors affect gas sensor accuracy?">What factors affect gas sensor accuracy?</h2>
+                <p>Temperature and humidity
+                    Pressure changes
+                    Interfering gases
+                    Sensor age and calibration
+                </p>
+                <h2 id="Can I use a gas sensor with Arduino or Raspberry Pi?">Can I use a gas sensor with Arduino or Raspberry Pi?</h2>
+                <p>Yes! Many gas sensors (like MQ-series) are compatible and have libraries or guides available for Arduino and Raspberry Pi integration.</p>
+                <h2 id="What are the safety precautions when using gas sensors?">What are the safety precautions when using gas sensors?</h2>
+                <p>  Regular calibration
+                    Proper sensor placement
+                    Using certified sensors for hazardous areas
+                </p>
+                <h1 class="link-heading" onclick="toggleSection('Gas sensor')">Gas sensor</h1>
+                <div id="Gas sensor" class="info-box">
+                    <p>
+                        A gas sensor is an electronic device that detects the presence and amount (concentration)
+                        of gases in the air. It is used to monitor gases that can be dangerous to health, flammable, 
+                        or harmful to the environment. Gas sensors are commonly used in homes, industries, laboratories,
+                        and vehicles for safety and environmental protection. They can detect gases like carbon monoxide (CO),
+                        methane (CH₄), hydrogen (H₂), oxygen (O₂), ammonia (NH₃), and others. When a harmful gas is detected, 
+                        the sensor can trigger an alarm or send a signal to a control system to take action, such as turning on ventilation.
+                        Different types of gas sensors use different working principles, such as electrochemical, semiconductor, or infrared methods,
+                        to sense gases accurately.
+                    </p>
+                </div>
+                <h1 class="link-heading" onclick="toggleSection('workingPrinciple')">Working Principle of Gas Sensor</h1>
+                <div id="workingPrinciple" class="info-box">
+                    <p>
+                        <b>Semiconductor Gas Sensor (Metal-Oxide Sensor – MOS):</b>
+                    <ul>
+                        This type uses a metal oxide material (like tin dioxide, SnO₂) whose electrical resistance
+                        changes when it comes into contact with a target gas. In clean air, the sensor has a certain resistance, 
+                        but when gas molecules interact with the surface, they either donate or take electrons, changing the resistance.
+                        This change is measured and used to detect the gas concentration.
+                    </ul>
+                    <b>Electrochemical Gas Sensor:</b>
+                    <ul>
+                        This sensor contains electrodes in contact with an electrolyte. 
+                        When the target gas comes in, it reacts chemically at the electrode surface,
+                        generating a small electric current. The current is proportional to the gas concentration.
+                        These are widely used for toxic gases like CO or H₂S.
+                    </ul>
+                    <b>Infrared (IR) Gas Sensor:</b>
+                    <ul>
+                        These work on the principle that gases absorb infrared light at specific wavelengths.
+                        An IR light source shines through the gas, and a detector measures how much light is absorbed.
+                        The amount of absorbed IR light indicates the gas concentration, commonly used for CO₂, CH₄, and other hydrocarbons.
+                    </ul>
+                    <b>Catalytic Bead Sensor:</b>
+                    <ul>
+                        Used for flammable gases, this sensor has a heated catalytic bead that burns the gas when it comes into contact, producing heat.
+                        This heat changes the resistance of the bead, which is measured to determine gas concentration.
+                    </ul>
+                    <b>Photoionization Detector (PID):</b>
+                    <ul>
+                        This sensor uses ultraviolet (UV) light to ionize gas molecules.
+                        The resulting ions create a current between electrodes,
+                        and the size of the current indicates the concentration of volatile organic compounds (VOCs) or other ionizable gases.
+                    </ul>
+                    </p>
+                </div>
+                <h1 class="link-heading" onclick="toggleSection('keyProperties')">Key Properties</h1>
+                <div id="keyProperties" class="info-box">
+                    <ul>
+                        <li>
+                            <p>  <b>Sensitivity:</b>
+                                The ability of the sensor to detect small concentrations of gas.
+                                Higher sensitivity means it can detect even low levels of gas accurately.
+                            </p>
+                            <p><b>Selectivity</b> The ability to detect a specific gas among a mixture of gases without interference from others.</p>
+                            <p><b>Response Time</b>The time it takes for the sensor to detect the gas and provide a measurable output (usually in seconds).</p>
+                            <p><b>Recovery Time</b>
+                            <p>The time needed for the sensor to return to its baseline state after the gas is removed.</p>
+                            <b> Accuracy</b>
+                            <p>  How close the sensor’s reading is to the actual gas concentration.</p>
+                            <b>Detection Range</b>
+                            <p> The minimum and maximum gas concentrations the sensor can reliably detect.</p>
+                            <b>Stability</b>
+                            <p> The ability of the sensor to maintain consistent performance over time, especially in varying environmental conditions.</p>
+                            <b>Repeatability</b>
+                            <p>  The ability to produce the same output for the same gas concentration under identical conditions.</p>
+                            <b>Operating Temperature and Humidity Range</b>
+                            <p> The environmental conditions (temperature and humidity) in which the sensor can function properly.</p>
+                            <b>Drift</b>
+                            <p>  The change in sensor output over time when exposed to a constant gas concentration (should be minimal).</p>
+                            <b> Power Consumption</b>
+                            <p>  How much energy the sensor requires to operate, especially important in portable or battery-powered devices.</p>
+                            <b>Size and Form Factor</b>
+                            <p>   Physical size and shape, which affects integration into devices or systems.</p>
+                            <b>Calibration Requirement</b>
+                            <p> How often the sensor needs to be recalibrated to maintain accuracy.</b></p>
+                        </li>
+                    </ul>
+                </div>
+                <h1 class="link-heading" onclick="toggleSection('Applications of gas sensor')">Applications of gas sensor</h1>
+                <div id="Applications of gas sensor" class="info-box">
+                    <p>
+                        <b>Industrial Safety</b>
+                    <li> Gas Leak Detection</li>
+                    <ul>Gases Detected: Methane (CH₄), Propane (C₃H₈), Ammonia (NH₃), Hydrogen (H₂)
+                        Use Case: Factories, chemical plants, and oil refineries use gas sensors to detect accidental gas leaks.
+                        Importance: Prevents explosions, fires, and toxic exposure by providing early warnings.
+                    </ul>
+                    </p>
+                    <p>
+                        <b>
+                    <li>Confined Space Monitoring</li></b>
+                    Gases Detected: Oxygen (O₂), Carbon Monoxide (CO), Hydrogen Sulfide (H₂S), Methane (CH₄)
+                    Use Case: Mines, storage tanks, and sewers.
+                    Importance: Protects workers from oxygen-deficient or toxic atmospheres.
+                    </p>
+                    <p>
+                        <b>Home Safety</b>
+                    <li> Carbon Monoxide (CO) Detection</li>
+                    Gas Detected: Carbon Monoxide (CO)
+                    Use Case: Residential buildings, particularly with gas heaters, stoves, or fireplaces.
+                    Importance: CO is odorless and deadly; sensors prevent poisoning by sounding alarms.
+                    </p>
+                    <p>
+                    <li>Natural Gas Leak Detectors</li>
+                    <ul>
+                        Gases Detected: Methane (CH₄), Propane (C₃H₈), Butane (C₄H₁₀)
+                        Use Case: Kitchens and utility rooms with gas appliances.
+                        Importance: Early detection helps prevent fires or explosions.
+                    </ul>
+                    </p> 
+                    <p>
+                        <b>Healthcare and Medical Applications</b>
+                    <li> Breath Analysis</li>
+                    Gases Detected: Acetone, Ammonia, Nitric Oxide, Ethanol, VOCs
+                    Use Case: Non-invasive diagnostics (e.g., high acetone = diabetes).
+                    Importance: Helps detect diseases through exhaled gases, useful in early diagnosis.
+                    </p> 
+                    <p>
+                    <li>Operating Room Monitoring</li>
+                    Gases Detected: Nitrous Oxide (N₂O), Isoflurane, Oxygen (O₂)
+                    Use Case: Monitoring anesthesia during surgeries.
+                    Importance: Ensures patient safety by maintaining correct gas dosages.
+                    </p>
+                    <p>
+                        <b>Automotive Industry </b>
+                    <li> Emission Control</li>
+                    Gases Detected: Carbon Monoxide (CO), Nitrogen Oxides (NOₓ), Hydrocarbons (HC), Carbon Dioxide (CO₂)
+                    Use Case: Inside the exhaust system of vehicles.
+                    Importance: Helps reduce air pollution and meet environmental regulations.
+                    </p>
+                    <p>
+                        <b>Agriculture and Food Industry</b>
+                    <li> Storage and Greenhouse Monitoring</li>
+                    Gases Detected: CO₂, NH₃, Ethylene (C₂H₄)
+                    Use Case: Greenhouses, silos, cold storage.
+                    Importance: Controls plant growth conditions and prevents spoilage.
+                    </p>
+                    <p>
+                        <b>Smart Devices and IoT</b>
+                    <li>Smart Home Air Quality Sensors </li>
+                    Gases Detected: CO₂, VOCs, CO, NO₂
+                    Use Case: Integrated with smart thermostats or purifiers.
+                    Importance: Provides real-time health and environmental data.
+                    </p>
+                    <p>
+                    <li> Wearable Devices</li>
+                    Gases Detected: Breath biomarkers
+                    Use Case: Personal health monitoring.
+                    Importance: Enables real-time, on-the-go health tracking.
+                    </p>
+                </div>
+                <h1 class="link-heading" onclick="toggleSection('Conclusion')">Conclusion</h1>
+                <div id="Conclusion" class="info-box">
+                    <p>
+                        <b> Conclusion:</b>
+                        Gas sensors play a critical role in ensuring safety, health, and environmental protection <br>
+                        across a wide range of industries and everyday applications. Their ability to detect toxic,<br>
+                        combustible, or environmentally significant gases in real-time makes them essential<br>
+                        tools in modern technology—from industrial plants and healthcare to homes and smart devices.<br>
+                        With advancements in sensitivity, miniaturization, and integration with IoT systems, gas sensors <br>
+                        continue to evolve as powerful, cost-effective solutions for monitoring air quality and preventing potential hazards. <br>
+                        As the demand for smarter and safer environments grows, gas sensors will remain at the forefront of innovation and public safety.<br>
+                    </p>
+                </div>
+            </div>
+        </div>
+        <script>
+            document.querySelectorAll(".questions a").forEach(link => {
+            link.addEventListener("click", function(event) {
+                event.preventDefault();
+                let targetId = this.getAttribute("href").substring(1);
+                let targetElement = document.getElementById(targetId);
+                
+                document.querySelectorAll(".answers h2").forEach(el => {
+                    el.classList.remove("highlight");
+                });
+            
+                targetElement.scrollIntoView({ behavior: "smooth", block: "start" });
+            
+                setTimeout(() => {
+                    targetElement.classList.add("highlight");
+                }, 500);
+            
+                setTimeout(() => {
+                    targetElement.classList.remove("highlight");
+                }, 2000);
+            });
+            });   
+            function toggleSection(id) {
+                var element = document.getElementById(id);
+                if (element) {
+                    element.style.display = element.style.display === "none" ? "block" : "none";
+                }
+            }
+            
+            function toggleSubSection(id) {
+                var element = document.getElementById(id);
+                if (element) {
+                    element.style.display = element.style.display === "none" ? "block" : "none";
+                }
+            }
+        </script>
+    </body>
+</html>

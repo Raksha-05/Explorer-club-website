@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>electroyodha.com</title>
+    <style>
+        .mainHeader {
+            color: rgb(0, 0, 0);
+            text-align: center;
+            padding: 10px;
+            font-size: 30px;
+            font-family: 'Times New Roman', Times, serif;
+            font-weight: bolder;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            position: relative;
+        }
+ 
+        .bodyAccessButtons {
+            border: none;
+            font-weight: bold;
+            width: 150px;
+            height: 40px;
+            cursor: pointer;
+            font-family: 'Times New Roman', Times, serif;
+        }
+ 
+        .bodyAccessButtons:hover {
+            background-color:  #a9a9a9c8;
+        }
+ 
+        .bodyAccessButtons:active {
+            box-shadow: 1px  #666;
+            transform: translateY(2px);
+        }
+ 
+        .search-container {
+            position: absolute;
+            top: 30px;
+            right: 30px;
+            display: flex;
+            align-items: center;
+        }
+ 
+        .search-icon {
+            cursor: pointer;
+            width: 30px;
+            height: 30px;
+            border: none;
+            background: none;
+            padding: 0;
+            margin-left: 5px;
+        }
+ 
+        .search-input {
+            display: none;
+            padding: 10px;
+            font-size: 16px;
+            border: 1px solid  #ccc;
+            border-radius: 5px;
+            margin-left: 5px;
+        }
+ 
+        .search-container:focus-within .search-input {
+            display: inline-block;
+        }
+ 
+        .electronicComponentsStyles {
+            padding-left: 50px;
+            margin-top: 20px;
+        }
+ 
+        .networkAnalysisStyles {
+            padding: 0px;
+            margin-top: 0px;
+        }
+    </style>
+</head>
+<body>
+    <div class="mainHeader">
+        <a href="homePage.html">
+            <img src="electroYodha.png" width="440px" height="90px" alt="">
+        </a>
+        <p style="font-family: 'Times New Roman', Times, serif; font-size: 15px; margin-top: 0;">Environment to meet the hardware</p>
+        <div class="search-container" tabindex="0">
+            <input type="text" placeholder="Search" class="search-input">
+            <button class="search-icon">
+                <img src="searchIcon.png" alt="Search" style="width: 100%; height: 100%;">
+            </button>
+        </div>
+    </div>
+</body>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diode</title>
+    <style>
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            margin: 0;
+            padding: 0;
+            background-color: #d3d0d0 ;
+        }
+        .container {
+            width: 80%;
+            margin: auto;
+            text-align: center;
+            padding: 20px;
+        }
+        header {
+            background:  #7e7d7d;
+            color:  #fcf6f6;
+            padding: 20px;
+            text-align: center;
+            font-size: 24px;
+        }
+        .questions {
+            background: rgb(242, 240, 240);
+            padding: 20px;
+            box-shadow: 5px 5px 10px rgba(148, 49, 10, 0.1);
+            border-radius: 5px;
+            margin: 20px auto;
+            border: 2px solid rgb(244, 243, 243);
+            text-align: left;
+        }
+        .questions a {
+            display: block;
+            padding: 10px;
+            text-decoration: none;
+            color: #0c0b0b;
+            border-bottom: 1px solid #ccc;
+        } .questions a:last-child {
+            border-bottom: none;
+       
+        }
+        .questions a:hover {
+            color: #007bff;
+        }
+        .answers {
+            text-align: left;
+            background:  #fff;
+            padding: 20px;
+            margin-top: 20px;
+            border-radius: 5px;
+        }
+        .highlight {
+            background-color: rgb(185, 185, 183);
+            transition: background-color 0.5s ease-in-out;
+        }
+    </style>
+</head>
+<body>
+
+    
+    <header>
+        <h1>PROGRAMMABLE POWER SUPPLY</h1>
+    </header>
+    <div class="container">
+        <div class="questions">
+            <a href="#power1">1. What is a Programmable power supply?</a>
+            <a href="#power2">2. What are the main components of a programmable power supply?</a>
+            <a href="#power3">3. What is the working principle of a programmable power supply?</a>
+            <a href="#power4">4. What are the control interfaces of a programmable power supply? </a>
+            <a href="#power5">5. What are features of programmable power supply?</a>
+            <a href="#power6">6. What are applications of programmable power supply?</a>
+            <a href="#power7">7. What are protection features in a programmable power supply?</a>
+            <a href="#power8">8. What are the advantages of programmable power supply?</a>
+            <a href="#power9">9. What are the disadvantages of programmable power supply?</a>
+            <a href="#power10">10.Give some real world examples for programmable power supply?</a>
+            
+        </div>
+
+        <div class="answers">
+
+        <!--Introduction of programmable power supply-->
+
+        <h2>Introduction</h2>
+        
+            <p >A Programmable Power Supply (PPS) is an electronic device that provides controlled voltage and current output which can be adjusted via software commands or digital interfaces. It is widely used in laboratories, industries, and testing environments due to its precision, flexibility, and automation.</p>  
+        
+        <h2>Definition</h2>
+            <p id="power1">A programmable power supply is 
+            "An advanced power source that allows its output voltage and current to be automatically controlled through digital communication like USB, RS-232, LAN, or GPIB."
+            </p>
+            <img src="programmable_power_supply_img.png" height="230px" width="350px" style="margin-left: 35%;">
+
+        <h2> components</h2>
+            <p id="power2">
+                <li>AC Input</li>
+                <li>EMI Filter</li>
+                <li>Rectifier + Filter (converts AC to DC)</li>
+                <li>DC-DC Converter (switching or linear regulator)</li>
+                <li>Microcontroller or DSP (main control unit)</li>
+                <li>DAC/ADC (converts digital signals to analog)</li>
+                <li>Feedback Loop (real-time output monitoring)</li>
+                <li>Display + Buttons</li>
+                <li>Communication Ports (USB, LAN, RS-232, etc.)</li>
+                <li>Output Terminals (to load)</li>
+            </p>
+        
+            <!--Basic Working Principle -->
+
+                <h2>Basic Working Principle</h2>
+                    <p id="power3">
+                        <li>AC input is converted to DC and filtered.</li> Controller (via microcontroller) adjusts voltage/current.</li>
+                        <li>User or software inputs desired settings.</li>
+                        <li>Output is adjusted accordingly using feedback control.</li>
+                        <li>Remote commands can adjust output dynamically.</li>
+                    </p>
+                <!--CONTROL INTERFACES-->
+                <h2>CONTROL INTERFACES</h2>
+                
+                <p id="power4">
+                    <li>USB: Easy computer control</li>
+                    <li>RS-232: Serial port interface</li> 
+                    <li>LAN (Ethernet): Remote access</li>
+                    <li>GPIB: Used in test automation</li>
+                    <li>SCPI: Standard text-based control language</li>
+
+                </p>
+        
+            <!--MODES OF OPERATION-->
+            <h2>MODES OF OPERATION</h2>
+            
+            <p>
+                <li>Constant Voltage (CV): Voltage is constant, current varies with load.</li>
+                <li>Constant Current (CC): Current is constant, voltage varies with load.</li> 
+                <li>Constant Power (CP): Power is fixed by adjusting V & I.</li>
+                <li>List Mode: Runs a predefined sequence of V/I values.</li>
+                <li>Tracking Mode: Synchronizes multiple outputs together.</li>
+                <li>Remote Sensing: Measures voltage directly at the load for accuracy.</li>
+            </p>
+            
+            <!--FEATURES-->
+
+            <h2>FEATURES</h2>
+            <p id="power5">
+                <li>Digitally adjustable output voltage and current</li>
+                <li>Built-in overvoltage/overcurrent/overtemp protection</li>
+                <li>Multiple output channels (in some models)</li>
+                <li>Real-time monitoring via LCD/LED display</li>
+                <li>SCPI command support for automation</li>
+                <li>Output ON/OFF control via software</li>
+                <li>Data logging and waveform generation</li>
+                <li>Fast transient response and low ripple</li>
+            </p>
+
+            <!--Applications-->
+            <h2> Applications </h2>
+            <p id="power6">
+                <li>Battery charging/discharging</li>
+                <li>LED and semiconductor testing</li>
+                <li>IoT and embedded systems</li>
+                <li>Industrial and R&D testing</li>
+                <li>Simulation of real-world power conditions</li>
+                <li>Testing automotive ECUs and sensors</li>
+                
+            </p>
+
+            <!--Protection Features-->
+            <h2> Protection Features </h2>
+                <p id="power7"> 
+                <li>Over voltage Protection (OVP)</li>
+                <li>Over current Protection (OCP)</li>
+                <li>Over Temperature Protection (OTP)</li>
+                <li>Short Circuit Protection</li>
+                <li>Fold-back Current Limiting</li>
+                </p>   
+
+            <!--ADVANTAGES-->
+            <h2> ADVANTAGES</h2>
+                <p id="power8"> 
+                <li>High precision and repeatability</li>
+                <li>Easy automation with software</li>
+                <li>Suitable for repeated or timed tests</li>
+                <li>Remote access and control</li>
+                <li>Saves setup time and human error</li>
+                </p> 
+
+            <!--DISADVANTAGES-->
+            <h2> DISADVANTAGES</h2>
+                <p id="power9"> 
+                <li>Higher cost than manual supplies</li>
+                <li>Requires basic programming knowledge</li>
+                <li>Not ideal for simple, one-time tests</li>
+                <li>Can be affected by software glitches</li>
+                
+                </p> 
+
+            <!--REAL-WORLD EXAMPLES-->
+            <h2> REAL-WORLD EXAMPLES </h2>
+                <p id="power10"> 
+                <li>Keysight E36300 Series – Triple output, USB/LAN</li>
+                <li>Rigol DP832 – 3 channels, SCPI commands, USB/Ethernet</li>
+                <li>BK Precision 9180 Series – Single channel, RS232/USB</li>
+                <li>R&S NGL200 – High-precision output with remote sensing</li>
+            </p>   
+
+            <!--SCPI COMMANDS EXAMPLES-->
+                <h2> SCPI COMMANDS EXAMPLES </h2>
+                <p >
+                    <li>VOLT 5.0       // Sets voltage to 5V</li>
+                    <li>CURR 1.0       // Sets current to 1A</li>
+                    <li>OUTP ON        // Turns output ON</li>
+                    <li>OUTP OFF       // Turns output OFF</li>
+
+                </p>
+
+            <!--PYTHON EXAMPLE (PyVISA)-->
+                <h2> PYTHON Example (PyVISA) </h2>
+                <p >
+                import pyvisa<br>
+                    rm = pyvisa.ResourceManager()<br>
+                    ps = rm.open_resource('USB::0x1234::0x5678::INSTR')<br>
+                    ps.write("VOLT 5")<br>
+                    ps.write("CURR 1")<br>
+                    ps.write("OUTP ON")<br>
+
+            </p>
+
+            <h2> Remote Sensing  </h2>
+            <p >
+                In remote sensing, a second pair of wires is connected directly to the load to measure voltage at the actual load terminals. This eliminates errors due to voltage drop in wires.
+            </p>
+
+
+            <h2>Example (Lab Experiment Setup) </h2>
+                <p>Objective: Power a microcontroller development board.</p>
+                <p>steps:</p>
+                <p>
+                <li>Connect programmable power supply to PC via USB.</li>
+                <li>Set voltage: 5V, Current limit: 0.5A.</li>
+                <li> Connect output terminals to the board.</li>
+                <li> Monitor values using software or panel.</li>
+                <li>Observe real-time changes and current draw.</li>
+                </p>
+
+
+
+        </div>
+    </div>
+    
+
+    <script>
+        document.querySelectorAll(".questions a").forEach(link => {
+            link.addEventListener("click", function(event) {
+                event.preventDefault();
+                let targetId = this.getAttribute("href").substring(1);
+                let targetElement = document.getElementById(targetId);
+                
+                document.querySelectorAll(".answers h2").forEach(el => {
+                    el.classList.remove("highlight");
+                });
+
+                targetElement.scrollIntoView({ behavior: "smooth", block: "start" });
+
+                setTimeout(() => {
+                    targetElement.classList.add("highlight");
+                }, 500);
+
+                setTimeout(() => {
+                    targetElement.classList.remove("highlight");
+                }, 2000);
+            });
+        });   
+    </script>
+</body>
+</html>

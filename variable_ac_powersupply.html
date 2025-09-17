@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>electroyodha.com</title>
+    <style>
+        .mainHeader {
+            color: rgb(0, 0, 0);
+            text-align: center;
+            padding: 10px;
+            font-size: 30px;
+            font-family: 'Times New Roman', Times, serif;
+            font-weight: bolder;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            position: relative;
+        }
+ 
+        .bodyAccessButtons {
+            border: none;
+            font-weight: bold;
+            width: 150px;
+            height: 40px;
+            cursor: pointer;
+            font-family: 'Times New Roman', Times, serif;
+        }
+ 
+        .bodyAccessButtons:hover {
+            background-color:  #a9a9a9c8;
+        }
+ 
+        .bodyAccessButtons:active {
+            box-shadow: 1px  #666;
+            transform: translateY(2px);
+        }
+ 
+        .search-container {
+            position: absolute;
+            top: 30px;
+            right: 30px;
+            display: flex;
+            align-items: center;
+        }
+ 
+        .search-icon {
+            cursor: pointer;
+            width: 30px;
+            height: 30px;
+            border: none;
+            background: none;
+            padding: 0;
+            margin-left: 5px;
+        }
+ 
+        .search-input {
+            display: none;
+            padding: 10px;
+            font-size: 16px;
+            border: 1px solid  #ccc;
+            border-radius: 5px;
+            margin-left: 5px;
+        }
+ 
+        .search-container:focus-within .search-input {
+            display: inline-block;
+        }
+ 
+        .electronicComponentsStyles {
+            padding-left: 50px;
+            margin-top: 20px;
+        }
+ 
+        .networkAnalysisStyles {
+            padding: 0px;
+            margin-top: 0px;
+        }
+    </style>
+</head>
+<body>
+    <div class="mainHeader">
+        <a href="homePage.html">
+            <img src="electroYodha.png" width="440px" height="90px" alt="">
+        </a>
+        <p style="font-family: 'Times New Roman', Times, serif; font-size: 15px; margin-top: 0;">Environment to meet the hardware</p>
+        <div class="search-container" tabindex="0">
+            <input type="text" placeholder="Search" class="search-input">
+            <button class="search-icon">
+                <img src="searchIcon.png" alt="Search" style="width: 100%; height: 100%;">
+            </button>
+        </div>
+    </div>
+</body>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Variable AC Power Supply</title>
+    <style>
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            margin: 0;
+            padding: 0;
+            background-color: #d3d0d0 ;
+        }
+        .container {
+            width: 80%;
+            margin: auto;
+            text-align: center;
+            padding: 20px;
+        }
+        header {
+            background:  #7e7d7d;
+            color:  #fcf6f6;
+            padding: 20px;
+            text-align: center;
+            font-size: 24px;
+        }
+        .questions {
+            background: rgb(242, 240, 240);
+            padding: 20px;
+            box-shadow: 5px 5px 10px rgba(148, 49, 10, 0.1);
+            border-radius: 5px;
+            margin: 20px auto;
+            border: 2px solid rgb(244, 243, 243);
+            text-align: left;
+        }
+        .questions a {
+            display: block;
+            padding: 10px;
+            text-decoration: none;
+            color: #0c0b0b;
+            border-bottom: 1px solid #ccc;
+        } .questions a:last-child {
+            border-bottom: none;
+       
+        }
+        .questions a:hover {
+            color: #007bff;
+        }
+        .answers {
+            text-align: left;
+            background:  #fff;
+            padding: 20px;
+            margin-top: 20px;
+            border-radius: 5px;
+        }
+        .highlight {
+            background-color: rgb(185, 185, 183);
+            transition: background-color 0.5s ease-in-out;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Variable AC Power Supply</h1>
+    </header>
+    <div class="container">
+        <div class="questions">
+            <a href="#introduction">Introduction</a>
+            <a href="#characteristics">Characteristics</a>
+            <a href="#uses">Uses</a>
+            <a href="#applications">Applications</a>
+            <a href="#working">Working</a>
+        </div>
+         <div class="answers">
+        <p id="introduction"><h3>Introduction</h3>
+        <p>A Variable AC Power Supply is an electrical device that provides an alternating current (AC) output with adjustable voltage and sometimes adjustable frequency. It allows users to vary the output voltage as needed for testing or powering different electronic or electrical devices. These power supplies are commonly used in labs, industrial setups, and educational environments. </p>
+        <img src="ac_1.jpg" height="230" width="250" style="margin-left: 35%;">
+        <p id="characteristics"><h3>Characteristics</h3>
+        <p><li>Adjustable Output Voltage: Output voltage can be varied from 0 to a specified maximum (e.g., 0–240V AC).</li>
+            <li>Constant Frequency (typically 50/60 Hz): Although some advanced models allow frequency variation.</li>    
+            <li> Overload Protection: Many include fuses or circuit breakers.</li>   
+            <li>Isolation: Some models provide electrical isolation between input and output for safety.</li>    
+            <li>Regulation: Maintains stable output even with load changes (in regulated models).</li>    
+            <li>Display Panel: Often includes digital or analog meters for voltage and current.</li>    
+        </p>
+        <p id="uses"><h3>Uses</h3>
+            <p><li>Testing AC devices at different voltage levels</li>
+                <li>Repair and servicing of household or industrial appliances</li>
+                <li>Laboratory experiments involving AC circuits</li>
+                <li>Educational training in electrical engineering</li>
+                <img src="ac_2.jpg" height="230" width="250" style="margin-left: 35%;">
+            </p>
+        <p id="applications"><h3>Application</h3>
+        <p><li>R&D Laboratories: For testing prototypes with different voltage levels.</li>
+            <li>Industrial Control Systems: Adjusting power to motors, heaters, or transformers.</li> 
+            <li>Calibration: Of voltmeters, ammeters, and other measuring instruments.</li>
+            <li>Teaching Labs: Demonstrating electrical principles and circuit behaviors.</li>
+            <li>Lighting Systems: Testing lighting equipment under different voltage conditions.</li>
+            <img src="ac_3.jpg" height="230" width="250" style="margin-left: 35%;">
+        </p>
+        <p id="working"><h3>Working</h3>
+        <p>The working of a Variable AC Power Supply typically involves the following steps:
+            <li>Input Supply: Standard AC mains (e.g., 230V, 50 Hz) is connected.</li>
+            <li>Voltage Adjustment: A variable autotransformer (like a Variac) is often used to adjust the output voltage. Rotating a knob changes the tap point on the transformer winding, varying the output voltage.</li>
+            <li>Optional Features:
+            Some supplies include rectifiers and inverters to adjust frequency or convert between AC and DC.
+            Digital control circuits can be used in modern models for precise voltage control.</li>
+            <li>Output Supply: The adjusted AC voltage is delivered to the load or device under test.</li>
+        </p>
+    </p>
+</div>
+<script>
+    document.querySelectorAll(".questions a").forEach(link => {
+       link.addEventListener("click", function(event) {
+           event.preventDefault();
+           let targetId = this.getAttribute("href").substring(1);
+           let targetElement = document.getElementById(targetId);
+           
+           document.querySelectorAll(".answers h2").forEach(el => {
+               el.classList.remove("highlight");
+           });
+
+           targetElement.scrollIntoView({ behavior: "smooth", block: "start" });
+
+           setTimeout(() => {
+               targetElement.classList.add("highlight");
+           }, 500);
+
+           setTimeout(() => {
+               targetElement.classList.remove("highlight");
+           }, 2000);
+       });
+   });   
+</script>
+</body>
+</html>
+
+        

@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>electroyodha.com</title>
+        <style>
+            .mainHeader {
+            color: rgb(0, 0, 0);
+            text-align: center;
+            padding: 10px;
+            font-size: 30px;
+            font-family: 'Times New Roman', Times, serif;
+            font-weight: bolder;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            position: relative;
+            }
+            .bodyAccessButtons {
+            border: none;
+            font-weight: bold;
+            width: 150px;
+            height: 40px;
+            cursor: pointer;
+            font-family: 'Times New Roman', Times, serif;
+            }
+            .bodyAccessButtons:hover {
+            background-color: #a9a9a9c8;
+            }
+            .bodyAccessButtons:active {
+            box-shadow: 1px #666;
+            transform: translateY(2px);
+            }
+            .search-container {
+            position: absolute;
+            top: 30px;
+            right: 30px;
+            display: flex;
+            align-items: center;
+            }
+            .search-icon {
+            cursor: pointer;
+            width: 30px;
+            height: 30px;
+            border: none;
+            background: none;
+            padding: 0;
+            margin-left: 5px;
+            }
+            .search-input {
+            display: none;
+            padding: 10px;
+            font-size: 16px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            margin-left: 5px;
+            }
+            .search-container:focus-within .search-input {
+            display: inline-block;
+            }
+            .electronicComponentsStyles {
+            padding-left: 50px;
+            margin-top: 20px;
+            }
+            .networkAnalysisStyles {
+            padding: 0px;
+            margin-top: 0px;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="mainHeader">
+            <a href="homePage.html">
+            <img src="electroYodha.png" width="440px" height="90px" alt="">
+            </a>
+            <p style="font-family: 'Times New Roman', Times, serif; font-size: 15px; margin-top: 0;">Environment to meet the hardware</p>
+            <div class="search-container" tabindex="0">
+                <input type="text" placeholder="Search" class="search-input">
+                <button class="search-icon">
+                <img src="searchIcon.png" alt="Search" style="width: 100%; height: 100%;">
+                </button>
+            </div>
+        </div>
+    </body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Battery</title>
+        <style>
+            body {
+            font-family: 'Times New Roman', Times, serif;
+            margin: 0;
+            padding: 0;
+            background-color: #d3d0d0;
+            }
+            .container {
+            width: 80%;
+            margin: auto;
+            text-align: center;
+            padding: 20px;
+            }
+            header {
+            background: #6b6868;
+            color: #fcf6f6;
+            padding: 20px;
+            text-align: center;
+            font-size: 24px;
+            }
+            .questions {
+            background: rgb(242, 240, 240);
+            padding: 20px;
+            box-shadow: 5px 5px 10px rgba(148, 49, 10, 0.1);
+            border-radius: 5px;
+            margin: 20px auto;
+            border: 2px solid rgb(244, 243, 243);
+            text-align: left;
+            }
+            .questions a {
+            display: block;
+            padding: 10px;
+            text-decoration: none;
+            color: #0c0b0b;
+            border-bottom: 1px solid #ccc;
+            }
+            .questions a:last-child {
+            border-bottom: none;
+            }
+            .questions a:hover {
+            color: #007bff;
+            }
+            .answers {
+            text-align: left;
+            background: #fff;
+            padding: 20px;
+            margin-top: 20px;
+            border-radius: 5px;
+            }
+            .highlight {
+            background-color: rgb(185, 185, 183);
+            transition: background-color 0.5s ease-in-out;
+            }
+        </style>
+    </head>
+    <body>
+        <header>
+            <h1>NODE ANALYSIS</h1>
+        </header>
+        <div class="container">
+            <div class="questions">
+                <a href="#cell">What is a Node?</a>
+                <a href="#mercuric">What steps are required to perform Node analysis?</a>
+                <a href="#cadmium">Constructing a Matrix Equation in Nodal Analysis</a>
+                <a href="#silver oxide battery">Features of Nodal Analysis</a> 
+                <a href="#airbattery">Types of Nodes in Nodal Analysis</a>
+                <a href="#maganesebattery">How does nodal analysis work on non-linear circuits?</a>
+                <a href="#magnesiumbattery">What is a Super Node? And Properties of Super Node?</a>
+                <a href="#aluminumbattery">The Supernode</a>
+                <a href="#functions">Nodal Analysis Examples</a>
+            </div>
+            <div class="answers">
+                <h2 id="cell">What is a Node?</h2>
+                <p>Nodal analysis is a type of circuit analysis in electrical networks. It analyses the circuit using the node voltages. A node is a point in a circuit where two or more branches or elements of a circuit network meet. 
+                    The potential difference between nodes is used to find various parameters of the circuit. It applies to both the planar and non-planar networks, unlike mesh analysis. KCL is the main law that is used in the nodal analysis along with it KVL and Ohm's law are also used.
+                </p>
+                <h2 id="mercuric"><strong>What steps are required to perform Node analysis?</strong></h2>
+                <p style="font-weight: bold;font-size: 18px; text-decoration: underline;">Step 1:</p>
+                To identify the principal nodes and select one of them as a reference node. This reference node will be treated as the ground.
+                <p style="font-weight: bold;font-size: 18px; text-decoration: underline;">Step 2:</p>
+                All the node voltages with respect to the ground from all the principal nodes should be labelled except the reference node.
+                <p style="font-weight: bold;font-size: 18px; text-decoration: underline;">Step 3:</p>
+                The nodal equations at all the principal nodes except the reference node should have a nodal equation. <br>The nodal equation is obtained from Kirchhoff’s current law and then from Ohm’s law.
+                <p style="font-weight: bold;font-size: 18px; text-decoration: underline;">Step 4:</p>
+                To obtain the node voltages, the nodal equations can be determined by following Step 3.<br>
+                Hence, for a given electrical circuit, the current flowing through any element and the voltage across any element can be determined using the node voltages.<br>
+                <p>
+                <h2 id="cadmium"><strong> Constructing a Matrix Equation in Nodal Analysis</strong></p></h2>
+                <p style="font-weight: bold;font-size: 18px">1. Node Identification:</p>
+                <p>• Begin by labelling connection nodes in the circuit. These are places where
+                    currents can combine or split.<br>
+                    •   Assign reference current directions arbitrarily (they may be opposite to reality).<br>
+                    •   Choose one node as the reference point (typically ground).
+                </p>
+                <p style="font-weight: bold;font-size: 18px">2. Node Equations:</p>
+                <p>•   Write a current summation equation for each summing node (except the
+                    reference node).<br>
+                    •  The equations are based on Ohm’s law and take the form:<br>
+                <strong>i = (v / z)<br></strong>
+                    , where (Z) represents impedance.
+                </p>
+                <h2 id="silver oxide battery"><strong>Features of Nodal Analysis</strong></h2>
+                <p>•    Nodal analysis is an application of Kirchhoff’s current law.<br>
+                    •    When there are ‘n’ nodes in each electrical circuit, there will be ‘n-1’ simultaneous <br>equations to be solved.<br>
+                    •   To obtain all the node voltages, ‘n-1’ should be solved.<br>
+                    •    The number of non-reference nodes and the number of nodal equations obtained are equal.
+                </p>
+                <p>
+                    <h2
+                    <strong>
+                <h2 id="airbattery">Types of Nodes in Nodal Analysis</strong></h2></p>
+                <p>There are two types of nodes in nodal analysis:<br><br>
+                    • Non-reference node<br>
+                    • Reference node
+                </p>
+                <br></p>
+                <p style="font-weight: bold;font-size: 18px; ">Non-Reference Node</p>
+                <p>The node with a definite node voltage is a non-reference node.</p>
+                <p>It is the node that has a definite voltage assigned to it. Unlike reference nodes, which serve as common points of reference for measurements and comparisons, non-reference nodes have predetermined voltages associated with them. These voltages may be established by power sources, voltage dividers, or other circuit components.</p>
+                <img src="non_refe_node.png" height="230px" width="350px" style="margin-left:35%;">
+                <p>In the above diagram V1, V2, V3 are the non-reference nodes, and the ground is taken as reference nodes. The current from nodes shown is how we write the KCL equations.</p>
+                <br>
+                <p style="font-weight: bold;font-size: 18px; ">Reference Node</p>
+                <p>The node that acts as a reference point to all the other nodes is known as the reference node, which is also known as the datum node.<br>
+                    There are two types of reference nodes, and they are:<br>
+                <p style="font-weight: bold;font-size: 16px; ">•Chassis ground<br></p>
+                A reference node that acts as a common node for more than one circuit is called chassis ground.<br>
+                This type of Reference node is connected in the chassis of the equipment which serves as a common ground point for multiple circuits.<br></p>
+                <img src="ref_classic_ground.png" height="230px" width="350px" style="margin-left:35%;">
+                <p style="font-weight: bold;font-size: 16px; "><br>•    Earth ground<br></p>
+                <p>In any circuit where the earth’s potential is used as a reference, it is known as the earth’s ground.<br>
+                    Then it is referred as earth ground. This type of reference forms connection between the electrical systems and earth which provides a safe path for electrical electric current to dissipate.<br>
+                </p>
+                <img src="ref_earth_ground.png" height="230px" width="350px" style="margin-left:35%;"><br>
+                <p>
+                    <strong>
+                <h2 id="maganesebattery"> How does nodal analysis work on non-linear circuits?</strong></h2></p>              
+                <p>When it comes to nonlinear circuits in nodal analysis, things get a bit more involved than linear circuits. The current-voltage relationship is not linear, so Ohm’s Law <strong>(V = IR)</strong> doesn’t apply straight up.</p>
+                <p style="font-weight: bold;font-size: 18px;">To do nodal analysis on nonlinear circuits, you are usually:</p>
+                <p>
+                <p style="font-weight: bold;font-size: 16px;">1. Guess the node voltages to start with:</p>
+                Guess the node voltages first. This is important for iterative methods used in nonlinear equations.
+                <p style="font-weight: bold;font-size: 16px;">2. Write down the Kirchhoff’s Current Law (KCL) equations:</p>
+                Apply KCL at each node as usual, but instead of using Ohm’s Law directly, express the currents in terms of the nonlinear component equations (e.g., diode equation, transistor model).                    
+                <p style="font-weight: bold;font-size: 16px;">3. Linearize the equations:</p>
+                Nonlinear equations are linearized around the operating point. That means approximating the nonlinear functions by linear functions near the operating point.                   
+                <p style="font-weight: bold;font-size: 16px;">4. Iterative solution:</p>
+                Since it’s nonlinear, you’ll likely need to use iterative methods like Newton-Raphson or Gauss-Seidel to solve the equations iteratively until it converges.                   
+                <p style="font-weight: bold;font-size: 16px;">5. Update node voltages:</p>
+                Update node voltages after each iteration until convergence criteria met.
+                <p style="font-weight: bold;font-size: 16px;">6. Converged Check:</p>
+                Monitor that process to see the results are accurate.<br>
+                By following these steps, you can do nodal analysis on nonlinear circuits, with the nonlinear voltage-current relationships in the components.</p><br>
+                <p>
+                <h2 id="magnesiumbattery"><strong> What is a Super Node? And Properties of Super Node?</strong></h2>
+                <p>
+                <p>The super node is defined as a voltage source connected between the two non-reference nodes such that these two nodes form a generalized node.</p>
+                <p style="font-weight: bold;font-size: 18px;">The following are the properties of super nodes:</p>
+                <p>•    The difference between the voltage of two non-reference nodes can be determined at the super node.<br>
+                    •   A super node does not have its own voltage.<br>
+                    •   Kirchhoff’s current law and Kirchhoff’s voltage law are both applied for solving the super node.
+                </p>
+                <p style="font-weight: bold;font-size: 18px; text-decoration: underline;">Basic case</p>
+                <img src="basic_case.png" height="230px" width="350px" style="margin-left:35%;">
+                <p>
+                <p style="font-weight: bold;font-size: 18px;">Basic example circuit with one unknown voltage, V<sub>1</sub>.</p>
+                </p>
+                <p>The only unknown voltage in this circuit is <strong>V<sub>1</sub></strong>. There are three connections to this node and consequently three currents to consider. The direction of the currents in calculations is chosen to be away from the node.<br><br>
+                    1.  Current through resistor <strong>R<sub>1</sub>: (V<sub>1</sub> – V<sub>s</sub>)/R<sub>1</sub></strong><br>
+                    2.  Current through resistor <strong>R<sub>2</sub>:  V<sub>1</sub>/ R<sub>2</sub></strong><br>
+                    3.  Current through current source <strong>I<sub>s</sub>: -I<sub>s</sub></strong><br><br>
+                    With Kirchhoff's current law, we get:<br><br>
+                    <strong>((V<sub>1</sub> – V<sub>s</sub>)/(R<sub>1</sub>)) + (V<sub>1</sub>/ R<sub>2</sub>) – I<sub>s</sub> = 0</strong><br><br>
+                    This equation can be solved with respect to <strong>V<sub>1</sub>:  <br><br>
+                    V<sub>1</sub> = (((V<sub>s</sub>/R<sub>1</sub>) + (I<sub>s</sub>)) / ((1/R<sub>1</sub>) + (1/R<sub>2</sub>)))</strong><br><br>
+                    Finally, the unknown voltage can be solved by substituting numerical values for the symbols. Any unknown currents are easy to calculate after all the voltages in the circuit are known.<br><br>
+                    <strong>V<sub>1</sub> =(((5V/100(ohm)) + 20Ma) / ((1/100(ohm)) + (1/200(ohm)))) = (14/3) V</strong><br>
+                </p>
+                <p>
+                <h2 id="aluminumbattery"><strong>THE SUPERNODE</strong></h2>
+                </h></p>
+                <p>As an example of how voltage sources are best handled when performing nodal analysis, consider the circuit shown in Fig. 4.9a. The original four node circuit of Fig. 4.4 has been changed by replacing the 7(ohm) resistors between nodes 2 and 3 with a 22 V voltage source. 
+                    <br><br>We still assign the same node-to-reference voltages v1, v2, and v3. Previously, the next step was the application of KCL at each of the three nonreference nodes. 
+                    <br><br>If we try to do that once again, we see that we will run into some difficulty at both nodes 2 and 3, for we do not know what the current is in the branch with the voltage source. 
+                    <br><br>There is no way by which we can express the current as a function of the voltage, for the definition of a voltage source is exactly that the volt age is independent of the current. There are two ways out of this dilemma. 
+                    <br><br>The more difficult approach is to assign an unknown current to the branch which contains the voltage source, proceed to apply KCL three times, and then apply KVL (v3 − v2 =22) once between nodes 2and3; the result is then four equations in four unknowns. 
+                    <br><br>The easier method is to treat node 2, node 3, and the voltage source to gather as a sort of super node and apply KCL to both nodes at the same time; the super node is indicated by the region enclosed by the broken line in Fig. 4.9a. 
+                    <br><br>This is okay because if the total current leaving node 2 is zero and the total current leaving node 3 is zero, then the total current leaving the combination of the two nodes is zero. 
+                    <br><br>This concept is represented graphically in the expanded view of Fig. 4.9b.
+                </p>
+                <img src="The_supernode.png" height="350px" width="350px" style="margin-left:35%;"><br>
+                <img src="summery_supernode.png" height="350px" width="350px" style="margin-left:35%;">
+                <h2 id="functions">Nodal Analysis Examples</h2>
+                <p style="font-weight: bold;font-size: 18px;">Example 1:</p>
+                <p>For the following circuit, find Va by nodal analysis.</p>
+                <img src="node_ex_1a.png" height="230px" width="350px" style="margin-left:35%;">
+                <p style="font-weight: bold;font-size: 16px; text-decoration: underline;">Solution:</p>
+                <p><strong>Step 1:</strong> To select a reference node and label the node voltages.</p>
+                <img src="node_ex_1b.png" height="230px" width="350px" style="margin-left:35%;">
+                <p><strong>Step 2:</strong> Apply Kirchhoff’s current law to all the nodes.<br>
+                    <br>Node 1:<br><br>
+                    <strong>-I<sub>s2</sub> + (V<sub>1</sub>-V<sub>2</sub>) / R<sub>3</sub> + (V<sub>1</sub>-V<sub>3</sub>) / R<sub>1</sub> = 0<br>
+                    => 6V<sub>1</sub> - V<sub>2</sub> – 5V<sub>3</sub> = 5 ---------(1)<br></strong>
+                    <br>Node 2:<br>
+                    <strong><br>I<sub>s3</sub>+ (V<sub>2</sub>-V<sub>1</sub>) / R<sub>3</sub> + (V<sub>2</sub>) / R<sub>2</sub> = 0<br>
+                    => -4V<sub>1</sub> + 9V<sub>2</sub> = -40 ---------(2)<br><br></strong>
+                    <br>Node 3:<br>
+                    <strong><br>I<sub>s1</sub>-I<sub>s3</sub> + (V<sub>3</sub>-V<sub>1</sub>) / R<sub>1</sub> = 0<br>
+                    => V<sub>3</sub> - V<sub>1</sub> = 4 ---------(3)<br><br></strong>
+                    From eq.1,2,3 we know that,<br><br>
+                    <strong>V<sub>1</sub> = 37V<br>
+                    V<sub>2</sub> = 12V<br>
+                    V<sub>3</sub> = 41V<br><br></strong>
+                <p><strong>Step 3:</strong> To find the required quantities.<br></p>
+                <img src="node_ex_1c.png" height="230px" width="350px" style="margin-left:35%;">
+                <p>Applying Kirchhoff’s voltage law in the above loop, we get
+                    <strong><br><br>-V<sub>1</sub> – V<sub>a</sub> + V<sub>2</sub> = 0
+                    <br>V<sub>a</sub> = -25V</strong>
+                </p>
+                </p>
+                <p style="font-weight: bold;font-size: 16px; text-decoration: underline;">Example 2:</p>
+                <p>Determine the voltage at each node of the given circuit using nodal analysis.<br><br>
+                    <img src="node_ex_2a.png" height="230px" width="350px" style="margin-left:35%;">
+                <p style="font-weight: bold;font-size: 16px; text-decoration: underline;">Solution:</p>
+                <p>The number of nodes that are present in the given circuit is 3.<br>
+                    The nodes that are present in the circuit are numbered as shown in the figure.
+                </p>
+                <img src="node_ex_2b.png" height="230px" width="350px" style="margin-left:35%;">
+                <p>Let node 2 be the reference node, and this node’s voltage will be zero.<br>
+                    Using Kirchhoff’s current law at each node,<br> we get,<br><br>
+                    <strong>V<sub>1</sub> / 30 + V<sub>1</sub> – 100 / 5 + V<sub>1</sub> – V<sub>3</sub> / 10 = 0 ----------(1)</strong><br><br>
+                    This is a result of KCL at node 1.<br><br>
+                    <strong>V<sub>3</sub> – V<sub>1</sub> / 10 + V<sub>3</sub> / 10 + V<sub>3</sub> / 20 = 0 ----------(2)</strong><br><br>
+                    This is a result of KCL at node 3.<br><br>
+                    <strong>((2 / 30) + (1 / 5) + (1 / 10)) V<sub>1</sub> – (1 / 10) V<sub>3</sub> = (100 / 5)</strong><br>
+                    <strong>- (1 / 10) V<sub>1</sub> + ((1 / 10) + (1 / 10) + (1 / 20)) V<sub>3</sub> = 0</strong><br><br>
+                    Solving the above equations, we get<br><br>
+                    <strong>V<sub>1</sub> = 68.2V<br>
+                    V<sub>3</sub> = 27.3V</strong><br>
+                </p>
+                </p>
+            </div>
+        </div>
+        <script>
+            document.querySelectorAll(".questions a").forEach(link => 
+            {
+               link.addEventListener("click", function(event) 
+               {
+                   event.preventDefault();
+                   let targetId = this.getAttribute("href").substring(1);
+                   let targetElement = document.getElementById(targetId);
+                   
+                   document.querySelectorAll(".answers h2").forEach(el => 
+                   {
+                       el.classList.remove("highlight");
+                   });
+            
+                   targetElement.scrollIntoView({ behavior: "smooth", block: "start" });
+            
+                   setTimeout(() => 
+                   {
+                       targetElement.classList.add("highlight");
+                   }, 500);
+            
+                   setTimeout(() => 
+                   {
+                       targetElement.classList.remove("highlight");
+                   }, 2000);
+               });
+            });
+        </script>
+    </body>
+</html>

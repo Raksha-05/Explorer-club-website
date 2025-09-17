@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>electroyodha.com</title>
+        <style>
+            .mainHeader {
+            color: rgb(0, 0, 0);
+            text-align: center;
+            padding: 10px;
+            font-size: 30px;
+            font-family: 'Times New Roman', Times, serif;
+            font-weight: bolder;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            position: relative;
+            }
+            .bodyAccessButtons {
+            border: none;
+            font-weight: bold;
+            width: 150px;
+            height: 40px;
+            cursor: pointer;
+            font-family: 'Times New Roman', Times, serif;
+            }
+            .bodyAccessButtons:hover {
+            background-color: #a9a9a9c8;
+            }
+            .bodyAccessButtons:active {
+            box-shadow: 1px #666;
+            transform: translateY(2px);
+            }
+            .search-container {
+            position: absolute;
+            top: 30px;
+            right: 30px;
+            display: flex;
+            align-items: center;
+            }
+            .search-icon {
+            cursor: pointer;
+            width: 30px;
+            height: 30px;
+            border: none;
+            background: none;
+            padding: 0;
+            margin-left: 5px;
+            }
+            .search-input {
+            display: none;
+            padding: 10px;
+            font-size: 16px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            margin-left: 5px;
+            }
+            .search-container:focus-within .search-input {
+            display: inline-block;
+            }
+            .electronicComponentsStyles {
+            padding-left: 50px;
+            margin-top: 20px;
+            }
+            .networkAnalysisStyles {
+            padding: 0px;
+            margin-top: 0px;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="mainHeader">
+            <a href="homePage.html">
+            <img src="electroYodha.png" width="440px" height="90px" alt="">
+            </a>
+            <p style="font-family: 'Times New Roman', Times, serif; font-size: 15px; margin-top: 0;">Environment to meet the hardware</p>
+            <div class="search-container" tabindex="0">
+                <input type="text" placeholder="Search" class="search-input">
+                <button class="search-icon">
+                <img src="searchIcon.png" alt="Search" style="width: 100%; height: 100%;">
+                </button>
+            </div>
+        </div>
+    </body>
+</html>
+<style>
+    body {
+    font-family: 'Times New Roman', Times, serif;
+    margin: 0;
+    padding: 0;
+    background-color: #d3d0d0;
+    }
+    .container {
+    width: 80%;
+    margin: auto;
+    text-align: center;
+    padding: 20px;
+    }
+    header {
+    background: #6b6868;
+    color: #fcf6f6;
+    padding: 20px;
+    text-align: center;
+    font-size: 24px;
+    }
+    .questions {
+    background: rgb(242, 240, 240);
+    padding: 20px;
+    box-shadow: 5px 5px 10px rgba(148, 49, 10, 0.1);
+    border-radius: 5px;
+    margin: 20px auto;
+    border: 2px solid rgb(244, 243, 243);
+    text-align: left;
+    }
+    .questions a {
+    display: block;
+    padding: 10px;
+    text-decoration: none;
+    color: #0c0b0b;
+    border-bottom: 1px solid #ccc;
+    }
+    .questions a:last-child {
+    border-bottom: none;
+    }
+    .questions a:hover {
+    color: #007bff;
+    }
+    .answers {
+    text-align: left;
+    background: #fff;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 5px;
+    }
+    .highlight {
+    background-color: rgb(185, 185, 183);
+    transition: background-color 0.5s ease-in-out;
+    }
+</style>
+</head>
+
+<body>
+    <header>
+        <h1>Usage and differences</h1>
+    </header>
+    <div class="container">
+    <div class="questions">
+        <a href="#diff">Difference between actuator and sensors</a>
+        <a href="#use">Usage of sensors</a>
+        <a href="#usage">Usage of Actuators</a>
+    </div>
+    <div class="answers">
+    <h2 id="diff">Difference between actuator and sensors</h2>
+    <p>
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <title>Sensor and Actuator Difference</title>
+        </head>
+        <body>
+    <table>
+    <thead>
+    <tr>
+    <th colspan="2">Key Difference</th>
+    </tr>
+    <tr>
+    <th>Feature</th>
+    <th>Sensor</th>
+    <th>Actuator</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+    <th>Function</th>
+    <td>Detects/monitors physical changes</td>
+    <td>Converts control signals into actions</td>
+    </tr>
+    <tr>
+    <th>Input/Output</th>
+    <td>Takes input from the physical world (e.g., temperature, motion)</td>
+    <td>Receives input (command) and gives output as physical movement or action</td>
+    </tr>
+    <tr>
+    <th>Direction</th>
+    <td>Physical → Electrical</td>
+    <td>Electrical → Physical</td>
+    </tr>
+    <tr>
+    <th>Example</th>
+    <td>Thermometer (measures temperature)</td>
+    <td>Electric motor (rotates to move something)</td>
+    </tr>
+    </tbody>
+    </table>
+    </p>
+    <h2 id="use">Usage of sensors</h2>
+    <p>
+    <p>Sensors are used to monitor conditions and feed data into systems:</p>
+    <ul>
+    <li>Temperature sensor - in thermostats and weather stations</li>
+    <li>Motion sensor - in security systems</li>
+    <li>Light sensor (LDR) - in automatic street lighting</li>
+    <li>Pressure sensor - in industrial machines or car tires</li>
+    </ul>
+    </p>
+    <h2 id="usage">Usage of Actuators</h2>
+    <p> 
+    <p>Actuators are used to perform actions based on system commands:</p>
+    <ul>
+    <li>Electric motor - opens/locks doors in cars</li>
+    <li>Hydraulic actuator - moves excavator arms</li>
+    <li>Solenoid valve - controls fluid flow in washing machines</li>
+    <li>Piezoelectric actuator - adjusts camera lens</li>
+    </ul>
+    </p>
+    <script>
+        document.querySelectorAll(".questions a").forEach(link => {
+        link.addEventListener("click", function(event) {
+        event.preventDefault();
+        let targetId = this.getAttribute("href").substring(1);
+        let targetElement = document.getElementById(targetId);
+        
+        document.querySelectorAll(".answers h2").forEach(el => {
+        el.classList.remove("highlight");
+        });
+        
+        targetElement.scrollIntoView({ behavior: "smooth", block: "start" });
+        
+        setTimeout(() => {
+        targetElement.classList.add("highlight");
+        }, 500);
+        
+        setTimeout(() => {
+        targetElement.classList.remove("highlight");
+        }, 2000);
+        });
+        });  
+    </script>
+</body>
+</html>

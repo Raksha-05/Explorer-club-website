@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>electroyodha.com</title>
+    <style>
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            margin: 0;
+            padding: 0;
+            background-color: #d3d0d0 ;
+        }
+        .mainHeader {
+            color: rgb(0, 0, 0);
+            text-align: center;
+            padding: 10px;
+            font-size: 30px;
+            font-family: 'Times New Roman', Times, serif;
+            font-weight: bolder;
+            display: flex; 
+            flex-direction: column; 
+            align-items: center;
+            position: relative;
+        }
+
+        .bodyAccessButtons {
+            border: none; 
+            font-weight: bold;
+            width: 150px;
+            height: 40px;
+            cursor: pointer;
+            font-family: 'Times New Roman', Times, serif;
+        }
+
+        .bodyAccessButtons:hover {
+            background-color: #a9a9a9c8;
+        }
+
+        .bodyAccessButtons:active {
+            box-shadow: 1px #666;
+            transform: translateY(2px);
+        }
+
+        .search-container {
+            position: absolute; 
+            top: 30px; 
+            right: 30px; 
+            display: flex; 
+            align-items: center;
+        }
+
+        .search-icon {
+            cursor: pointer;
+            width: 30px; 
+            height: 30px; 
+            border: none;
+            background: none;
+            padding: 0;
+            margin-left: 5px; 
+        }
+
+        .search-input {
+            display: none; 
+            padding: 10px;
+            font-size: 16px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            margin-left: 5px;
+        }
+
+        .search-container:focus-within .search-input {
+            display: inline-block; 
+        }
+
+        .electronicComponentsStyles {
+            padding-left: 50px;
+            margin-top: 20px;
+        }
+
+        .networkAnalysisStyles {
+            padding: 0px;
+            margin-top: 0px;
+        }
+        .zoom-img 
+        {
+            
+            overflow: hidden;
+        }
+
+        .zoom-img img 
+        {
+            transition: all .3s ease;
+        }
+
+        .zoom-img img:hover 
+        {
+            transform: scale(1.1);
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+        }
+    </style>
+    <script>
+        document.getElementById("home_page").onclick = function () 
+        {
+            window.location.href = "homePage.html";
+        };
+    </script>
+</head>
+<body>
+    <div class="mainHeader">
+        <a href="homePage.html">
+            <img src="electroYodha.png" width="440px" height="90px" alt="">
+        </a>
+        <p style="font-family: 'Times New Roman', Times, serif; font-size: 15px; margin-top: 0;">Environment to meet the hardware</p>
+        <div class="search-container" tabindex="0"> 
+            <input type="text" placeholder="Search" class="search-input">
+            <button class="search-icon">
+                <img src="searchIcon.png" alt="Search" style="width: 100%; height: 100%;">
+            </button>
+        </div>
+        <div style="text-align: center; padding: 10px;">
+            <button class="bodyAccessButtons" onclick="location.href='homePage.html'">Home</button>
+            <button class="bodyAccessButtons" onclick="location.href='downloadPage.html'">Downloads</button>
+            <button class="bodyAccessButtons" onclick="location.href='aboutUsPage.html'">About Us</button>
+            <button class="bodyAccessButtons" onclick="location.href='contactUsPage.html'">Contact Us</button>
+        </div>
+        <div>
+            <div style="padding: 30px;" class="zoom-img">
+                <a href="Accelerometer.html" style="padding-left: 50px; cursor: pointer;">
+                    <img src="AccelerometerLogo.png" width="250"; height="140" alt="AccelerometerLogo">
+                </a>
+                <a href="biosensor.html" style="padding-left: 50px; cursor: pointer;">
+                    <img src="bioSensorLogo.png" width="250"; height="140" alt="bioSensorLogo">
+                </a>
+                <a href=".html" style="padding-left: 50px; cursor: pointer;">
+                    <img src="loadForceSensorLogo.png" width="250"; height="140" alt="loadForceSensorLogo">
+                </a>
+                <a href="gassensor.html" style="padding-left: 50px; cursor: pointer;">
+                    <img src="gasSensorLogo.png" width="250"; height="140" alt="gasSensorLogo">
+                </a>
+                <a href=".html" style="padding-left: 50px; cursor: pointer;">
+                    <img src="humiditySensorLogo.png" width="250"; height="140" alt="humiditySensorLogo">
+                </a>
+                <a href="lightsensor.html" style="padding-left: 50px; cursor: pointer;">
+                    <img src="LightSensorLogo.png" width="250"; height="140" alt="LightSensorLogo">
+                </a>
+                <a href="Magnetic_sensor.html" style="padding-left: 50px; cursor: pointer;">
+                    <img src="MagneticSensorLogo.png" width="250"; height="140" alt="MagneticSensorLogo">
+                </a>
+                <a href="motionsensor.html" style="padding-left: 50px; cursor: pointer;">
+                    <img src="motionSensorLogo.png" width="250"; height="140" alt="motionSensorLogo">
+                </a>
+                <a href="ph_sensor.html" style="padding-left: 50px; cursor: pointer;">
+                    <img src="phSensorLogo.png" width="250"; height="140" alt="phSensorLogo">
+                </a>
+                <a href=".html" style="padding-left: 50px; cursor: pointer;">
+                    <img src="PressureSensorLogo.png" width="250"; height="140" alt="PressureSensorLogo">
+                </a>
+                <a href="ProximitySensor.html" style="padding-left: 50px; cursor: pointer;">
+                    <img src="proximitySensorLogo.png" width="250"; height="140" alt="proximitySensorLogo">
+                </a>
+                <a href=".html" style="padding-left: 50px; cursor: pointer;">
+                    <img src="SoundSensorLogo.png" width="250"; height="140" alt="SoundSensorLogo">
+                </a>
+                <a href="temperaturesensor.html" style="padding-left: 50px; cursor: pointer;">
+                    <img src="temperatureSensorLogo.png" width="250"; height="140" alt="temperatureSensorLogo">
+                </a>
+                <a href="usage.html" style="padding-left: 50px; cursor: pointer;">
+                    <img src="actuatorSensorLogo.png" width="250"; height="140" alt="actuatorSensorLogo">
+                </a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>electroyodha.com</title>
+    <style>
+        .mainHeader {
+            color: rgb(0, 0, 0);
+            text-align: center;
+            padding: 10px;
+            font-size: 30px;
+            font-family: 'Times New Roman', Times, serif;
+            font-weight: bolder;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            position: relative;
+        }
+ 
+        .bodyAccessButtons {
+            border: none;
+            font-weight: bold;
+            width: 150px;
+            height: 40px;
+            cursor: pointer;
+            font-family: 'Times New Roman', Times, serif;
+        }
+ 
+        .bodyAccessButtons:hover {
+            background-color: #a9a9a9c8;
+        }
+ 
+        .bodyAccessButtons:active {
+            box-shadow: 1px #666;
+            transform: translateY(2px);
+        }
+ 
+        .search-container {
+            position: absolute;
+            top: 30px;
+            right: 30px;
+            display: flex;
+            align-items: center;
+        }
+ 
+        .search-icon {
+            cursor: pointer;
+            width: 30px;
+            height: 30px;
+            border: none;
+            background: none;
+            padding: 0;
+            margin-left: 5px;
+        }
+ 
+        .search-input {
+            display: none;
+            padding: 10px;
+            font-size: 16px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            margin-left: 5px;
+        }
+ 
+        .search-container:focus-within .search-input {
+            display: inline-block;
+        }
+ 
+        .electronicComponentsStyles {
+            padding-left: 50px;
+            margin-top: 20px;
+        }
+ 
+        .networkAnalysisStyles {
+            padding: 0px;
+            margin-top: 0px;
+        }
+    </style>
+</head>
+<body>
+    <div class="mainHeader">
+        <a href="homePage.html">
+            <img src="electroYodha.png" width="440px" height="90px" alt="">
+        </a>
+        <p style="font-family: 'Times New Roman', Times, serif; font-size: 15px; margin-top: 0;">Environment to meet the hardware</p>
+        <div class="search-container" tabindex="0">
+            <input type="text" placeholder="Search" class="search-input">
+            <button class="search-icon">
+                <img src="searchIcon.png" alt="Search" style="width: 100%; height: 100%;">
+            </button>
+        </div>
+    </div>
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Battery</title>
+    <style>
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            margin: 0;
+            padding: 0;
+            background-color: #d3d0d0;
+        }
+        .container {
+            width: 80%;
+            margin: auto;
+            text-align: center;
+            padding: 20px;
+        }
+        header {
+            background: #6b6868;
+            color: #fcf6f6;
+            padding: 20px;
+            text-align: center;
+            font-size: 24px;
+        }
+        .questions {
+            background: rgb(242, 240, 240);
+            padding: 20px;
+            box-shadow: 5px 5px 10px rgba(148, 49, 10, 0.1);
+            border-radius: 5px;
+            margin: 20px auto;
+            border: 2px solid rgb(244, 243, 243);
+            text-align: left;
+        }
+        .questions a {
+            display: block;
+            padding: 10px;
+            text-decoration: none;
+            color: #0c0b0b;
+            border-bottom: 1px solid #ccc;
+        }
+        .questions a:last-child {
+            border-bottom: none;
+        }
+        .questions a:hover {
+            color: #007bff;
+        }
+        .answers {
+            text-align: left;
+            background: #fff;
+            padding: 20px;
+            margin-top: 20px;
+            border-radius: 5px;
+        }
+        .highlight {
+            background-color: rgb(185, 185, 183);
+            transition: background-color 0.5s ease-in-out;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Network theorems</h1>
+    </header>
+    <div class="container">
+        <div class="questions">
+            <a href="#superpositiontheorem">state and prove superposition theorem</a>
+            <a href="#thevenin'stheorem">state and prove thevenin's theorem</a>
+            <a href="#norton'stheorem">state and prove norton's theorem</a>
+            <a href="#maximumpowertransfertheoremdc">state and prove maximum power transfer theorem(dc)</a>
+            <a href="#maximum power transfer theoremac">state and prove maximum power transfer theorem(ac)</a>
+            <a href="#reciprocitytheorem">state and prove reciprocity theorem</a>
+            
+        </div>
+
+        <div class="answers">
+            <h2 id="superpositiontheorem">state and prove superposition theorem</h2>
+            <p><b>Statement:</b> In linear, active, bilateral network current flowing through any component is the algebraic sum of currents due to individual sources taking one at a time, replacing remaining sources with their internal impedances.</p>
+            <p><b>Proof:</b> Consider the network shown in fig(1), in which Z<sub>1</sub>, Z<sub>2</sub>, Z<sub>3</sub> are impedances and V<sub>1</sub> and V<sub>2</sub> are applied sources.</p>
+            <img src="spuperpositiontheoremfig1.jpg" alt="Search" style="width: 50%; height: 50%;">
+            <p>Let I<sub>1</sub>, I<sub>2</sub> be the mesh currents, writing mesh equations for fig(1).</p>
+            <p>(Z<sub>1</sub> + Z<sub>3</sub>) I<sub>1</sub> – Z<sub>3</sub>I<sub>2</sub> = V<sub>1</sub> ----------- (1)</p>
+            <p>- Z<sub>3</sub> I<sub>1</sub> + (Z<sub>2</sub> + Z<sub>3</sub>) I<sub>2</sub> = V<sub>2</sub> ------------(2)</p>
+            <p>Now keeping the source V<sub>1</sub> and replacing V<sub>2</sub> with its internal impedance. The modified ckt is shown in fig (2).</p>
+            <img src="spuperpositiontheoremfig2.jpg" alt="Search" style="width: 50%; height: 50%;">
+            <p>Let be mesh currents, mesh equations for fig (2).</p>
+            <p>(Z<sub>1</sub> + Z<sub>3</sub>) – Z<sub>3</sub> = V<sub>1</sub> ----------- (3)</p>
+            <p>- Z<sub>3</sub> + (Z<sub>2</sub> + Z<sub>3</sub>) = 0 ------------(4)</p>
+            <p>Consider the V<sub>2</sub> and replace V<sub>1</sub> with its internal impedance as shown in fig(3).</p>
+            <img src="superpositiontheorempg3.png" alt="Search" style="width: 50%; height: 50%;">
+            <p>Let , (Z<sub>1</sub> + Z<sub>3</sub>) – Z<sub>3</sub> = 0 ----------- (5)</p>
+<p>- Z<sub>3</sub> + (Z<sub>2</sub> + Z<sub>3</sub>) = V<sub>2</sub> ------------(6)</p>
+<p>Adding eq(3) &amp; eq(5) and eq(4) &amp; eq(6), we get</p>
+<p>(Z<sub>1</sub> + Z<sub>3</sub>)( + ) – Z<sub>3</sub> ( + ) = V<sub>1</sub> -------------(7)</p>
+<p>- Z<sub>3</sub> ( + ) + (Z<sub>2</sub> + Z<sub>3</sub>) ( + ) = V<sub>2</sub> -------------(8)</p>
+<p>Comparing eq(1) &amp; eq(7) and eq(2) &amp; eq(8), we have</p>
+<p>I<sub>1</sub> = (I1 +I2 )</p>
+<p>I<sub>2</sub> = (I2 +I2 )</p>
+<p>It is clear from the above equations that the current flowing through any component is algebraic sum of currents due to individual sources taking on at a time. Hence Superposition theorem is proved.</p>
+
+            <h2 id="thevenin'stheorem">state and prove thevenin's theorem</h2>
+            <p><b>Statement:</b> Any linear, bilateral, active network connected between two terminal A, B can be replaced by a voltage source supplying voltage V<sub>TH</sub> in series with an impedance Z<sub>TH</sub>. Where V<sub>TH</sub> known as Thevenin’s voltage and is the open terminal voltage across A, B terminals. Z<sub>TH</sub> is known as Thevenin’s impedance and is measured across open terminals A, B by replacing all energy sources with their internal impedance.</p>
+            <img src="theveninstheoremspg.png" alt="Search" style="width: 50%; height: 50%;">
+            <p><b>Proof:</b> Consider the network shown in fig(1), in which Z<sub>1</sub>, Z<sub>2</sub> and Z<sub>3</sub> are impedances, V is the applied voltage and Z<sub>L</sub> is the load impedance. Let I<sub>1</sub>, I<sub>L</sub> be the mesh currents, mesh equations for fig(1).</p>
+            <img src="theveninstheoremspg1.jpg" alt="Search" style="width: 50%; height: 50%;">
+            <p>( Z<sub>1</sub> + Z<sub>3</sub> ) I<sub>1</sub> – Z<sub>3</sub> I<sub>L</sub> = V ----------------- (1)</p>
+            <p>- Z<sub>3</sub> I<sub>1</sub> + (Z<sub>2</sub> + Z<sub>3</sub> + Z<sub>L</sub>) I<sub>L</sub> = 0 -----------------(2)</p>
+            <p>From eq(2), we have Z<sub>3</sub> I<sub>1</sub> = (Z<sub>2</sub> + Z<sub>3</sub> + Z<sub>L</sub>) I<sub>L</sub></p>
+            <p>Substituting I<sub>1</sub> value from eq(3) in eq(1) we get</p>
+            <img src="theveninstheoremspg0.png" alt="Search" style="width: 50%; height: 50%;">
+            <p><b>Thevenin’s Voltage (V<sub>TH</sub>)</b></p>
+            <p>To measure Thevenin’s voltage make the terminals A, B open by removing the load impedance connected between them. The modified circuit diagram is shown in fig(2).</p>
+            <img src="theveninstheoremspg2.jpg" alt="Search" style="width: 50%; height: 50%;">
+            <p>voltage across terminals AB ( V<sub>TH</sub> ) = voltage across Z<sub>3</sub></p>
+            <p>V<sub>TH</sub> = I X Z<sub>3</sub> -------- (6)</p>
+            <p>But from fig(2)</p>
+            <p>Substituting I value in eq(6) we get</p>
+            <p><b>Thevenin’s Impedance (Z<sub>TH</sub>)</b></p>
+            <p>Thevenin’s impedance is measured across open terminals AB by replacing all energy sources with their internal impedances. The modified circuit diagram is shown in fig(3).</p>
+            <p>Z<sub>TH</sub> = ( Z<sub>1</sub> || Z<sub>3</sub> ) + Z<sub>2</sub></p>
+            <p><b>Thevenin’s Equivalent Circuit</b></p>
+            <p>Thevenin’s equivalent circuit can be constructed by connecting voltage source supplying voltage V<sub>TH</sub> in series with an impedance Z<sub>TH</sub> as shown in fig.(4). Finally connect the load impedance which was removed from the circuit.</p>
+            <img src="theveninstheoremspg45.png" alt="Search" style="width: 50%; height: 50%;">
+            <p>The current in the Thevenin’s equivalent circuit is given by</p>
+            <p>I' = V<sub>TH</sub> / (Z<sub>TH</sub> + Z<sub>L</sub>)  −−−−−−(9)</p>
+            <p>Substituting V<sub>TH</sub> and Z<sub>TH</sub> values in eq (9), we get</p>
+            <p>Comparing eq(5) &amp; eq(10), we get</p>
+            <p>That is the current flowing through load resistor in a given circuit is equal to the current flowing through the load resistor in Thevenin’s equivalent circuit. Hence Thevenin’s theorem is proved.</p>
+
+            <h2 id="norton'stheorem">state and prove norton's theorem</h2>
+          <p><b>Statement:</b> Any linear, bilateral, active network connected between two terminal A, B can be replaced by a current source supplying current I<sub>N</sub> in parallel with an impedance Z<sub>N</sub>. Where I<sub>N</sub> is known as Norton’s and is measured by short circuiting the terminals AB. Z<sub>N</sub> is known as Norton’s impedance and is measured across open terminals A, B by replacing all energy sources with their internal impedance.</p>
+          <img src="nortonstheoremspg.jpg" alt="Search" style="width: 50%; height: 50%;">
+          <p><b>Proof:</b> Consider the network shown in fig(1), in which Z<sub>1</sub>, Z<sub>2</sub> and Z<sub>3</sub> are impedances, V is the applied voltage and Z<sub>L</sub> is the load impedance. Let I<sub>1</sub>, I<sub>L</sub> be the mesh currents, mesh equations for fig(1).</p>
+          <img src="nortonstheoremspg1.jpg" alt="Search" style="width: 50%; height: 50%;">
+          <p>( Z<sub>1</sub> + Z<sub>3</sub> ) I<sub>1</sub> – Z<sub>3</sub> I<sub>L</sub> = V ----------------- (1)</p>
+<p>- Z<sub>3</sub> I<sub>1</sub> + (Z<sub>2</sub> + Z<sub>3</sub> + Z<sub>L</sub>) I<sub>L</sub> = 0 -----------------(2)</p>
+<p>From eq(2), we have Z<sub>3</sub> I<sub>1</sub> = (Z<sub>2</sub> + Z<sub>3</sub> + Z<sub>L</sub>) I<sub>L</sub></p>
+<p>Substituting I<sub>1</sub> value from eq(3) in eq(1) we get</p>
+<p><b>Norton’s Current (I<sub>N</sub>)</b></p>
+<p>To measure Norton’s current short circuit the terminals A, B open by replacing the load impedance with a good conductor between them. The modified circuit diagram is shown in fig(2).</p>
+<img src="nortonstheoremspg2.jpg" alt="Search" style="width: 50%; height: 50%;">
+<p>Let I, I<sub>N</sub> be the mesh currents, writing mesh equations for fig(2)</p>
+<p>(Z<sub>1</sub> + Z<sub>3</sub>) I – Z<sub>3</sub>I<sub>N</sub> = V ------------- (6)</p>
+<p>– Z<sub>3</sub>I + ( Z<sub>2</sub> + Z<sub>3</sub> )I<sub>N</sub> = 0 -------------( 7 )</p>
+<p>From eq(7) we have – Z<sub>3</sub>I = – ( Z<sub>2</sub> + Z<sub>3</sub> )I<sub>N</sub></p>
+<p>Or Z<sub>3</sub>I = ( Z<sub>2</sub> + Z<sub>3</sub> )I<sub>N</sub></p>
+<p>(Z<sub>2</sub> +Z<sub>3</sub>)I<sub>N</sub> −−−−−(8) I = Z<sub>3</sub></p>
+<p>Substituting I value from eq(8) in eq(6) we get</p>
+<p>(Z<sub>2</sub> +Z<sub>3</sub>)I<sub>N</sub> (Z<sub>1</sub> + Z<sub>3</sub>) – Z<sub>3</sub>I<sub>N</sub> = V</p>
+<p>Z<sub>3</sub> (Z<sub>1</sub> +Z<sub>3</sub>)(Z<sub>2</sub> +Z<sub>3</sub>)I<sub>N</sub> −Z<sub>3</sub><sup>2</sup>I<sub>N</sub> =V</p>
+<p>Z<sub>3</sub> (Z<sub>1</sub> +Z<sub>3</sub>)(Z<sub>2</sub> +Z<sub>3</sub>)I<sub>N</sub> −Z<sub>3</sub><sup>2</sup>I<sub>N</sub> =VZ<sub>3</sub></p>
+<p>I<sub>N</sub> (Z<sub>1</sub> +Z<sub>3</sub>)(Z<sub>2</sub> +Z<sub>3</sub>)−Z<sub>3</sub><sup>2</sup> =VZ<sub>3</sub></p>
+<p>VZ<sub>3</sub> I<sub>N</sub> = (Z<sub>1</sub>Z<sub>2</sub> +Z<sub>1</sub>Z<sub>3</sub> +Z<sub>2</sub>Z<sub>3</sub> +Z<sub>3</sub><sup>2</sup> −Z<sub>3</sub><sup>2</sup>) </p>
+<p>VZ<sub>3</sub> −−−−−(9) I<sub>N</sub> = [(Z<sub>1</sub>Z<sub>2</sub> +Z<sub>1</sub>Z<sub>3</sub> +Z<sub>2</sub>Z<sub>3</sub> )]</p>
+<p><b>NORTON’S IMPEDANCE (Z<sub>N</sub>)</b></p>
+<p>Norton’s impedance is measured across open terminals A,B by replacing all energy sources with their internal impedances. The modified circuit diagram is shown in fig(3).</p>
+<img src="nortonstheoremspg3.jpg" alt="Search" style="width: 50%; height: 50%;">
+<p>Z<sub>N</sub> = ( Z<sub>1</sub> || Z<sub>3</sub> ) + Z<sub>2</sub></p>
+<p>Z<sub>N</sub> = Z<sub>1</sub>Z<sub>3</sub> +Z<sub>2</sub> (Z<sub>1</sub> +Z<sub>3</sub> )</p>
+<p>Z<sub>N</sub> = Z<sub>1</sub>Z<sub>3</sub> +Z<sub>1</sub>Z<sub>2</sub> +Z<sub>2</sub>Z<sub>3</sub> (Z<sub>1</sub> +Z<sub>3</sub> )</p>
+<p>Z<sub>N</sub> = (Z<sub>1</sub> +Z<sub>3</sub> ) (Z<sub>1</sub>Z<sub>2</sub> +Z<sub>1</sub>Z<sub>3</sub> +Z<sub>2</sub>Z<sub>3</sub> )</p>
+<p><b>Norton’s Equivalent Circuit</b></p>
+<p>Norton’s equivalent circuit can be constructed by connecting current source supplying current I<sub>N</sub> parallel with an impedance Z<sub>N</sub> as shown in fig.(4). Finally connect the load impedance which was removed from the circuit.</p>
+<img src="nortonstheoremspg45.jpg.png" alt="Search" style="width: 50%; height: 50%;">
+<p>The current in the Norton’s equivalent circuit is given by</p>
+<p>I' = Z<sub>N</sub> −−−−−−(9) I<sub>N</sub> Z<sub>N</sub> + Z<sub>L</sub></p>
+<p>Substituting I<sub>N</sub> and Z<sub>N</sub> values in eq (9), we get</p>
+<p>(Z<sub>1</sub>Z<sub>2</sub> + Z<sub>1</sub>Z<sub>3</sub> + Z<sub>2</sub>Z<sub>3</sub> ) ' (Z<sub>1</sub> + Z<sub>3</sub> )VZ<sub>3</sub> I<sub>L</sub> = (Z<sub>1</sub>Z<sub>2</sub> + Z<sub>1</sub>Z<sub>3</sub> + Z<sub>2</sub>Z<sub>3</sub> ) + Z<sub>L</sub> .[(Z<sub>1</sub>Z<sub>2</sub> + Z<sub>1</sub>Z<sub>3</sub> + Z<sub>2</sub>Z<sub>3</sub> ]</p>
+<p>(Z<sub>1</sub> + Z<sub>3</sub> ) (Z<sub>1</sub>Z<sub>2</sub> + Z<sub>1</sub>Z<sub>3</sub> + Z<sub>2</sub>Z<sub>3</sub> ) ' (Z<sub>1</sub> + Z<sub>3</sub> )VZ<sub>3</sub> I<sub>L</sub> = . . (Z<sub>1</sub> + Z<sub>3</sub> )[(Z<sub>1</sub>Z<sub>2</sub> + Z<sub>1</sub>Z<sub>3</sub> + Z<sub>2</sub>Z<sub>3</sub> ) + Z<sub>L</sub> (Z<sub>1</sub> + Z<sub>3</sub> )] [(Z<sub>1</sub>Z<sub>2</sub> + Z<sub>1</sub>Z<sub>3</sub> + Z<sub>2</
+
+<p>(Z<sub>1</sub> + Z<sub>3</sub> ) (Z<sub>1</sub>Z<sub>2</sub> + Z<sub>1</sub>Z<sub>3</sub> + Z<sub>2</sub>Z<sub>3</sub> ) ' (Z<sub>1</sub>Z<sub>2</sub> + Z<sub>1</sub>Z<sub>3</sub> + Z<sub>2</sub>Z<sub>3</sub> )VZ<sub>3</sub> I<sub>L</sub> = . . (Z<sub>1</sub> + Z<sub>3</sub> )[(Z<sub>1</sub>Z<sub>2</sub> + Z<sub>1</sub>Z<sub>3</sub> + Z<sub>2</sub>Z<sub>3</sub> ) + Z<sub>L</sub> (Z<sub>1</sub> + Z<sub>3</sub> )] [(Z<sub>1</sub>Z<sub>2</sub> + Z<sub>1</sub>Z<sub>3</sub> + Z<sub>2</sub>Z<sub>3</sub> ]</p>
+<p>Comparing eq(5) &amp; eq(10), we get</p>
+<p>I<SUB>L</SUB>=I'<SUB>L</SUB></p>
+<p>That is the current flowing through load resistor in a given circuit is equal to the current flowing through the load resistor in Norton’s equivalent circuit. Hence Norton’s theorem is proved.</p>
+
+            <h2 id="maximumpowertransfertheoremdc">state and prove maximum power transfer theorem(dc)</h2>
+            <p><b>Statement:</b> In linear, bilateral, active network power delivered to a load connected between two terminals is maximum when the load resistance is equal to internal resistance of the source.</p>
+<p><b>Proof:</b> Consider circuit shown in fig(1) in which R<sub>i</sub>, R<sub>L</sub> are internal resistance, load resistance respectively and V is the applied voltage.</p>
+<img src="maxpwrtranspg1.jpg" alt="Search" style="width: 50%; height: 50%;">
+<p>Let I is the current in the circuit given by</p>
+<p>V I = ------ (1)</p>
+<p>R<sub>i</sub> + R<sub>L</sub></p>
+<p>Power delivered to the load is given by</p>
+<p>P = I<sup>2</sup> R<sub>L</sub> ------- (2)</p>
+<p>Substituting I value from Eq(1) in Eq(2) we get</p>
+<p> V <sup>2</sup> P =  R<sub>L</sub></p>
+<p> R<sub>i</sub> + R<sub>L</sub> </p>
+<p>V<sup>2</sup> R<sub>L</sub> P =  ------- (3)</p>
+<p>(R<sub>i</sub> + R<sub>L</sub>)<sup>2</sup></p>
+<p>The variation of the power with the load resistance is</p>
+<p>dp d  V<sup>2</sup> R<sub>L</sub>  =   </p>
+<p>dR<sub>L</sub> dR<sub>L</sub>  (R<sub>i</sub> + R<sub>L</sub>)<sup>2</sup> </p>
+<p>dp = (R<sub>i</sub> + R<sub>L</sub>) V<sup>2</sup> − V<sup>2</sup> R<sub>L</sub> 2(R<sub>i</sub> + R<sub>L</sub>) ------- (4)</p>
+<p>dR<sub>L</sub> (R<sub>i</sub> + R<sub>L</sub>)<sup>4</sup></p>
+<p>Condition for maximum power transfer is</p>
+<p>dp = 0</p>
+<p>dR<sub>L</sub></p>
+<p>(R<sub>i</sub> + R<sub>L</sub>) V<sup>2</sup> [(R<sub>i</sub> + R<sub>L</sub>) − 2R<sub>L</sub>] = 0</p>
+<p>R<sub>i</sub> + R<sub>L</sub> − 2R<sub>L</sub> = 0</p>
+<p>R<sub>i</sub> − R<sub>L</sub> = 0</p>
+<p>R<sub>L</sub> = R<sub>i</sub> ------ (5)</p>
+<p>From Eq(5), it is clear that the load resistance is equal to the internal resistance of the source, hence maximum power transfer theorem is proved.</p>
+
+
+            <h2 id="maximum power transfer theoremac">state and prove maximum power transfer theorem(ac)</h2>
+             <p><b>Statement:</b> In an active network power delivered to a load is maximum if load impedance is complex conjugate of internal impedance of the source.</p>
+<p><b>Proof:</b> Let us consider the network shown in fig(1), in which V is the applied voltage, Z<sub>i</sub>, Z<sub>L</sub> are internal impedance, load impedance respectively.</p>
+<img src="maxpwrtransac1pg.jpg" alt="Search" style="width: 50%; height: 50%;">
+<p>Z<sub>i</sub> and Z<sub>L</sub> are given by</p>
+<p>Z<sub>i</sub> = R<sub>i</sub> + jX<sub>i</sub> --------- (1)</p>
+<p>Z<sub>L</sub> = R<sub>L</sub> + jX<sub>L</sub> --------- (2)</p>
+<p>where X<sub>i</sub>, X<sub>L</sub> are reactances.</p>
+<p>Current in the circuit is given by</p>
+<p>V I = ------ (1)</p>
+<p>Z<sub>i</sub> + Z<sub>L</sub></p>
+<p>Substituting Z<sub>i</sub>, Z<sub>L</sub> values in Eq(1) we get</p>
+<p>V I = (R<sub>i</sub> + jX<sub>i</sub>) +(R<sub>L</sub> + jX<sub>L</sub>)</p>
+<p>V Or I = ------ (2)</p>
+<p>(R<sub>i</sub> + R<sub>L</sub>) + j(X<sub>i</sub> + X<sub>L</sub>)</p>
+<p>Taking modulus on both sides of Eq(2), we get</p>
+<p>|I| = V / √((R<sub>i</sub> + R<sub>L</sub>)<sup>2</sup> + (X<sub>i</sub> + X<sub>L</sub>)<sup>2</sup>) ------- (3)</p>
+<p>Power delivered to the load is</p>
+<p>P = |I|<sup>2</sup> R<sub>L</sub> ---------- (4)</p>
+<p>Substituting Eq(3) in Eq(4) we get</p>
+<p>P = V<sup>2</sup> R<sub>L</sub> / ((R<sub>i</sub> + R<sub>L</sub>)<sup>2</sup> + (X<sub>i</sub> + X<sub>L</sub>)<sup>2</sup>) --------- (5)</p>
+<p>dP Power variation with X<sub>L</sub> is and is given by</p>
+<p>dX<sub>L</sub></p>
+<p>dP/dX<sub>L</sub> = d/dX<sub>L</sub> [V<sup>2</sup> R<sub>L</sub> / ((R<sub>i</sub> + R<sub>L</sub>)<sup>2</sup> + (X<sub>i</sub> + X<sub>L</sub>)<sup>2</sup>)]</p>
+<p>dP/dX<sub>L</sub> = V<sup>2</sup> R<sub>L</sub> (X<sub>i</sub> + X<sub>L</sub>) / ((R<sub>i</sub> + R<sub>L</sub>)<sup>2</sup> + (X<sub>i</sub> + X<sub>L</sub>)<sup>2</sup>)<sup>2</sup></p>
+<p>dP The condition for maximum power transfer is = 0</p>
+<p>dX<sub>L</sub></p>
+<p>∴ V<sup>2</sup> R<sub>L</sub> (X<sub>i</sub> + X<sub>L</sub>) / ((R<sub>i</sub> + R<sub>L</sub>)<sup>2</sup> + (X<sub>i</sub> + X<sub>L</sub>)<sup>2</sup>)<sup>2</sup> = 0</p>
+<p>or V<sup>2</sup> R<sub>L</sub> (X<sub>i</sub> + X<sub>L</sub>) = 0</p>
+<p>(X<sub>i</sub> + X<sub>L</sub>) = 0 or X<sub>i</sub> = −X<sub>L</sub> -------- (6)</p>
+<p>dP Power variation with R<sub>L</sub> is</p>
+<p>dR<sub>L</sub></p>
+
+<p>dP/dR<sub>L</sub> = [(R<sub>i</sub> + R<sub>L</sub>)<sup>2</sup> + (X<sub>i</sub> + X<sub>L</sub>)<sup>2</sup>]V<sup>2</sup> - V<sup>2</sup> R<sub>L</sub> 2(R<sub>i</sub> + R<sub>L</sub>) / [(R<sub>i</sub> + R<sub>L</sub>)<sup>2</sup> + (X<sub>i</sub> + X<sub>L</sub>)<sup>2</sup>]<sup>2</sup></p>
+<p>dP The condition for maximum power transfer is = 0</p>
+<p>dR<sub>L</sub></p>
+<p>[(R<sub>i</sub> + R<sub>L</sub>)<sup>2</sup> + (X<sub>i</sub> + X<sub>L</sub>)<sup>2</sup>]V<sup>2</sup> - V<sup>2</sup> R<sub>L</sub> 2(R<sub>i</sub> + R<sub>L</sub>) = 0</p>
+<p>[(R<sub>i</sub> + R<sub>L</sub>)<sup>2</sup> + (X<sub>i</sub> + X<sub>L</sub>)<sup>2</sup>]V<sup>2</sup> - V<sup>2</sup> R<sub>L</sub> 2(R<sub>i</sub> + R<sub>L</sub>) = 0 ------ (7)</p>
+<p>Substituting X<sub>i</sub> = −X<sub>L</sub> in Eq(7) we get</p>
+<p>[(R<sub>i</sub> + R<sub>L</sub>)<sup>2</sup> + (−X<sub>L</sub> + X<sub>L</sub>)<sup>2</sup>]V<sup>2</sup> - V<sup>2</sup> R<sub>L</sub> 2(R<sub>i</sub> + R<sub>L</sub>) = 0</p>
+<p>or (R<sub>i</sub> + R<sub>L</sub>)<sup>2</sup> V<sup>2</sup> - V<sup>2</sup> R<sub>L</sub> 2(R<sub>i</sub> + R<sub>L</sub>) = 0</p>
+<p>or (R<sub>i</sub> + R<sub>L</sub>) - 2R<sub>L</sub> = 0</p>
+<p>or R<sub>i</sub> - R<sub>L</sub> = 0</p>
+<p>or R<sub>i</sub> = R<sub>L</sub> --------- (8)</p>
+<p>substituting X<sub>i</sub> and R<sub>i</sub> values in Eq(1), we get</p>
+<p>Z<sub>i</sub> = R<sub>L</sub> - jR<sub>L</sub> --------- (9)</p>
+<p>It is clear that the Eq(2) and Eq(7) are complex conjugates.</p>
+<p>The load impedance is complex conjugate of the load impedance of the source, hence maximum power transfer theorem is proved.</p>
+<p>Maximum power delivered to the load can be obtained by substituting X<sub>i</sub> = -X<sub>L</sub> in Eq(5), we get</p>
+<p>P<sub>Max</sub> = V<sup>2</sup> R<sub>L</sub> / [(R<sub>i</sub> + R<sub>L</sub>)<sup>2</sup> + (−X<sub>L</sub> + X<sub>L</sub>)<sup>2</sup>]</p>
+<p>or P<sub>Max</sub> = V<sup>2</sup> R<sub>L</sub> / (R<sub>i</sub> + R<sub>L</sub>)<sup>2</sup></p>
+<p>substituting R<sub>i</sub> = R<sub>L</sub> in the above equation, we get</p>
+<p>P<sub>Max</sub> = V<sup>2</sup> R<sub>L</sub> / (R<sub>L</sub> + R<sub>L</sub>)<sup>2</sup></p>
+<p>or P<sub>Max</sub> = V<sup>2</sup> R<sub>L</sub> / 4R<sub>L</sub><sup>2</sup></p>
+<p>or P<sub>Max</sub> = V<sup>2</sup> / 4R<sub>L</sub></p>
+
+
+            <h2 id="reciprocitytheorem">state and prove reciprocity theorem</h2>
+             <p><b>Statement:</b> In any linear, bilateral, active network voltage applied in one mesh and the resulting current in other mesh are interchangeable.</p>
+            <p><b>Proof:</b> Consider a network shown in fig(1), in which voltage (V) is applied in the first mesh.</p>
+            <img src="reciprocitypg1.jpg" alt="Search" style="width: 50%; height: 50%;">
+            <p>The mesh currents are I<sub>1</sub> and I<sub>2</sub>.</p>
+            <p>Now the voltage source is shifted into the second mesh as shown in fig(2).</p>
+            <p>The mesh currents are I<sub>1</sub>' and I<sub>2</sub>'.</p>
+            <p>According to reciprocity theorem I<sub>2</sub> = I<sub>1</sub>'</p>
+            <p>Mesh equations for fig(1)</p>
+            <p>(R<sub>1</sub> + R<sub>3</sub>)I<sub>1</sub> - R<sub>3</sub>I<sub>2</sub> = V ---------- (1)</p>
+            <p>-R<sub>3</sub>I<sub>1</sub> + (R<sub>2</sub> + R<sub>3</sub>)I<sub>2</sub> = 0 ---------- (2)</p>
+            <p>From Eq (2), we have</p>
+            <p>-R<sub>3</sub>I<sub>1</sub> = - (R<sub>2</sub> + R<sub>3</sub>)I<sub>2</sub></p>
+            <p>or R<sub>3</sub>I<sub>1</sub> = (R<sub>2</sub> + R<sub>3</sub>)I<sub>2</sub></p>
+            <p>(R<sub>2</sub> + R<sub>3</sub>)I<sub>2</sub> or I<sub>1</sub> = ----- (3)</p>
+            <p>R<sub>3</sub></p>
+            <p>substituting I<sub>1</sub> value from Eq(3) in Eq(1), we get</p>
+            <p>(R<sub>2</sub> + R<sub>3</sub>)I<sub>2</sub> - R<sub>3</sub>I<sub>2</sub> = V</p>
+            <p>(R<sub>1</sub> + R<sub>3</sub>) ----- R<sub>3</sub></p>
+            <p>or (R<sub>1</sub> + R<sub>3</sub>)(R<sub>2</sub> + R<sub>3</sub>)I<sub>2</sub> - R<sub>3</sub>I<sub>2</sub> = V</p>
+            <p>R<sub>3</sub></p>
+            <p>or (R<sub>1</sub>R<sub>2</sub> + R<sub>1</sub>R<sub>3</sub> + R<sub>2</sub>R<sub>3</sub> + R<sub>3</sub><sup>2</sup>)I<sub>2</sub> - R<sub>3</sub>I<sub>2</sub> = V</p>
+            <p>R<sub>3</sub></p>
+            <p>or I<sub>2</sub> [(R<sub>1</sub>R<sub>2</sub> + R<sub>1</sub>R<sub>3</sub> + R<sub>2</sub>R<sub>3</sub> + R<sub>3</sub><sup>2</sup>) - R<sub>3</sub><sup>2</sup>] = VR<sub>3</sub></p>
+            <p>or I<sub>2</sub> [R<sub>1</sub>R<sub>2</sub> + R<sub>1</sub>R<sub>3</sub> + R<sub>2</sub>R<sub>3</sub>] = VR<sub>3</sub></p>
+            <p>VR<sub>3</sub> or I<sub>2</sub> = ------ (4)</p>
+            <p>(R<sub>1</sub>R<sub>2</sub> + R<sub>1</sub>R<sub>3</sub> + R<sub>2</sub>R<sub>3</sub>)</p>
+            <p>Mesh equations for fig(2)</p>
+            <p>(R<sub>1</sub> + R<sub>3</sub>)I<sub>1</sub>' - R<sub>3</sub>I<sub>2</sub>' = 0 ------- (5)</p>
+            <p>-R<sub>3</sub>I<sub>1</sub>' + (R<sub>2</sub> + R<sub>3</sub>)I<sub>2</sub>' = V ------ (6)</p>
+            <p>From Eq(5), we have</p>
+            <p>R<sub>3</sub>I<sub>2</sub>' = (R<sub>1</sub> + R<sub>3</sub>)I<sub>1</sub>'</p>
+            <p>(R<sub>1</sub> + R<sub>3</sub>)I<sub>1</sub>' or I<sub>2</sub>' = ------ (7)</p>
+            <p>R<sub>3</sub></p>
+            <p>Substituting I<sub>2</sub>' value from Eq(7) in Eq(6), we get</p>
+            <p>-R<sub>3</sub>I<sub>1</sub>' + (R<sub>2</sub> + R<sub>3</sub>) ----- = V</p>
+            <p>R<sub>3</sub></p>
+            <p>or -R<sub>3</sub>I<sub>1</sub>' + (R<sub>2</sub> + R<sub>3</sub>)(R<sub>1</sub> + R<sub>3</sub>)I<sub>1</sub>' = V</p>
+            <p>R<sub>3</sub></p>
+            <p>or -R<sub>3</sub>I<sub>1</sub>' + (R<sub>1</sub>R<sub>2</sub> + R<sub>1</sub>R<sub>3</sub> + R<sub>2</sub>R<sub>3</sub> + R<sub>3</sub><sup>2</sup>)I<sub>1</sub>' = V</p>
+            <p>R<sub>3</sub></p>
+            <p>or I<sub>1</sub>' [(R<sub>1</sub>R<sub>2</sub> + R<sub>1</sub>R<sub>3</sub> + R<sub>2</sub>R<sub>3</sub> + R<sub>3</sub><sup>2</sup>) - R<sub>3</sub><sup>2</sup>] = VR<sub>3</sub></p>
+            <p>or I<sub>1</sub>' [R<sub>1</sub>R<sub>2</sub> + R<sub>1</sub>R<sub>3</sub> + R<sub>2</sub>R<sub>3</sub>] = VR<sub>3</sub></p>
+            <p>VR<sub>3</sub> or I<sub>1</sub>' = ----- (8)</p>
+            <p>(R<sub>1</sub>R<sub>2</sub> + R<sub>1</sub>R<sub>3</sub> + R<sub>2</sub>R<sub>3</sub>)</p>
+            <p>comparing Eq(4) and Eq(8), we get</p>
+            <p>I<sub>2</sub> = I<sub>1</sub>'</p>
+            <p>It is clear from the above equation that the applied voltage in one mesh and the resulting current in other mesh are interchangeable, hence reciprocity theorem is proved.</p>
+            
+        </div>
+    </div>
+
+    <script>
+         document.querySelectorAll(".questions a").forEach(link => {
+            link.addEventListener("click", function(event) {
+                event.preventDefault();
+                let targetId = this.getAttribute("href").substring(1);
+                let targetElement = document.getElementById(targetId);
+                
+                document.querySelectorAll(".answers h2").forEach(el => {
+                    el.classList.remove("highlight");
+                });
+
+                targetElement.scrollIntoView({ behavior: "smooth", block: "start" });
+
+                setTimeout(() => {
+                    targetElement.classList.add("highlight");
+                }, 500);
+
+                setTimeout(() => {
+                    targetElement.classList.remove("highlight");
+                }, 2000);
+            });
+        });   
+    </script>
+</body>
+</html>

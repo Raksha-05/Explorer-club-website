@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>electroyodha.com</title>
+        <style>
+            .mainHeader {
+            color: rgb(0, 0, 0);
+            text-align: center;
+            padding: 10px;
+            font-size: 30px;
+            font-family: 'Times New Roman', Times, serif;
+            font-weight: bolder;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            position: relative;
+            }
+            .bodyAccessButtons {
+            border: none;
+            font-weight: bold;
+            width: 150px;
+            height: 40px;
+            cursor: pointer;
+            font-family: 'Times New Roman', Times, serif;
+            }
+            .bodyAccessButtons:hover {
+            background-color: #a9a9a9c8;
+            }
+            .bodyAccessButtons:active {
+            box-shadow: 1px #666;
+            transform: translateY(2px);
+            }
+            .search-container {
+            position: absolute;
+            top: 30px;
+            right: 30px;
+            display: flex;
+            align-items: center;
+            }
+            .search-icon {
+            cursor: pointer;
+            width: 30px;
+            height: 30px;
+            border: none;
+            background: none;
+            padding: 0;
+            margin-left: 5px;
+            }
+            .search-input {
+            display: none;
+            padding: 10px;
+            font-size: 16px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            margin-left: 5px;
+            }
+            .search-container:focus-within .search-input {
+            display: inline-block;
+            }
+            .electronicComponentsStyles {
+            padding-left: 50px;
+            margin-top: 20px;
+            }
+            .networkAnalysisStyles {
+            padding: 0px;
+            margin-top: 0px;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="mainHeader">
+            <a href="homePage.html">
+            <img src="electroYodha.png" width="440px" height="90px" alt="">
+            </a>
+            <p style="font-family: 'Times New Roman', Times, serif; font-size: 15px; margin-top: 0;">Environment to meet the hardware</p>
+            <div class="search-container" tabindex="0">
+                <input type="text" placeholder="Search" class="search-input">
+                <button class="search-icon">
+                <img src="searchIcon.png" alt="Search" style="width: 100%; height: 100%;">
+                </button>
+            </div>
+        </div>
+    </body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Battery</title>
+        <style>
+            body {
+            font-family: 'Times New Roman', Times, serif;
+            margin: 0;
+            padding: 0;
+            background-color: #d3d0d0;
+            }
+            .container {
+            width: 80%;
+            margin: auto;
+            text-align: center;
+            padding: 20px;
+            }
+            header {
+            background: #6b6868;
+            color: #fcf6f6;
+            padding: 20px;
+            text-align: center;
+            font-size: 24px;
+            }
+            .questions {
+            background: rgb(242, 240, 240);
+            padding: 20px;
+            box-shadow: 5px 5px 10px rgba(148, 49, 10, 0.1);
+            border-radius: 5px;
+            margin: 20px auto;
+            border: 2px solid rgb(244, 243, 243);
+            text-align: left;
+            }
+            .questions a {
+            display: block;
+            padding: 10px;
+            text-decoration: none;
+            color: #0c0b0b;
+            border-bottom: 1px solid #ccc;
+            }
+            .questions a:last-child {
+            border-bottom: none;
+            }
+            .questions a:hover {
+            color: #007bff;
+            }
+            .answers {
+            text-align: left;
+            background: #fff;
+            padding: 20px;
+            margin-top: 20px;
+            border-radius: 5px;
+            }
+            .highlight {
+            background-color: rgb(185, 185, 183);
+            transition: background-color 0.5s ease-in-out;
+            } 
+        </style>
+    </head>
+    <body>
+        <header>
+            <h1>MESH ANALYSIS</h1>
+        </header>
+        <div class="container">
+            <div class="questions">
+                <a href="#battery">What is a Mesh?</a>
+                <a href="#components">What steps are required to perform mesh analysis?</a>
+                <a href="#cell_vs_battery">Explanation of Mesh Currents and Essential Meshes</a>
+                <a href="#classification">Solved Example of Mesh Analysis</a>
+                <a href="#reserve_batteries">What is a Super mesh? and steps for supermesh analysis?</a>
+                <a href="#types">Solved Example of Super mesh Analysis</a>
+            </div>
+            <div class="answers">
+                <h2 id="battery">What is Mesh Analysis?</h2>
+                <p>Mesh analysis is a method used in circuit analysis to find the currents flowing
+                    in the loops (meshes) of a circuit using Kirchhoff's Voltage Law (KVL). <br>
+                    It involves writing equations based on the sum of the voltages around each mesh
+                </p>
+                <h2 id="components">What steps are required to perform mesh analysis?</h2>
+                <p style="font-weight: bold;font-size: 18px">Step 1): Identity the total number of meshes:</p>
+                <p>The total number of meshes refers to the Count of unique mesh objects within a 3D model or scene, characterized by their vertices, edges, and faces.</p>
+                <p style="font-weight: bold;font-size: 18px">Step 2): Assign the mesh Currents:</p>
+                <p>Mesh current is a theoretical Current designated to a loop within a circuit, utilized for analysis thorough Kirchhoff's voltage law (KVL)</p>
+                <p style="font-weight: bold;font-size: 18px">Step 3): Develop the KVL equation for each mesh:</p>
+                <P>Apply Kirchhoff’s Voltage haw (KVL) by Summing voltage sources and drops in each mesh and setting them to zero:<BR> (\sum V-0)
+                    <BR>Use Ohm's how to represent the voltage drops across resistors.
+                </P>
+                <p style="font-weight: bold;font-size: 18px">Step 4): Solve the KVL equation to find the mesh currents:</p>
+                <P>Apply KVL: Create equations for each mesh using KVL.<BR>
+                <p> <strong>&#931;V=0</strong></p>
+                <br>
+                Express voltage: - Use Ohm’s Law for resistor voltage drops.<BR>
+                <strong>(V=IR)</strong><BR><br>
+                Solve Equations: Use algebra or matrices to find mesh Currents.</P><br>
+                <h2 id="cell_vs_battery">Explanation of Mesh Currents and Essential Meshes</h2>
+                <img src="Mesh_C_A_E_Mesh.png" height="230px" width="350px" style="margin-left:35%;"><br>
+                <p>Figure 2: Circuit with mesh currents labelled as I1, I2, and I3. The arrows show the direction of the mesh current.<br><br>
+                    Mesh analysis works by arbitrarily assigning mesh currents in the essential meshes (also referred to as independent meshes). An essential mesh is a loop in the circuit that does not contain any other loop. Figure 1 labels the essential meshes with one, two, and three. <br><br>
+                    A mesh current is a current that loops around the essential mesh and the equations are solved in terms of them. A mesh current may not correspond to any physically flowing current, but the physical currents are easily found from them. It is usual practice to have all the mesh currents loop in the same direction. This helps prevent errors when writing out the equations. The convention is to have all the mesh currents looping in a clockwise direction. Figure 2 shows the same circuit from Figure 1 with the mesh currents labelled.<br><br>
+                    Solving for mesh currents instead of directly applying Kirchhoff's current law and Kirchhoff's voltage law can greatly reduce the amount of calculation required. This is because there are fewer mesh currents than there are physical branch currents.<br><br>    
+                </p>
+                <p style="font-weight: bold;font-size: 18px">Dependent sources</p>
+                <p>See also: Dependent source</p>
+                <img src="Dependent_source.png" height="230px" width="350px" style="margin-left:35%;"><br>
+                <p>Figure 4: Circuit with dependent source. Ix is the current upon which the dependent source depends.<br><br>
+                    A dependent source is a current source or voltage source that depends on the voltage or current of another element in the circuit. When a dependent source is contained within an essential mesh, the dependent source should be treated like an independent source. <br><br>
+                    After the mesh equation is formed, a dependent source equation is needed. This equation is generally called a constraint equation. <br><br>
+                    This is an equation that relates the dependent source’s variable to the voltage or current that the source depends on in the circuit. The following is a simple example of a dependent source. <br><br>
+                </p>
+                </p></p>
+                <h2 id="classification">Solved Example of Mesh Analysis</h2>
+                <p style="font-weight: bold;font-size: 18px">Solved Examples on Mesh Analysis are given below for better understanding:</p>
+                <br>
+                <p style="font-weight: bold;font-size: 18px">1) Find the current I (current through 10-ohm resistor) using Mesh Analysis.</p>
+                <br>
+                <img src="Mesh_EX_1a.png" height="230px" width="350px" style="margin-left:35%;"><br>
+                <p>We first analyse the circuit and as it is planar we move forward with the mesh analysis. Next, we observe that the network has two meshes and then assign current I1 and I2 to the meshes respectively.</p>
+                <br>
+                <img src="Mesh_EX_1b.png" height="230px" width="350px" style="margin-left:35%;">
+                <p>Developing the KVL equation for the Mesh-1,</p>
+                <p><strong>10 – 5 I<sub>1</sub> – 5 (I<sub>1</sub> – I<sub>2</sub>) = 0</p>
+                <p>2 I<sub>1</sub> – I<sub>2</sub> = 2</p></strong>
+                <p>Developing the KVL equation for the Mesh-2,</p>
+                <p><strong>-5 (I<sub>2</sub> – I<sub>1</sub>) – 10 I<sub>2</sub> = 0</p>
+                <p>3 I<sub>2</sub> – I<sub>1</sub> = 0</p></strong>
+                <p>Solving equation (1) and (2),</p>
+                <p>From (2): <strong>3 I<sub>2</sub> = I<sub>1</sub></p></strong>
+                <p>Putting values in (1):</p>
+                <p><strong>⇒ 6 I<sub>2</sub> − I<sub>2</sub> = 2</p>
+                <p>⇒ I<sub>2</sub> = 2 / 5 = 0.4 A</p>
+                <p>∵ I<sub>2</sub> = I</p>
+                <p>∴ I = 0.4 A</p></strong>
+                <br>
+                <p style="font-weight: bold;font-size: 18px">2)Find the current I using mesh Analysis.</p>
+                <img src="Mesh_EX_2a.png" height="230px" width="350px" style="margin-left:35%;">
+                <p>We first analyse the circuit and as it is planar we move forward with the mesh analysis. Next, we observe that the network has three meshes and then assign current I1, I2 and I3 to the meshes respectively.</p>
+                <br>
+                <img src="Mesh_EX_2b.png" height="230px" width="350px" style="margin-left:35%;"><br>
+                <p>KVL in Mesh - 1</p>
+                <p><strong>5 − I<sub>1</sub> − (I<sub>1</sub> − I<sub>2</sub>) = 0</p>
+                <p>⇒ 2 I<sub>1</sub> − I<sub>2</sub> = 5 − (1)</p></strong>
+                <p>KVL in Mesh - 2</p>
+                <p><strong>−I<sub>2</sub> − (I<sub>2</sub> − I<sub>3</sub>) − 2i − (I<sub>2</sub> − I<sub>1</sub>) = 0</p>
+                <p>∵ i = I<sub>1</sub> − I<sub>2</sub></p>
+                <p>⇒ −I<sub>1</sub> − I<sub>2</sub> + I<sub>3</sub> = 0 − (2)</p></strong>
+                <p>KVL in Mesh - 3</p>
+                <p><strong>−I<sub>3</sub> + 2i − (I<sub>3</sub> − I<sub>2</sub>) = 0</p>
+                <p>∵ I = I<sub>1</sub> − I<sub>2</sub></p>
+                <p>⇒ 2 I<sub>1</sub> − I<sub>2</sub> − 2 I<sub>3</sub> = 0 − (3)</p></strong>
+                <p>Solving equations (1)-(3):</p>
+                <p><strong>2 I<sub>3</sub> = 5</p>
+                <p>⇒ I<sub>3</sub> = 2.5 A</p></strong>
+                <p>As, <strong>I = I<sub>3</sub> ∴ I = 2.5 A</p></strong>
+                <h2 id="reserve_batteries">What is a Super mesh? and steps for supermesh analysis?</h2>
+                <p>It is special method of mesh analysis where the current source is common between two meshes. When two meshes shares a current source the number of equations and variables don't match so we consider the super mesh. thus, with the help of KCL at one node we will be able to get another equation.</p>
+                <br>
+                <p>1.Identify the current source that is common to meshes.<br>
+                    2.Remove that source and the loop that you will get is super mesh.<br>
+                    3.Assign mesh current in meshes like mesh analysis.<br>
+                    4.Apply KVL in super mesh and develop the equation.<br>
+                    5.Apply KCL to either node of the current source.<br>
+                    6.Solve the KCL and KVL equation.
+                </p>
+                <br>
+                <h2 id="types"><strong>Solved Example of Super mesh Analysis</strong></h2>
+                <h2 id="zinccarbonbattery"><strong>1. Find ix in the given circuit.</strong></h2>
+                <img src="sup_ex1a.png" height="230px" width="350px" style="margin-left:35%;">
+                <P>In the given circuit we can see that the 3A current source is common so super mesh analysis will be used here.</P>
+                <img src="sup_ex1b.png" height="230px" width="350px" style="margin-left:35%;">
+                <p>Applying KVL in the super mesh</p>
+                <p><strong>10 − 2i<sub>1</sub> − i<sub>2</sub> − 2i<sub>x</sub> = 0</p></strong>
+                <p>As, <strong>i<sub>x</sub> = i<sub>1</sub></p>
+                <p>∴ 2i<sub>1</sub> + i<sub>2</sub> + 2i<sub>1</sub> = 10</p>
+                <p>⇒ 4i<sub>1</sub> + i<sub>2</sub> = 10 − (1)</p></strong>
+                <br>
+                <p>Applying KCL</p>
+                <p><strong>i<sub>2</sub> − i<sub>1</sub> = 3 − (2)</p></strong>
+                <br>
+                <p>Solving equations (1) and (2):</p>
+                <p><strong>⇒ 5i<sub>1</sub> = 7</p>
+                <p>⇒ i<sub>1</sub> = 7 / 5 A</p></strong>
+                <p>As, <strong>i<sub>x</sub> = i<sub>1</sub></p>
+                <p>∴ i<sub>x</sub> = 7 / 5 A</p></strong>
+            </div>
+        </div>
+        <script>
+            document.querySelectorAll(".questions a").forEach(link => 
+            {
+               link.addEventListener("click", function(event) 
+               {
+                   event.preventDefault();
+                   let targetId = this.getAttribute("href").substring(1);
+                   let targetElement = document.getElementById(targetId);
+                   
+                   document.querySelectorAll(".answers h2").forEach(el => 
+                   {
+                       el.classList.remove("highlight");
+                   });
+            
+                   targetElement.scrollIntoView({ behavior: "smooth", block: "start" });
+            
+                   setTimeout(() => 
+                   {
+                       targetElement.classList.add("highlight");
+                   }, 500);
+            
+                   setTimeout(() => 
+                   {
+                       targetElement.classList.remove("highlight");
+                   }, 2000);
+               });
+            });
+        </script>
+    </body>
+</html>

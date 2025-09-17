@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>electroyodha.com</title>
+        <style>
+            .mainHeader {
+            color: rgb(0, 0, 0);
+            text-align: center;
+            padding: 10px;
+            font-size: 30px;
+            font-family: 'Times New Roman', Times, serif;
+            font-weight: bolder;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            position: relative;
+            }
+            .bodyAccessButtons {
+            border: none;
+            font-weight: bold;
+            width: 150px;
+            height: 40px;
+            cursor: pointer;
+            font-family: 'Times New Roman', Times, serif;
+            }
+            .bodyAccessButtons:hover {
+            background-color: #a9a9a9c8;
+            }
+            .bodyAccessButtons:active {
+            box-shadow: 1px #666;
+            transform: translateY(2px);
+            }
+            .search-container {
+            position: absolute;
+            top: 30px;
+            right: 30px;
+            display: flex;
+            align-items: center;
+            }
+            .search-icon {
+            cursor: pointer;
+            width: 30px;
+            height: 30px;
+            border: none;
+            background: none;
+            padding: 0;
+            margin-left: 5px;
+            }
+            .search-input {
+            display: none;
+            padding: 10px;
+            font-size: 16px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            margin-left: 5px;
+            }
+            .search-container:focus-within .search-input {
+            display: inline-block;
+            }
+            .electronicComponentsStyles {
+            padding-left: 50px;
+            margin-top: 20px;
+            }
+            .networkAnalysisStyles {
+            padding: 0px;
+            margin-top: 0px;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="mainHeader">
+            <a href="homePage.html">
+            <img src="electroYodha.png" width="440px" height="90px" alt="">
+            </a>
+            <p style="font-family: 'Times New Roman', Times, serif; font-size: 15px; margin-top: 0;">Environment to meet the hardware</p>
+            <div class="search-container" tabindex="0">
+                <input type="text" placeholder="Search" class="search-input">
+                <button class="search-icon">
+                <img src="searchIcon.png" alt="Search" style="width: 100%; height: 100%;">
+                </button>
+            </div>
+        </div>
+    </body>
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Battery</title>
+        <style>
+            body {
+            font-family: 'Times New Roman', Times, serif;
+            margin: 0;
+            padding: 0;
+            background-color: #d3d0d0;
+            }
+            .container {
+            width: 80%;
+            margin: auto;
+            text-align: center;
+            padding: 20px;
+            }
+            header {
+            background: #7e7d7d;
+            color: #fcf6f6;
+            padding: 20px;
+            text-align: center;
+            font-size: 24px;
+            }
+            .questions {
+            background: rgb(242, 240, 240);
+            padding: 20px;
+            box-shadow: 5px 5px 10px rgba(148, 49, 10, 0.1);
+            border-radius: 5px;
+            margin: 20px auto;
+            border: 2px solid rgb(244, 243, 243);
+            text-align: left;
+            }
+            .questions a {
+            display: block;
+            padding: 10px;
+            text-decoration: none;
+            color: #0c0b0b;
+            border-bottom: 1px solid #ccc;
+            } .questions a:last-child {
+            border-bottom: none;
+            }
+            .questions a:hover {
+            color: #007bff;
+            }
+            .answers {
+            text-align: left;
+            background: #fff;
+            padding: 20px;
+            margin-top: 20px;
+            border-radius: 5px;
+            }
+            .highlight {
+            background-color: rgb(185, 185, 183);
+            transition: background-color 0.5s ease-in-out;
+            }
+        </style>
+    </head>
+    <body>
+        <header>
+            <h1>Light Sensor</h1>
+        </header>
+        <div class="container">
+            <div class="questions">
+                <a href="#battery">What is a Light sensor?</a>
+                <a href="#cell">What are the types of light sensor?</a>
+                <a href="#components">What is a Photoresistor?</a>
+                <a href="#cell_vs_battery">What is a Photodiode?</a>
+                <a href="#classification">What is a Phototransistor?</a>
+                <a href="#reserve_batteries">What is a Ambient sensor?</a>
+                <a href="#zinccarbonbattery">what is a Ultraviolet sensor?</a>
+                <a href="#cadmium">what is a Photovoltaic sensor?</a>
+                <a href="#silver oxide battery">what is a CMOS/CCD light sensor?</a> 
+                <a href="#airbattery">what is a color sensor?</a>
+                <a href="#maganesebattery">what is a Spectral Sensors (Multi-Wavelength)?</a>
+                <a href="#magnesiumbattery">what is a Infrared sensor?</a>
+                <a href="#aluminumbattery">what are the disadvantages of light sensor?</a>
+                <a href="#lithiumbattery">what are the advantages of light sensor?</a>
+            </div>
+            <div class="answers">
+                <h2 id="battery">What is a light sensor?</h2>
+                <img src="lightsensor1.png" height="230px" width="350px" style="margin-left: 35%;">
+
+                <p>A light sensor detects and measures the amount of light (usually visible or infrared) in its surroundings. The output from a light sensor can be analog (continuous voltage signal) or digital (on/off or high/low).</p>
+                <h2 id="cell">What are the types of light sensor?</h2>
+                <p>1. Photoresistors (LDRs - Light Dependent Resistors)</p>
+                <p>2. Photodiodes</p>
+                <p>3. Phototransistors</p>
+                <p>4. Ambient Light Sensors (ALS)</p>
+                <p>5. IR (Infrared) Sensors</p>
+                <p>6. UV (Ultraviolet) Light Sensors</p>
+                <p>7. Photovoltaic Sensors (Solar Cells)</p>
+                <p>8. CMOS/CCD Light Sensors (in Cameras)</p>
+                <p>9. Color Sensors</p>
+                <p>10. Spectral Sensors (Multi-Wavelength)</p>
+                <h2 id="components">What is a Photoresistor?</h2>
+                 <img src="lightsensor2.png" height="230px" width="350px" style="margin-left: 35%;">
+
+                <p>
+                <li>A photoresistor, also known as an LDR (Light Dependent Resistor), is a passive electronic component whose resistance decreases as the intensity of light increases.</li>
+                <li>It is one of the simplest and most cost-effective light sensors used in electronics.</li>
+                </p>
+                <p><strong>Working</strong></p>
+                <p>
+                <li>Photoresistors are made from semiconducting materials like cadmium sulfide (CdS).</li>
+                <li>In darkness or low light, the resistance of the LDR is very high (can exceed 1 MΩ).</li>
+                <li>When light hits the sensor, the photons excite electrons, increasing conductivity and decreasing resistance.</li>
+                </p>
+                <p><strong>Application</strong></p>
+                <p>
+                <li>Streetlights (automatic on/off)</li>
+                <li>Solar garden lights</li>
+                <li>Brightness control in displays</li>
+                <li>Light-activated alarms</li>
+                <li>Simple light meters</li>
+                </p>
+                <p><strong>Examples</strong></p>
+                <p>
+                <li>GL5528 – Widely used in hobby electronics</li>
+                <li>NSL19-M51 – Faster response</li>
+                <li>VT90N2 – More sensitive to light</li>
+                </p>
+                <h2 id="cell_vs_battery">What is a Photodiode?</h2>
+                 <img src="lightsensor3.png" height="230px" width="350px" style="margin-left: 35%;">
+
+                <p>
+                <li>A photodiode is a semiconductor device that converts light into an electrical current.</li>
+                <li>It operates by generating a small current when exposed to light, making it ideal for detecting low levels of light with fast response times.</li>
+                </p>
+                <p><strong>Working</strong></p>
+                <p>Photodiodes work based on the photoelectric effect. When photons hit the p-n junction of the diode, they generate electron-hole pairs, which produce a current when the circuit is closed.</p>
+                <p>They can operate in:</p>
+                <p>
+                <li>Photovoltaic mode (zero bias): Used in solar cells.</li>
+                <li>Photoconductive mode (reverse bias): Faster response, commonly used in sensors.</li>
+                </p>
+                <p>
+                    <stroong>Application</stroong>
+                </p>
+                <p>
+                <li>Light meters</li>
+                <li>Optical encoders</li>
+                <li>Smoke detectors</li>
+                <li>CD/DVD drives</li>
+                <li>Medical devices (pulse oximeters)</li>
+                <li>Optical communication systems (e.g., fiber optics)</li>
+                </p>
+                <p><strong>Examples</strong></p>
+                <p>
+                <li>BPW34 – General-purpose, fast response, IR-sensitive</li>
+                <li>SFH203 – IR and visible light detection</li>
+                <li>TEMD6000 – Ambient light sensor, linear output</li>
+                <li>BPX61 – Wide spectral response, scientific applications</li>
+                </p>
+                <h2 id="classification">What is a Phototransistor?</h2>
+                 <img src="lightsensor4.png" height="230px" width="350px" style="margin-left: 35%;">
+
+                <p>
+                <li>A phototransistor is a light-sensitive transistor that works like a regular transistor, but instead of using a current at the base terminal to activate it, light acts as the base current.</li>
+                <li>When light strikes the phototransistor, it conducts more current between the collector and emitter.</li>
+                </p>
+                <p><strong>Working</strong></p>
+                <p>
+                <li>Photons hit the base region, generating electron-hole pairs.</li>
+                <li>This causes current to flow from collector to emitter, amplified by the transistor's gain (β).</li>
+                <li>More light → more base current → more collector-emitter current.</li>
+                </p>
+                <p><strong>Applications</strong></p>
+                <p>
+                <li>Light sensors</li>
+                <li>Proximity detectors</li>
+                <li>Optoisolators (opto-couplers)</li>
+                <li>Infrared receivers</li>
+                <li>Light-activated switches</li>
+                <li>Object detection in robotics</li>
+                </p>
+                <p><strong>Examples</strong></p>
+                <p>
+                <li>TEPT5700 – Ambient light sensor with visible light sensitivity</li>
+                <li>SFH 309 – Infrared-sensitive</li>
+                <li>BPW77NA – High sensitivity, general use</li>
+                <li>L14G2/L14F1 – Classic NPN phototransistors</li>
+                </p>
+                <h2 id="reserve_batteries">What is Ambient sensor?</h2>
+                <p>
+                <li>An ambient light sensor (ALS) is an electronic device that measures the amount of surrounding (ambient) light and provides output signals (analog or digital) based on the intensity.</li>
+                <li>These sensors are designed to mimic the human eye’s response to light and are widely used in consumer electronics for automatic brightness control and power optimization</li>
+                </p>
+                <p><strong>Working</strong></p>
+                <p>
+                <li>Smartphones/Tablets – Auto-brightness adjustment</li>
+                <li>Laptops/Monitors – Adaptive backlighting</li>
+                <li>Automobiles – Dashboard or headlight control</li>
+                <li>Smart Home Devices – Lighting automation</li>
+                <li>Wearables & Health Devices – Ambient monitoring</li>
+                <li>Power Saving – Adjust screen brightness based on lighting</li>
+                </p>
+                <p><strong>Examples</strong></p>
+                <p>
+                <li>BH1750 (by ROHM)</li>
+                <li>TSL2561 (by AMS/TAOS)</li>
+                <li>TSL2591 (by AMS)</li>
+                <li>MAX44009 (by Analog Devices)</li>
+                </p>
+                <h2 id="zinccarbonbattery"><strong>what is a ultraviolet sensor?</strong></h2>
+                 <img src="lightsensor1.png" height="230px" width="350px" style="margin-left: 35%;">
+
+                <p>
+                <li>An Infrared (IR) sensor is an electronic device that detects infrared radiation (IR) from objects in its field of view.</li>
+                <li>IR radiation is a type of electromagnetic wave just beyond the visible spectrum, and IR sensors are widely used in remote control, proximity sensing, temperature detection, and object tracking.</li>
+                </p>
+                <p><strong>Working></strong></p>
+                <p>1. Active IR Sensor</p>
+                <p>
+                <li>Has both an IR LED (transmitter) and a photodiode or phototransistor (receiver).</li>
+                <li>Detects reflected IR radiation from objects.</li>
+                <li>Used for obstacle detection, line following, and proximity sensing.</li>
+                </p>
+                <p>2. Passive IR Sensor (PIR)</p>
+                <p>
+                <li>Detects infrared radiation emitted by warm objects (e.g., humans, animals).</li>
+                <li>Does not emit IR, only senses it.</li>
+                <li>Common in motion detection systems (e.g., security alarms, lights).</li>
+                </p>
+                <p><strong>Examples</strong></p>
+                <p>
+                <li>TCRT5000</li>
+                <li>KY-032</li>
+                <li>TSOP38238</li>
+                <li>TSOP38238</li>
+                </p>
+                <h2 id="cadmium"><strong>what is a Photovoltaic sensor?</strong></p></h2>
+                 <img src="lightsensor6.png" height="230px" width="350px" style="margin-left: 35%;">
+
+                <p>
+                <li>A photovoltaic sensor is a type of sensor that converts light energy (usually sunlight) directly into electrical voltage using the photovoltaic effect.</li>
+                <li>It is a light-detecting device often made from semiconductor materials like silicon. These sensors are widely used in various applications to measure light intensity or as a power source in small electronic devices.</li>
+                </p>
+                <p><strong>Working</strong></p>
+                <p>
+                <li>When light photons strike the semiconductor material, they excite electrons, creating electron-hole pairs.</li>
+                <li>These charge carriers are separated by an internal electric field, generating a voltage across the terminals.</li>
+                </p>
+                <p><strong>Applications</strong></p>
+                <p>
+                <li>Light meters in cameras</li>
+                <li>Solar panels for energy generation </li>
+                <li>Automatic lighting systems</li>
+                <li>Weather stations for solar radiation measurement</li>
+                </p>
+                <p><strong>Examples</strong></p>
+                <p>
+                <li>BPW34</li>
+                <li>SM206</li>
+                <li> Apogee SP-110 Pyranometer
+                </li>
+                <li>Solar Cell Panels</li>
+                </p>
+                <h2 id="silver oxide battery"><strong>what is a CMOS/CCD light sensor?</strong></h2>
+                 <img src="lightsensor7.png" height="230px" width="350px" style="margin-left: 35%;">
+
+                <p>
+                <li>CMOS (Complementary Metal-Oxide-Semiconductor) and CCD (Charge-Coupled Device) sensors are two primary types of image sensors used in digital cameras, smartphones, webcams, and scientific imaging devices. </li>
+                <li> These sensors convert light into electrical signals and are critical for capturing photos and videos.</li>
+                </p>
+                <p><strong>Working</strong></p>
+                <p>1. CCD Sensor:
+                <li>Collects light as electrical charge in an array of photodiodes.</li>
+                <li>Charges are shifted across the chip and converted to voltage at one corner.</li>
+                <li>Very uniform signal processing—better for low-light and professional imaging.</li>
+                </p>
+                <p>2. CMOS Sensor:
+                <li>Each pixel has its own amplifier and converter.</li>
+                <li>Enables faster and more flexible readout.</li>
+                <li>More integrated features like noise reduction and exposure control.</li>
+                </p>
+                <p><strong>Application</strong></p>
+                <p>1. CMOS</p>
+                <p>
+                <li>Smartphones (iPhone, Samsung, etc.)</li>
+                <li>DSLR and mirrorless cameras</li>
+                <li>Security cameras</li>
+                <li>Automotive ADAS (Advanced Driver Assistance Systems)</li>
+                </p>
+                <p>2. CCD
+                <li>Scientific cameras (astronomy, microscopy)</li>
+                <li>Medical imaging</li>
+                <li>Industrial inspection systems</li>
+                </p>
+                <p><strong>Examples</strong></p>
+                <p>CMOS</p>
+                <p>
+                <li>Sony IMX586</li>
+                <li>Canon EOS R5</li>
+                <li>Raspberry Pi Camera Module V2</li>
+                <li>Intel RealSense Depth Camera</li>
+                </p>
+                <p>CCD
+                <li>Sony ICX285AL</li>
+                <li>Nikon D200 DSLR</li>
+                <li>FLIR Grasshopper3 Camera</li>
+                <li>Kodak KAF-8300</li>
+                </p>
+                <p>
+                    <h2
+                    <strong>
+                <h2 id="airbattery">what is a Color sensor?</strong></h2></p>
+                 <img src="lightsensor8.png" height="230px" width="350px" style="margin-left: 35%;">
+
+                <p>A color sensor is an electronic device that detects and measures the color of an object or light. It works by capturing the intensity of light in the red, green, and blue (RGB) regions of the visible spectrum and then determining the color based on these values.</p>
+                <p><strong>Working</strong></p>
+                <p>Most color sensors operate based on RGB detection. Here's how they work:</p>
+                <p>
+                <li>Light Emission: The sensor shines a white light (or ambient light is used).</li>
+                <li>Reflection: The light reflects off the surface of an object.</li>
+                <li>Filtering: The sensor uses color filters to separate the reflected light into red, green, and blue components.</li>
+                <li>Sensing: Light-sensitive photodiodes detect the intensity of each component.</li>
+                <li>Signal Processing: The sensor’s internal processor converts the light signals into digital data representing the color.</li>
+                </p>
+                <p><strong>Applications</strong></p>
+                <p>
+                <li>Industrial Automation</li>
+                <li>Consumer Electronics</li>
+                <li>Robotics</li>
+                <li>Textile Industry</li>
+                </p>
+                <p><strong>Examples</strong></p>
+                <p>
+                <li>TCS34725 (Adafruit / AMS)</li>
+                <li>APDS-9960 (Broadcom)</li>
+                <li>MA310 (Micro-Epsilon)</li>
+                <li>ISL29125 (Renesas)</li>
+                </p>
+                <p>
+                    <strong>
+                <h2 id="maganesebattery">what is a Spectral Sensors (Multi-Wavelength)</strong></h2></p>              
+                <p>
+                <li>A spectral sensor is a type of light sensor that can detect and measure light across multiple specific wavelengths, typically spanning the visible, near-infrared (NIR), and sometimes ultraviolet (UV) ranges.</li>
+                <li>Unlike basic RGB or color sensors that detect three broad bands (Red, Green, Blue), spectral sensors measure light intensity at many narrow bands—providing a detailed "spectral fingerprint" of a material or object.</li>
+                </p>
+                <p><strong>Working</strong></p>
+                <p>
+                <li>Light Interaction: Light is either reflected, transmitted, or emitted by a material.</li>
+                <li>Wavelength Filtering: The sensor uses optical filters, diffraction gratings, or interference filters to split incoming light into its component wavelengths.</li>
+                <li>Photodetection: Each filtered light band is detected by a photodiode or pixel array specific to that wavelength.</li>
+                <li>Signal Conversion: The analog signals are converted to digital data, showing the intensity of light at each measured wavelength.</li>
+                <li>Spectral Signature: The result is a spectral profile that can identify materials, detect composition, or measure changes.</li>
+                </p>
+                <p><strong>Application</strong></p>
+                <li>Food Industry</li>
+                <li>Medical Diagnostics</li>
+                <li>Agriculture</li>
+                <li>Material Identification</li>
+                <li>Remote Sensing</li>
+                </p>
+                <p><strong>Examples</strong></p>
+                <p>
+                <li>AS7265x Series (AMS)</li>
+                <li>NeoSpectra Micro (Si-Ware Systems)</li>
+                <li>Hamamatsu C12880MA</li>
+                <li>Ocean Insight STS Series</li>
+                </p>
+                <p>
+                <h2 id="magnesiumbattery"><strong>what is a Infrared sensor?</strong></h2>
+                 <img src="lightsensor9.png" height="230px" width="350px" style="margin-left: 35%;">
+
+                <p>
+                <li>An infrared sensor is an electronic device that detects infrared radiation (IR), which is electromagnetic radiation with wavelengths longer than visible light (typically 700 nm to 1 mm).</li>
+                <li>IR sensors are used to sense heat, motion, or object proximity. All objects emit some level of infrared radiation as a function of their temperature, and IR sensors detect this radiation to perform various functions.</li>
+                </p>
+                <p><strong>Working</strong></p>
+                <p>There are two main types of IR sensors:</p>
+                <p>1. Active IR Sensor
+                <li>Consists of IR LED (transmitter) and photodiode or phototransistor (receiver).</li>
+                <li>The IR LED emits IR light, which reflects off an object and is detected by the receiver.</li>
+                <li>Use: Proximity sensing, obstacle detection.</li>
+                </p>
+                <p>2. Passive IR Sensor (PIR)
+                <li>Does not emit any IR light.</li>
+                <li>Detects the natural infrared radiation (heat) emitted by humans or animals.</li>
+                <li>Senses changes in IR levels when a warm body moves in its detection area.</li>
+                <li>Use: Motion detection, security systems.</li>
+                </p>
+                <p><strong>Applications</strong></p>
+                <p>
+                <li>Security Systems</li>
+                <li>Consumer Electronics</li>
+                <li>Industrial Automation</li>
+                <li>Medical Devices</li>
+                </p>
+                <p><strong>Examples</strong></p>
+                <p>
+                <li>HC-SR501 PIR Sensor Module</li>
+                <li>TSOP382 IR Receiver</li>
+                <li>Sharp GP2Y0A21YK0F IR Distance Sensor</li>
+                <li>FLIR Thermal Cameras (IR Imaging)</li>
+                <li>MLX90614 IR Thermometer Sensor (Melexis)</li>
+                </p>
+                <p>
+                <h2 id="aluminumbattery"><strong>what are the disadvantages of light sensor?</strong></h2>
+                </p>
+                <p>1. Affected by Environmental Conditions
+                <li>Dust, fog, smoke, or rain can block or scatter light, leading to inaccurate readings.</li>
+                <li>Ambient light (like from sunlight or artificial sources) can interfere with measurements.</li>
+                </p>
+                <p>2. Limited Operating Range
+                <li>Some light sensors only work well within a specific light intensity or wavelength range (e.g., visible light only).</li>
+                <li>Performance drops in very low or very high light environments.</li>
+                </p>
+                <p>3. Need for Calibration
+                <li>Sensors like photodiodes or spectral sensors may require regular calibration to maintain accuracy over time.</li>
+                <li>Changes in temperature or aging can affect sensitivity.</li>
+                </p>
+                <p>4. Cannot Distinguish Object Properties Alone
+                <li>A basic light sensor cannot tell color, shape, or material—it only detects intensity.</li>
+                <li>Additional sensors or systems are needed for detailed analysis.</li>
+                </p>
+                <p>5. Susceptible to Noise
+                <li>Electrical or optical noise from nearby devices can distort readings, especially in high-sensitivity or high-speed applications.</li>
+                </p>
+                <p>6. Line of Sight Required
+                <li>Many light sensors need a clear view of the light source or object.</li>
+                <li>Obstructions can completely block detection, unlike some other sensors (like ultrasonic or radar). </li>
+                </p>
+                <p>7. Fragility and Exposure Risks
+                <li>Direct exposure to intense light sources (e.g., lasers) may damage the sensor.</li>
+                <li>Outdoor sensors may degrade over time without proper protection from UV, moisture, or chemicals.</li>
+                </p>
+                <p>
+                <h2 id="lithiumbattery"><strong>what are the advantages of light sensor?</strong></h2>
+                </p>
+                <li>Automatically adjusts lighting based on ambient conditions (e.g., turning off lights during the day).</li>
+                <li>Used in smart lighting systems to save electricity.</li>
+                </p>
+                <p>2. Automation and Convenience
+                <li>Enables features like auto-brightness in smartphones, TVs, and laptops.</li>
+                <li>Used in automatic street lights and solar garden lamps.</li>
+                </p>
+                <p>3.  Improved Safety and Security
+                <li>Detects changes in lighting conditions for security alarms and motion sensors.</li>
+                <li>Enhances visibility and responsiveness in autonomous vehicles and ADAS.</li>
+                </p>
+                <p>4. Compact and Cost-Effective
+                <li>Light sensors like photodiodes, phototransistors, and LDRs are small, inexpensive, and easy to integrate into circuits.</li>
+                </p>
+                <p>5. Low Power Consumption</p>
+                <li>Many light sensors operate with very little power, making them ideal for battery-powered or wearable devices.</li>
+                <p>6.  High Sensitivity
+                <li>Can detect even slight changes in light intensity—useful in scientific instruments, cameras, and industrial inspection.</li>
+                </p>
+                <p>7. Supports Eco-Friendly Design
+                <li>Plays a role in sustainable systems like daylight harvesting and solar tracking.</li>
+                <li>Reduces light pollution by ensuring lights are only on when needed.</li>
+                </p>
+                <p>8.  Versatile Applications
+                <li>Found in consumer electronics, agriculture, healthcare, automation, robotics, and more.</li>
+                <li>Supports color detection, distance sensing, and object recognition when combined with other technologies.</li>
+                </p>
+            </div>
+        </div>
+        <script>
+            document.querySelectorAll(".questions a").forEach(link => {
+               link.addEventListener("click", function(event) {
+                   event.preventDefault();
+                   let targetId = this.getAttribute("href").substring(1);
+                   let targetElement = document.getElementById(targetId);
+                   
+                   document.querySelectorAll(".answers h2").forEach(el => {
+                       el.classList.remove("highlight");
+                   });
+            
+                   targetElement.scrollIntoView({ behavior: "smooth", block: "start" });
+            
+                   setTimeout(() => {
+                       targetElement.classList.add("highlight");
+                   }, 500);
+            
+                   setTimeout(() => {
+                       targetElement.classList.remove("highlight");
+                   }, 2000);
+               });
+            });   
+        </script>
+    </body>
+</html>

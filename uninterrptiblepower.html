@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>electroyodha.com</title>
+        <style>
+            .mainHeader {
+            color: rgb(0, 0, 0);
+            text-align: center;
+            padding: 10px;
+            font-size: 30px;
+            font-family: 'Times New Roman', Times, serif;
+            font-weight: bolder;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            position: relative;
+            }
+            .bodyAccessButtons {
+            border: none;
+            font-weight: bold;
+            width: 150px;
+            height: 40px;
+            cursor: pointer;
+            font-family: 'Times New Roman', Times, serif;
+            }
+            .bodyAccessButtons:hover {
+            background-color: #a9a9a9c8;
+            }
+            .bodyAccessButtons:active {
+            box-shadow: 1px #666;
+            transform: translateY(2px);
+            }
+            .search-container {
+            position: absolute;
+            top: 30px;
+            right: 30px;
+            display: flex;
+            align-items: center;
+            }
+            .search-icon {
+            cursor: pointer;
+            width: 30px;
+            height: 30px;
+            border: none;
+            background: none;
+            padding: 0;
+            margin-left: 5px;
+            }
+            .search-input {
+            display: none;
+            padding: 10px;
+            font-size: 16px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            margin-left: 5px;
+            }
+            .search-container:focus-within .search-input {
+            display: inline-block;
+            }
+            .electronicComponentsStyles {
+            padding-left: 50px;
+            margin-top: 20px;
+            }
+            .networkAnalysisStyles {
+            padding: 0px;
+            margin-top: 0px;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="mainHeader">
+            <a href="homePage.html">
+            <img src="electroYodha.png" width="440px" height="90px" alt="">
+            </a>
+            <p style="font-family: 'Times New Roman', Times, serif; font-size: 15px; margin-top: 0;">Environment to meet the hardware</p>
+            <div class="search-container" tabindex="0">
+                <input type="text" placeholder="Search" class="search-input">
+                <button class="search-icon">
+                <img src="searchIcon.png" alt="Search" style="width: 100%; height: 100%;">
+                </button>
+            </div>
+        </div>
+    </body>
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Battery</title>
+        <style>
+            body {
+            font-family: 'Times New Roman', Times, serif;
+            margin: 0;
+            padding: 0;
+            background-color:  #d3d0d0;
+            }
+            .container {
+            width: 80%;
+            margin: auto;
+            text-align: center;
+            padding: 20px;
+            }
+            header {
+            background: #7e7d7d;
+            color:  #fcf6f6;
+            padding: 20px;
+            text-align: center;
+            font-size: 24px;
+            }
+            .questions {
+            background:  rgb(242, 240, 240);
+            padding: 20px;
+            border-radius: 5px;
+            margin: 20px auto;
+            border: 2px solid  rgb(244, 243, 243);
+            text-align: left;
+            }
+            .questions a {
+            display: block;
+            padding: 10px;
+            text-decoration: none;
+            color: #0c0b0b;
+            border-bottom: 1px solid #ccc;
+            } .questions a:last-child {
+            border-bottom: none;
+            }
+            .questions a:hover {
+            color: #007bff;
+            }
+            .answers {
+            text-align: left;
+            background: #fff;
+            padding: 20px;
+            margin-top: 20px;
+            border-radius: 5px;
+            }
+            .highlight {
+            background-color: rgb(185, 185, 183);
+            transition: background-color 0.5s ease-in-out;
+            }
+        </style>
+    </head>
+    <body>
+        <header>
+            <h1>UPS POWER SUPPLY</h1>
+        </header>
+        <div class="container">
+            <div class="questions">
+                <a href="#battery">What is a UPS ?</a>
+                <a href="#cell">What are the main types of UPS systems?</a>
+                <a href="#components">What are the  major components of a cell?</a>
+                <a href="#cell_vs_battery">What is the difference between a UPS and an inverter?</a>
+                <a href="#classification"> What is the role of the inverter in a UPS?</a>
+                <a href="#reserve_batteries">What  is the significance of battery backup time?</a>
+                <a href="#zinccarbonbattery">How do you calculate the UPS capacity needed?</a>
+                <a href="#mercuric">What is the typical power factor for UPS systems?</a>
+                <a href="#cadmium"> What maintenance does a UPS require?</a>
+                <a href="#silver oxide battery">What is the role of a rectifier in a UPS?</a> 
+                <a href="#airbattery">What is the difference between true online UPS and line-interactive UPS?</a>
+                <a href="#maganesebattery">Why is online UPS preferred for critical equipment like servers or hospitals?</a>
+                <a href="#magnesiumbattery">What is harmonic distortion in UPS systems?</a>
+                <a href="#aluminumbattery">How often should UPS batteries be replaced?</a>
+                <a href="#lithiumbattery">What is the importance of bypass mode in a UPS?</a>
+                <a href="#functions">What types of batteries are used in UPS systems?</a>
+                <a href="#advantages">what are the advantages of UPS power supply?</a>
+                <a href="#disadvantages">what are the disadvantages of UPS power supply?</a>
+            </div>
+            <div class="answers">
+                <h2 id="battery">What is a UPS power supply ?</h2>
+                 <img src="uninterrptiblepower1.png" height="230px" width="350px" style="margin-left: 35%;">
+                <p> A UPS is an electrical device that provides backup power to connected equipment when the main power supply fails or fluctuates beyond acceptable limits.</p>
+                <h2 id="cell">What are the main types of UPS systems?</h2>
+                <p><strong>1.Offline/Standby UPS</strong>– Provides power during outages by switching to battery backup.</p>
+                <p><strong>2.Line-Interactive UPS</strong>– Regulates voltage fluctuations using an automatic voltage regulator (AVR).</p>
+                <p><strong>3.Online UPS</strong>– Always provides power through the inverter, offering the highest level of protection.</p>
+                <h2 id="components">What are the major components of a UPS?</h2>
+                <p><strong>Rectifier</strong>– Converts AC to DC for battery charging.</p>
+                <p><strong>Battery </strong>– Stores energy to supply power during outages.</p>
+                <p><strong>Inverter</strong>– Converts DC from the battery back to AC.</p>
+                <p><strong>Static Switch</strong>– Transfers the load between the main power and UPS power.</p>
+                <h2 id="cell_vs_battery">What is the difference between a UPS ans an inverter?</h2>
+                <p>
+                <li>A UPS switches instantly to battery power during an outage and is used for sensitive electronics. </li>
+                </p>
+                <li>An inverter has a delay and is typically used for home power backup where a short power break is acceptable.</li>
+                <h2 id="classification">What is the role of the inverter in a UPS?</h2>
+                <p>
+                <li> Transfer time is the time taken by the UPS to switch from the main power to the battery power. It is usually a few milliseconds in offline UPS and zero in online UPS.</li>
+                </p>
+                <h2 id="reserve_batteries">What  is the significance of battery backup time?</h2>
+                <p>
+                <li>Battery backup time indicates how long a UPS can power the connected equipment during a power outage. It depends on battery capacity and load.</li>
+                <li>Ensures Uninterrupted Operation:
+                    Keeps essential devices running (like computers, routers, medical equipment, etc.) during power outages.
+                </li>
+                <li>Prevents data loss and system crashes in IT setups.</li>
+                Provides Time for Safe Shutdown:
+                <li>Allows users to save work and shut down equipment safely, preventing hardware or data damage.</li>
+                Protects Critical Equipment:
+                <li>In industrial or medical environments, backup time ensures continued operation of critical machinery and safety systems.</li>
+                Business Continuity:
+                <li>Avoids work disruption in offices, banks, and call centers, reducing downtime and financial loss.</li>
+                Supports Emergency Systems:
+                <li>Powers fire alarms, security systems, and emergency lighting during outages to ensure safety.</li>
+                Improves Power Management:
+                <li>Helps schedule maintenance, manage loads, and prepare for generator startup if needed.</li>
+                Reliability Indicator:
+                <li>Longer battery backup times often reflect a more robust and high-quality power system design.</li>
+                </li></p>
+                <h2 id="zinccarbonbattery"><strong>How do you calculate the UPS capacity needed?</strong></h2>
+                <p>
+                <li>UPS capacity (in VA) = Total Load (in Watts) / Power Factor
+                    Example: If total load is 600W and power factor is 0.8, then UPS = 600 / 0.8 = 750 VA.
+                </li>
+                </p>
+                <h2 id="mercuric"><strong> What is the typical power factor for UPS systems?</strong></h2>
+                <p>
+                <li>Most UPS systems have a power factor between 0.6 to 1.0. Modern systems aim for higher power factors (around 0.9 or above) for better efficiency.</li>
+                </p>
+                <h2 id="cadmium"><strong>What maintenance does a UPS require?</strong></p></h2>
+                <p>
+                <li>Regular maintenance includes checking battery health, cleaning, testing load capacity, and ensuring proper ventilation and temperature conditions.</li>
+                </p>
+                <h2 id="silver oxide battery"><strong>What is the role of a rectifier in a UPS?</strong></h2>
+                <p>
+                <li>The rectifier converts incoming AC power into DC to charge the batteries and supply power to the inverter.
+                </li>
+                </p>
+                <h2 id="airbattery"><strong>What is the difference between true online UPS and line-interactive UPS?</strong></h2>
+                <ul>
+                    <li>True Online UPS continuously powers the load through the inverter, providing zero transfer time and clean, regulated power.</li>
+                    <li>Line-Interactive UPS uses an AVR to handle minor voltage   fluctuations and switches to the battery only during major outages.</li>
+                </ul>
+                <h2 id="maganesebattery"><strong>Why is online UPS preferred for critical equipment like servers or hospitals?</strong></h2>
+                <p>Because it provides a constant, clean power supply with no switching time, protecting sensitive equipment from even minor disturbances.</p>
+                <p>
+                <h2 id="magnesiumbattery"><strong>What is harmonic distortion in UPS systems?</strong></h2>
+                <p>            
+                <li>Harmonic distortion refers to unwanted frequencies (harmonics) in the UPS output voltage or current, which can affect sensitive equipment.</li>
+                <li> Online UPS systems typically have low harmonic distortion.</li>
+                </p>
+                <p>
+                <h2 id="aluminumbattery"><strong>How often should UPS batteries be replaced?</strong></h2>
+                Typically every 3–5 years for lead-acid batteries, depending on usage and environmental conditions.</h></p>
+                <p>
+                <h2 id="lithiumbattery"><strong>What is the importance of bypass mode in a UPS?</strong></h2>
+                </p>
+                <p> Bypass mode allows the load to be supplied directly from the utility power in case of UPS failure or during maintenance, ensuring continuous operation.</p>
+                <h2 id="functions">What types of batteries are used in UPS systems?</h2>
+                <p>Common battery types include:</p>
+                <p>
+                <li>Sealed Lead-Acid (SLA) – Most widely used due to reliability and low maintenance.</li>
+                </p>
+                <p>
+                <li>Lithium-Ion – Longer lifespan, lighter, but more expensive.</li>
+                </p>
+                <p>
+                <li>Nickel-Cadmium (NiCd) – Used in specialized industrial applications.</li>
+                </p>
+                <h2 id="advantages">what are the advantages of UPS power supply?</h2>
+                <p>
+                <li><strong>Uninterrupted Power Supply</strong></li>
+                -Provides immediate backup power during a power outage, preventing system shutdown.
+                <li><strong>Protects Against Power Fluctuations</strong></li>
+                Safeguards equipment from voltage spikes, surges, brownouts, and frequency variations.
+                <li><strong>Zero or Low Transfer Time</strong></li>
+                Online UPS offers zero transfer time, making it ideal for critical equipment like servers and medical systems.
+                <li><strong>Data Protection</strong></li>
+                Prevents data loss and corruption by giving users time to save work and shut down systems properly
+                <li><strong>Improves Equipment Lifespan</strong></li>
+                Clean and stable power reduces electrical stress on components, extending their operational life.
+                <li><strong>Supports Safe Shutdown</strong></li>
+                Enables controlled shutdown of systems, avoiding abrupt interruptions that may cause hardware or software issues.
+                <h2 id="disadvantages"><strong>what are the disadvantages of UPS power supply?</strong></h2>
+                <p>
+                <li><strong>Limited Backup Time</strong></li>
+                -Most UPS systems provide backup for only a few minutes to an hour, which may not be enough for long power outages unless extended batteries or a generator is used.
+                <li><strong>High Initial Cost</strong></li>
+                Quality UPS systems, especially online UPS units, can be expensive due to advanced features and battery systems.
+                <li><strong>Maintenance Requirement</strong></li>
+                Batteries need regular inspection, testing, and replacement (typically every 3–5 years), adding to operational costs.
+                <li><strong>Heat Generation and Space Requirement</strong></li>
+                UPS systems, especially large units, generate heat and require proper ventilation and space for safe operation.
+                <li><strong>Battery Disposal and Environmental Impact</strong></li>
+                Lead-acid batteries, commonly used in UPS systems, pose environmental hazards if not disposed of properly.
+                <li><strong> Limited Load Capacity</strong>Most UPS systems are designed to support only a specific amount of load. If the connected devices exceed the UPS's capacity, it may lead to overload, shutdown, or reduced backup time.</li>
+            </div>
+        </div>
+        <script>
+            document.querySelectorAll(".questions a").forEach(link => {
+               link.addEventListener("click", function(event) {
+                   event.preventDefault();
+                   let targetId = this.getAttribute("href").substring(1);
+                   let targetElement = document.getElementById(targetId);
+                   
+                   document.querySelectorAll(".answers h2").forEach(el => {
+                       el.classList.remove("highlight");
+                   });
+            
+                   targetElement.scrollIntoView({ behavior: "smooth", block: "start" });
+            
+                   setTimeout(() => {
+                       targetElement.classList.add("highlight");
+                   }, 500);
+            
+                   setTimeout(() => {
+                       targetElement.classList.remove("highlight");
+                   }, 2000);
+               });
+            });   
+        </script>
+    </body>
+</html>

@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>electroyodha.com</title>
+    <style>
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            margin: 0;
+            padding: 0;
+            background-color: #d3d0d0 ;
+        }
+        .mainHeader {
+            color: rgb(0, 0, 0);
+            text-align: center;
+            padding: 10px;
+            font-size: 30px;
+            font-family: 'Times New Roman', Times, serif;
+            font-weight: bolder;
+            display: flex; 
+            flex-direction: column; 
+            align-items: center;
+            position: relative;
+        }
+
+        .bodyAccessButtons {
+            border: none; 
+            font-weight: bold;
+            width: 150px;
+            height: 40px;
+            cursor: pointer;
+            font-family: 'Times New Roman', Times, serif;
+        }
+
+        .bodyAccessButtons:hover {
+            background-color: #a9a9a9c8;
+        }
+
+        .bodyAccessButtons:active {
+            box-shadow: 1px #666;
+            transform: translateY(2px);
+        }
+
+        .search-container {
+            position: absolute; 
+            top: 30px; 
+            right: 30px; 
+            display: flex; 
+            align-items: center;
+        }
+
+        .search-icon {
+            cursor: pointer;
+            width: 30px; 
+            height: 30px; 
+            border: none;
+            background: none;
+            padding: 0;
+            margin-left: 5px; 
+        }
+
+        .search-input {
+            display: none; 
+            padding: 10px;
+            font-size: 16px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            margin-left: 5px;
+        }
+
+        .search-container:focus-within .search-input {
+            display: inline-block; 
+        }
+
+        .electronicComponentsStyles {
+            padding-left: 50px;
+            margin-top: 20px;
+        }
+
+        .networkAnalysisStyles {
+            padding: 0px;
+            margin-top: 0px;
+        }
+        .zoom-img 
+        {
+            
+            overflow: hidden;
+        }
+
+        .zoom-img img 
+        {
+            transition: all .3s ease;
+        }
+
+        .zoom-img img:hover 
+        {
+            transform: scale(1.1);
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+        }
+    </style>
+    <script>
+        document.getElementById("home_page").onclick = function () 
+        {
+            window.location.href = "homePage.html";
+        };
+    </script>
+</head>
+<body>
+    <div class="mainHeader">
+        <a href="homePage.html">
+            <img src="electroYodha.png" width="440px" height="90px" alt="">
+        </a>
+        <p style="font-family: 'Times New Roman', Times, serif; font-size: 15px; margin-top: 0;">Environment to meet the hardware</p>
+        <div class="search-container" tabindex="0"> 
+            <input type="text" placeholder="Search" class="search-input">
+            <button class="search-icon">
+                <img src="searchIcon.png" alt="Search" style="width: 100%; height: 100%;">
+            </button>
+        </div>
+        <div style="text-align: center; padding: 10px;">
+            <button class="bodyAccessButtons" onclick="location.href='homePage.html'">Home</button>
+            <button class="bodyAccessButtons" onclick="location.href='downloadPage.html'">Downloads</button>
+            <button class="bodyAccessButtons" onclick="location.href='aboutUsPage.html'">About Us</button>
+            <button class="bodyAccessButtons" onclick="location.href='contactUsPage.html'">Contact Us</button>
+        </div>
+        <div>
+            <div style="padding: 30px;" class="zoom-img">
+                <a href="diode.html" style="padding-left: 50px; cursor: pointer;">
+                    <img src="diodesLogo.png" width="250"; height="140" alt="diodesLogo">
+                </a>
+                <a href="battery.html" style="padding-left: 50px; cursor: pointer; margin-top: 20px;">
+                    <img src="batteryLogo.png" width="250"; height="140" alt="batteryLogo">
+                </a>
+                <a href="bulb.html" style="padding-left: 50px; cursor: pointer;">
+                    <img src="bulbLogo.png" width="250"; height="140" alt="bulbLogo">
+                </a>
+                <a href="Capacitor.html" style="padding-left: 50px; cursor: pointer;">
+                    <img src="capacitorLogo.png" width="250"; height="140" alt="capacitorLogo">
+                </a>
+                <a href="ElectricSwitch.html" style="padding-left: 50px; cursor: pointer;">
+                    <img src="electricSwitchesLogo.png" width="250"; height="140" alt="electricSwitchesLogo">
+                </a>
+                <a href="Electromagnet.html" style="padding-left: 50px; cursor: pointer;">
+                    <img src="electroMagnetsLogo.png" width="250"; height="140" alt="electroMagnetsLogo">
+                </a>
+                <a href="icgate.html" style="padding-left: 50px; cursor: pointer;">
+                    <img src="icGatesLogo.png" width="250"; height="140" alt="icGatesLogo">
+                </a>
+                <a href="inductor.html" style="padding-left: 50px; cursor: pointer;">
+                    <img src="inductorsLogo.png" width="250"; height="140" alt="inductorsLogo">
+                </a>
+                <a href="intergratedcircuits.html" style="padding-left: 50px; cursor: pointer;">
+                    <img src="integratedCircuitsLogo.png" width="250"; height="140" alt="integratedCircuitsLogo">
+                </a>
+                <a href="resister.html" style="padding-left: 50px; cursor: pointer;">
+                    <img src="resistorlogo.jpg" width="250"; height="140" alt="resistorlogo">
+                </a>
+                <a href="transformer.html" style="padding-left: 50px; cursor: pointer;">
+                    <img src="transformerlogo.png" width="250"; height="140" alt="transformerlogo">
+                </a>
+                <a href="transistor.html" style="padding-left: 50px; cursor: pointer;">
+                    <img src="transistorsLogo.png" width="250"; height="140" alt="transistorsLogo">
+                </a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

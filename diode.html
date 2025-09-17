@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>electroyodha.com</title>
+    <style>
+        .mainHeader {
+            color: rgb(0, 0, 0);
+            text-align: center;
+            padding: 10px;
+            font-size: 30px;
+            font-family: 'Times New Roman', Times, serif;
+            font-weight: bolder;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            position: relative;
+        }
+ 
+        .bodyAccessButtons {
+            border: none;
+            font-weight: bold;
+            width: 150px;
+            height: 40px;
+            cursor: pointer;
+            font-family: 'Times New Roman', Times, serif;
+        }
+ 
+        .bodyAccessButtons:hover {
+            background-color:  #a9a9a9c8;
+        }
+ 
+        .bodyAccessButtons:active {
+            box-shadow: 1px  #666;
+            transform: translateY(2px);
+        }
+ 
+        .search-container {
+            position: absolute;
+            top: 30px;
+            right: 30px;
+            display: flex;
+            align-items: center;
+        }
+ 
+        .search-icon {
+            cursor: pointer;
+            width: 30px;
+            height: 30px;
+            border: none;
+            background: none;
+            padding: 0;
+            margin-left: 5px;
+        }
+ 
+        .search-input {
+            display: none;
+            padding: 10px;
+            font-size: 16px;
+            border: 1px solid  #ccc;
+            border-radius: 5px;
+            margin-left: 5px;
+        }
+ 
+        .search-container:focus-within .search-input {
+            display: inline-block;
+        }
+ 
+        .electronicComponentsStyles {
+            padding-left: 50px;
+            margin-top: 20px;
+        }
+ 
+        .networkAnalysisStyles {
+            padding: 0px;
+            margin-top: 0px;
+        }
+    </style>
+</head>
+<body>
+    <div class="mainHeader">
+        <a href="homePage.html">
+            <img src="electroYodha.png" width="440px" height="90px" alt="">
+        </a>
+        <p style="font-family: 'Times New Roman', Times, serif; font-size: 15px; margin-top: 0;">Environment to meet the hardware</p>
+        <div class="search-container" tabindex="0">
+            <input type="text" placeholder="Search" class="search-input">
+            <button class="search-icon">
+                <img src="searchIcon.png" alt="Search" style="width: 100%; height: 100%;">
+            </button>
+        </div>
+    </div>
+</body>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diode</title>
+    <style>
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            margin: 0;
+            padding: 0;
+            background-color: #d3d0d0 ;
+        }
+        .container {
+            width: 80%;
+            margin: auto;
+            text-align: center;
+            padding: 20px;
+        }
+        header {
+            background:  #7e7d7d;
+            color:  #fcf6f6;
+            padding: 20px;
+            text-align: center;
+            font-size: 24px;
+        }
+        .questions {
+            background: rgb(242, 240, 240);
+            padding: 20px;
+            box-shadow: 5px 5px 10px rgba(148, 49, 10, 0.1);
+            border-radius: 5px;
+            margin: 20px auto;
+            border: 2px solid rgb(244, 243, 243);
+            text-align: left;
+        }
+        .questions a {
+            display: block;
+            padding: 10px;
+            text-decoration: none;
+            color: #0c0b0b;
+            border-bottom: 1px solid #ccc;
+        } .questions a:last-child {
+            border-bottom: none;
+       
+        }
+        .questions a:hover {
+            color: #007bff;
+        }
+        .answers {
+            text-align: left;
+            background:  #fff;
+            padding: 20px;
+            margin-top: 20px;
+            border-radius: 5px;
+        }
+        .highlight {
+            background-color: rgb(185, 185, 183);
+            transition: background-color 0.5s ease-in-out;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Diode</h1>
+    </header>
+    <div class="container">
+        <div class="questions">
+            <a href="#diode">What is a Diode?</a>
+            <a href="#How_does_a_diode_work">How diode work?</a>
+            <a href="#Types_of_Diode">Types of diode</a>
+            <a href="#Applications_of_diode">Applications of diode</a>
+            <a href="#Characteristics_of_diode">Characteristics of diode</a>
+            <a href="#Zener_as_a_voltage_regulator">Zener as a voltage regulator</a>
+        </div>
+
+        <div class="answers">
+    <p id="diode"><h3><strong>What is a Diode?</strong> </h3>
+
+                <li>A diode is a semiconductor device that allows electric current to flow in one direction. It has two terminals, an anode and a cathode.</li>
+                    <li>I = IS</li>
+                        
+                <img src="diode12.png" height="230px" width="350px" style="margin-left: 35%;">
+                    <h3>Variables in the diode equation </h3>
+                    <li>I: The current through the diode in amperes</li>
+                    <li>IS: The saturation current</li>   
+                    <li>e: The charge of an electron</li>  
+                    <li>V: The voltage across the diode in volts</li>    
+                    <li>kB: Boltzmann's constant, which is 8.6×10−5eV/K</li>   
+                    <li>η: The nonideality factor</li>  
+                    <li>T: The absolute temperature in kelvins</li>   
+                    <br>
+                <h3> A diode vacuum tube or thermionic diode is a two-terminal vacuum tube.</h3>
+                    <li> It has a heated cathode and a plate, on which electrons may flow in only one direction, from cathode to plate. <br>
+                        &nbsp; &nbsp;&nbsp;&nbsp; A semiconductor diode is used most frequently today.</li>    
+                    <li> It was accomplished by German physicist Ferdinand Braun in 1874.<br>  &nbsp; &nbsp;&nbsp;&nbsp;Now the majority of diodes are silicon, but other semiconducting materials. For instance, gallium arsenide and germanium are also convenient.</li>
+                    <li> Diodes find application in a broad range of electronic devices such as computers, radios, and televisions.</li>  
+                    <li>Diodes are very important components in numerous electronic circuits, including rectifiers, voltage regulators, and logic gates.</li> 
+                    <li>In a diode, when voltage is applied forward, current can pass through it with ease. When voltage is applied in the opposite direction, the diode stops the current from passing.</li> 
+                    <li>The region containing the higher level of impurities is referred to as the n-type region, and the region containing the lower level of impurities is referred to as the p-type region.</li>  
+                    <li>The most widely used diode is the p-n junction diode.P-n junction diodes are formed by connecting a chunk of p-type semiconductor material with a chunk of n-type semiconductor material. The p-type material contains a majority of positive charge  &nbsp;carriers (holes), and the n-type material contains a majority of negative charge carriers.</li>
+                    <img src="diodea.png"  height="230px" width="350px" style="margin-left: 35%;">
+                         
+        <h3>How current flow arises through the diode?</h3>
+                    <li>When a voltage is driven in the forward direction across a p-n junction diode, holes of the p-type material are pulled towards the negative terminal of the voltage supply, and electrons of the n-type material are pulled towards the positive terminal. The current flow arises through the diode.</li>
+                    <li> If a voltage is impressed in the reverse direction across a p-n junction diode, then the holes from the p material are driven away by the positive end of the voltage source and the electrons in the n material are pushed away by the negative end. It will stop current flowing through the diode.</li>
+                    <li>Silicon is most frequently used as a semiconductor in diodes since it is comparatively cheap and possesses good electrical characteristics. Silicon diodes are normally found in low-power devices, such as power supplies and rectifiers.</li>
+                    <li>Germanium is less frequently used as a semiconductor in diodes since it is more costly and possesses worse electrical characteristics compared to silicon. Germanium diodes are generally found in high-power devices, such as solar cells and microwave detectors.</li>
+                    <li>Besides silicon and germanium, other semiconductors that can be employed in diodes are gallium arsenide (GaAs), indium phosphide (InP), and gallium nitride (GaN). These semiconductors are generally employed in high-performance diodes, including those employed in microwave and milli meter-wave applications.</li>
+                     
+    <p id="How_does_a_diode_work"><h3>How Does a Diode Work</h3>
+                    <li>A diode operates through the use of a semiconductor material, like silicon or germanium. When a voltage is connected to a diode, the semiconductor material enables current to move in one direction only. This is due to the fact that the semiconductor material possesses a dissimilar electrical resistance in both directions.</li>
+                     
+    <p id="Types_of_Diode"><h3>Types of Diodes</h3>
+                    <li>There are various types of diodes, with each having distinctive properties. Some of the most prevalent types of diodes include:</li>
+                     
+                    <h3>1.PN Junction Diodes</h3>
+                    <li>PN junction diodes are the most widely used type of diode. They are created by combining a piece of n-type semiconductor material with a piece of p-type semiconductor material. When a voltage is applied to the diode, the n-type material is positively charged and the p-type material is negatively charged. This forms a depletion region around the junction between the two materials.</li>
+                    <li>When the voltage supplied to the diode is more than the forward bias voltage, the depletion area narrows and current flows freely from the n-type material to the p-type material. When the voltage supplied to the diode is lower than the forward bias voltage, the depletion area widens and current does not flow.</li> 
+                    <img src="diodeb.png"  height="230px" width="350px" style="margin-left: 35%;">
+                     
+                <h3>2.Signal Diodes</h3>
+                    <li>These are general-purpose diodes and are employed in a broad range of applications. These are universal purpose diodes used in a broad range of applications. They are usually silicon and have a forward voltage drop of approximately 0.7 volts. </li>
+                    <img src="diodec.png"  height="230px" width="350px" style="margin-left: 35%;">
+                         
+                <h3>3.Power Diodes</h3>
+                    <li>These are diodes that can withstand high currents and voltages. These are diodes that can pass large amounts of current and voltage. They are usually silicon or gallium arsenide and have a forward voltage drop of about 1 volt.</li>
+                    <img src="diodel.png"  height="230px" width="350px" style="margin-left: 35%;">
+                     
+                <h3>4.Zener Diodes</h3>
+                    <li>These are diodes that possess a very specific voltage breakdown point. These are diodes that possess a very sharp reverse breakdown voltage. This implies that they can be utilized to regulate voltage in a circuit. </li>
+                    <img src="dioded.png"  height="230px" width="350px" style="margin-left: 35%;">
+                     
+                <h3>5.Schottky Diodes</h3>
+                    <li>These are diodes that possess a very low forward voltage drop. These are diodes that possess a very low forward voltage drop, normally 0.2 volts. They consist of metal and a semiconductor material, for example, silicon or gallium arsenide. Schottky diodes are analogous to PN junction diodes, but with a metal-semiconductor junction rather than a PN junction. Schottky diodes are faster and more efficient than PN junction diodes due to this, but are also at a lower forward bias voltage.</li>
+                    <img src="diodee.png"  height="230px" width="350px" style="margin-left: 35%;">
+                     
+                <h3>6.Varactor Diodes</h3>
+                    <li>Varactor diodes are those diodes whose capacitance is dependent on the reverse voltage of the diode. Varactor diodes find applications in tuning circuits. </li>
+                    <img src="diodef.png"  height="230px" width="350px" style="margin-left: 35%;">
+                     
+                <h3>7.Light-Emitting  Diodes</h3>
+                    <li> LEDs are diodes that give out light when voltage is applied to them. LEDs are utilized in a broad array of applications, ranging from lighting and displays to sensors. </li>  
+                    <img src="diodeg.png"  height="230px" width="350px" style="margin-left: 35%;">
+                     
+                <h3>8.Photodiodes</h3>
+                    <li>Photodiodes are diodes that produce a current when light falls on them. Photodiodes are employed in a broad range of applications, such as solar cells, light sensors, and optical communications.</li>
+                    <img src="diodeh.png"  height="230px" width="350px" style="margin-left: 35%;">
+                     
+                <h3>9.Laser Diodes</h3>
+                    <li> Laser diodes are diodes that produce a focused beam of light when voltage is applied to them. Laser diodes are employed in a broad range of applications, such as optical communications, laser cutting, and laser surgery.</li>
+                    <img src="diodei.png"  height="230px" width="350px" style="margin-left: 35%;">
+                     
+                <h3>10.Tunnel Diodes</h3>
+                    <li>Tunnel diodes are diodes that have a very thin depletion region. This allows electrons to tunnel through the depletion region, even when the voltage applied to the diode is less than the forward bias &nbsp; &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;voltage. Tunnel diodes are used in high-speed switching applications. </li> 
+                    <img src="diodej.png"  height="230px" width="350px" style="margin-left: 35%;">
+                     
+                <li>Computers: Diodes are employed in computers to shield the delicate electronic components against damage.</li>
+                    <li>Radios: Diodes are employed in radios to transform the alternating current (AC) signal from the antenna into a direct current (DC) signal that can be utilized by the radio.</li>
+                    <li> Televisions: Diodes are employed in televisions to transform the AC signal from the antenna into a DC signal that can be utilized by the television.</li>  
+                <h4>Diodes find application in a broad range of electronic circuits, including:</h4>
+                    <li> Power supplies: Diodes rectify AC signals and convert them to DC signals.</li>  
+                    <li> Rectifiers: Diodes are employed to transform AC signals into DC signals.</li>  
+                    <li> Logic gates: Diodes are employed to perform logic gates, which are digital circuit building blocks.</li>  
+                    <li>Voltage regulators: Diodes are employed to regulate voltage in power supplies and other circuits.</li>   
+                        
+        <h3>Some of the uses of diodes in day-to-day life are as follows:</h3>   
+                    <li>In a light-emitting diode (LED), a diode is employed to convert electrical energy to light energy.</li>
+                    <li>In a solar cell, a diode is employed to convert light energy to electrical energy.</li>   
+                    <li>In a battery charger, a diode is employed to stop the battery from discharging when it is not charging.</li>    
+                    <li>In a car alternator, a diode is employed to change the alternating current (AC) produced by the alternator into a direct current (DC) that can be utilized by the electrical system of the car.</li>    
+                    <li>In a power supply, diodes are utilized to convert the AC current from the wall outlet to DC current that can be utilized by the electronic device.</li>   
+                    <li>In a computer, diodes are utilized to shield the electronic circuits from reverse voltage damage.</li>   
+                    <li>In a radio, diodes are employed to separate the various components of the circuit, for example, the tuner and the amplifier.</li>  <li>In a television, diodes are employed to turn on/off the electronic signals that govern the picture and sound.</li>  
+                    <img src="diodek.png"  height="230px" width="350px" style="margin-left: 35%;">
+                    <li>Diodes are integral parts of a broad range of electronic devices. They are employed to accomplish a wide range of functions, and they play a crucial role in ensuring these devices work correctly.</li>  
+                    <li>But when a negative voltage is placed across the positive terminal of a diode, no current will pass.</li>    
+                    <li>  The fundamental structure of a diode is fairly straightforward. This current flow asymmetry is what makes diodes rectify.</li>  
+                         
+    <h3>When a diode is applied to an AC voltage source:</h3>
+                    <li>When a diode is applied to an AC voltage source, it will permit current to flow only for the half-cycle when the n-type side is positively charged and the p-type side is negatively charged. Thus, the output of a diode is a pulsating DC voltage.</li>
+                    <li>Diodes are crucial elements of numerous electronic devices. Diodes are utilized to regulate current flow, voltage regulation, and light generation.</li> 
+                     
+        <h3>The following are some of the key features of a diode:</h3>
+                    <li>Forward voltage: This is the voltage that must be applied to a diode in order to forward bias it. The forward voltage of a diode is typically between 0.7 and 1.2 volts.</li>
+                    <li>Reverse voltage: This is the voltage that must be applied to a diode in order to reverse bias it. The reverse voltage of a diode can be very high, up to several thousand volts.</li>  
+                    <li>Forward current: This is the current flowing through a diode when forward biased. The forward current of a diode can be quite large, up to several amperes.</li>   
+                    <li>Reverse current: This is the current flowing through a diode when reverse biased. The reverse current of a diode is usually very small, less than a microampere.</li> 
+                     
+    <p id="Applications_of_diode"><h3>Diode Applications</h3>
+                    <li>Diodes are perhaps the simplest yet most crucial electronic components. They find application in a vast array of applications ranging from basic rectification to advanced signal processing. Some of the most prevalent diode applications include:</li>
+                    <li>Rectification: Diodes are employed to convert direct current (DC) to alternating current (AC). This is achieved through permitting current flow in a single direction. Rectifiers are utilized in many devices, such as power supplies, televisions, and radios.</li>
+                    <li>Voltage regulation: Diodes can also be employed for voltage regulation, where the flow of current in a circuit is restricted. This is achieved through the employment of a diode in series with a load. When the voltage across the load is at a certain point, the diode will begin to conduct, diverting current away from the load and not allowing the voltage to increase any further.</li>  
+                    <li>Signal processing: Diodes may be employed in signal processing in a number of ways. For instance, diodes may be employed to clip signals, filter out noise, and mix frequencies.</li> 
+                    <li>Power conversion: Diodes may be employed to change power from one type to another. For instance, diodes can be employed to change AC power to DC power, or vice versa.</li> 
+                    <li>Sensing: Diodes can be used to detect and sense various physical effects, including time, temperature, and pressure. This is achieved by employing the diode's properties to alter its electric properties in reaction time to the sensed physical phenomenon.</li> 
+                        
+        <h3>Can a diode be utilized as a rectifier?</h3>
+                    <li>Yes, a diode can be utilized as a rectifier. A rectifier is an apparatus used to convert alternating current (AC) into direct current (DC). Diodes are semiconductor devices that permit current flow in a single direction. This characteristic makes them suitable for application in rectifiers.</li>
+        <h3>How does a diode function as a rectifier?</h3>
+                    <li>When an AC signal is impressed across a diode, the diode will conduct only the positive half of the signal. The negative half of the signal will be rejected. This causes a pulsating DC signal.</li>
+                    <li>In order to make the pulsating DC signal smooth, a capacitor may be included in the circuit. The capacitor will hold the charge from the positive half of the signal and deliver it during the negative half of the signal. This will yield a DC signal that is fairly smooth.</li> 
+                     
+        <h3>Applications of diodes as rectifiers</h3>
+                <h4>Diodes find extensive application as rectifiers in a very broad range of applications. Some of the most universal applications are:</h4>
+                    <li>Power supplies: Diodes find application in power supplies for the purpose of converting AC power into DC power.</li>
+                    <li>Battery chargers: Diodes are utilized in battery chargers for converting AC power to DC power to charge batteries.</li>
+                    <li>Automotive alternators: Diodes are utilized in automotive alternators to rectify AC power produced by the alternator to DC power to charge the battery.</li>
+                    <li>Radio receivers: Diodes are utilized in radio receivers to detect the radio signals.</li> 
+                     
+                <h3>Examples of diodes as rectifiers</h3>
+                <h3>Some of the examples of diodes which are typically utilized as rectifiers are:</h3>
+                    <li>1N4001: This is a general-purpose diode that is commonly used in low-power applications.</li>  
+                    <li>1N4007: This is a high-power diode commonly employed in power supplies and battery chargers.</li> 
+                     
+                <h4>Diodes are employed in numerous electronic appliances to carry out a range of tasks. A few of the most popular applications of diodes are:</h4>
+                    <li>Converting alternating current (AC) to direct current (DC).</li> 
+                    <li>Shielding electronic circuits from destruction due to reverse voltage.</li> 
+                    <li>Separating various components of an electronic circuit.</li> 
+                    <li>Converting electronic signals.</li> 
+                     
+            <h3>Which semiconductor type are utilized in the production of diodes?</h3>
+                <h4>The following are some examples of diodes and the semiconductors employed in their production:</h4>
+                    <li>Power diodes: Silicon or germanium</li> 
+                    <li>Rectifier diodes: Silicon or germanium</li>  
+                    <li>Signal diodes: Silicon or germanium</li>
+                    <li>Solar cells: Gallium arsenide or silicon</li> 
+                    <li>Microwave detectors: Gallium arsenide or germanium</li> 
+                    <li>Milli meter -wave diodes: Gallium arsenide or gallium nitride</li> 
+                    <li>The type of semiconductor that is used in a diode is essential to the functioning of the diode. The semiconductor should possess the right electrical properties to satisfy the specifications of the diode as desired.</li>
+                <h3>Name the diode which can produce coherent light</h3>
+                    <li>The diode capable of generating coherent light is referred to as a laser diode or semiconductor laser. Laser diodes are optoelectronic devices that generate coherent, monochromatic light when an electric current flows through them. They are founded on the stimulated emission of radiation principle, in which the emission of photons is induced by other photons of equal frequency.</li>
+                    <li>Laser diodes consist of semiconductor materials like gallium arsenide (GaAs), indium gallium arsenide (InGaAs), or gallium nitride (GaN). These materials possess a bandgap energy equal to the light wavelength they produce. If a forward bias voltage is applied across the laser diode, electrons from the n-type semiconductor material recombine with holes from the p-type semiconductor material, releasing the energy in the form of photons.</li>  
+                    <li>The photons that are released excite further photons of the same phase and frequency, causing the release of coherent light. The laser diode light is very directional and can be concentrated into a high-intensity beam. Laser diodes have found application in optical communications, laser pointers, barcode scanners, optical storage devices, as well as medical imaging systems.</li> 
+                         
+        <h3>examples of laser diodes and their uses are:</h3>
+                    <li>Gallium Arsenide (GaAs) Laser Diodes: GaAs laser diodes produce light in the near-infrared range (approximately 850 nm) and are used extensively in optical communications, e.g., fiber optic networks.</li>
+                    <li>Indium Gallium Arsenide (InGaAs) Laser Diodes: InGaAs laser diodes produce light in the near-infrared and visible spectrum (650-1600 nm) and find applications in laser pointers, barcode scanners, and optical storage devices.</li> 
+                    <li>Gallium Nitride (GaN) Laser Diodes: GaN laser diodes produce light in the ultraviolet spectrum (365-405 nm) and find applications in high-power applications, including medical imaging systems and industrial lasers.</li>  
+                    <li>Laser diodes have transformed all manner of technology and continue to be instrumental in their development of optical communications, medical diagnostics, industrial manufacturing, and scientific exploration.</li>
+                     
+        <h3>Which diode is used in solar cells and photometers?</h3>
+                    <li>Photodiodes are the diodes used in solar cells and photometers. They are semiconductor devices that convert light energy into electrical energy. Photodiodes are made of a p-n junction, which is a region where a p-type semiconductor (with a majority of holes) meets an n-type semiconductor (with a majority of electrons).</li>
+                    <li>When light hits the p-n junction, it forms an electron-hole pair. The electron is driven to the n-type side, and the hole is driven to the p-type side. This induces a current, which can be utilized to power a device or to detect the light intensity.</li> 
+                    <li>The photodiode used in a solar cell or photometer varies with the application. Solar cells, for instance, use silicon photodiodes, while photometers use photodiodes of other materials, including gallium arsenide or indium gallium phosphide.</li>  
+                         
+                <h3>The following are some examples of the applications of photodiodes in solar cells and photometers:</h3>
+                    <li>Solar cells: Solar cells turn sunlight into electricity. They consist of several layers of semiconductor material, one of which is a layer of photodiodes. When sunlight hits the photodiodes, it generates an electrical current that is utilized to power a device.</li>
+                    <li>Photometers: Photometers are devices that measure light intensity. Photometers find their applications in numerous fields, ranging from photography, spectroscopy to environmental monitoring. Photometers are usually equipped with a photodiode that translates light energy into an electrical signal, which is then amplified and measured.</li>  
+                         
+         <h3>Basics of Semiconductor Diodes</h3>
+                <h4>In the Electronic and Electrical Circuits, semiconductor components are of two types: </h4>
+                             Here, diodes are the primary active elements and resistors are the primary passive elements in electronic design circuits.<br>
+                             Power semiconductor diodes filed in the Defect 3d Electrical Areas of each standard semiconductor category, have exponential device current-Volatility using the semiconductor Materials.<br>
+                             
+                <h4>There are three required materials that are used in electronics:</h4> 
+                             <li>Insulators</li> 
+                             <li>semiconductors and</li>
+                             <li>conductors.</li> 
+                             
+                    <li>These materials are classifiers based on electrical phenomenon. Electrical resistivity or maybe called as electrical resistance is known as a measure of the way the material resists the passage of the electric current through it. <br>
+                             Ohm meter [Ω m] is a unit of quality of electrical resistivity. This show that electrical charge in the semiconductor flows and that the electrical resistivity of the material is low.</li>
+                     
+                    <li>Semiconductors are materials that fall somewhere between insulators and conductors when it comes to how they resist electrical flow. They aren’t quite like insulators or conductors. <br>
+                             The reason for this lies in their structure: they have only a small number of free electrons due to their atoms being closely connected in a very orderly arrangement, which we call a“crystallattice.” Common examples of semiconductors include silicon and germanium.</li>
+                             
+                    <li>Semiconductors are very important for the production of integrated components and electronic circuits. <br>
+                             Semiconductors also have high conductivity that can be easily obtained with the change in temperature and control of the concentration of doping in the fabrication process. The ability to carry electricity in semiconductor materials is significantly enhanced by introducing a specific number of impurities to the crystalline lattice, creating more free electrons than holes.</li>
+                             
+                    <li>Doping (adding impurities) → changing the properties of semiconductor materials. <br>*Doping is the method of adding impurity atoms in silicon crystal lattice, in order to alter the number of electrons and holes. <br>
+                             These atoms of impurity are referred to as dopants. Semiconductors will be classified either as n-type, or p-type, depending on the kind of doping material. They are usually classified as N-type impurities. <br>
+                             These are the elements of group 15, having five valence electrons. It occurs when N-type impurities are inserted in silicon crystal.</li>
+                        </p>
+    <p id="Characteristics_of_diode"><h3>Diode Characteristics.</h3>
+                <h3>Some of the diode characteristics are:</h3>
+                        <li>Current Equation</li>
+                        <li>DC Resistance</li> 
+                        <li>AC Resistance</li>  
+                        <li>Transition Capacitance</li>  
+                        <li>Diffusion Capacitance</li>
+                        <li>Storage Time</li>  
+                        <li>Transition Time</li>  
+                        <li>Recovery Time</li>  
+                             
+                <h3>Zener diode:</h3>
+                    <li>It is a passive device that operates on the principle of ‘Zener Breakdown’. It is a special case of normal diode similar to a forward bias condition i.e., it permits current to flow.
+                    <li>However, in Reverse Bias, the diode works in only if its applied voltage is equal to breakdown voltage known as Zener Breakdown. It is supposed to protect the other semiconductor devices from momentary voltage pulses. It acts as voltage regulator.</li>
+                     
+                <h3>Light Emitting Diode (LED)</h3>
+                    <li>These diodes are used to convert the electrical energy in to light energy. The production began for the first time in 1968. It experiences electroluminescence process in which the holes and electrons are recombined to form energy in the form of light under forward bias condition.
+                    <li>In the past, the LEDs are extremely expensive and utilized only in specific application. But now, through the years, the price of the LEDs has come down considerably. This and the fact that they are incredibly power efficient, LEDs become the primary source of light in homes, offices, streets (for street lights as well as for traffic lights), cars, cell phones.</li>
+                     
+                <h3>Schottky Diode</h3>
+                    <li>In this diode type, the junction is created by metal in contact with the semiconductor material. Because of this, the forward voltage drop is reduced to a bare minimum. The semiconductor material is N-type silicon and serves as an anode and metals like Chromium, Platinum, Tungsten etc. serves as cathode.</li>
+                    <li>Owing to metal junction, Schottky diodes possess better current conducting capabilities and thus switching time is short. Therefore, Schottky Diode possesses higher application for switching. Mostly because of metal – semiconductor junction, voltage drop is low that improves the diode performance further and decreases the loss of power. Therefore, they are implemented in high frequency rectifier application.</li>
+                         
+                <h3>Shockley Diode</h3>
+                    <li>It is one of the earliest semiconductor devices to be discovered. Shockley Diode contains four layers. It is also referred to as PNPN diode. It is equivalent to a thyristor without the gate terminal, meaning the gate terminal is isolated. Since there is no trigger input, the diode can only conduct by supplying forward voltage.</li>
+                    <li>It remains ON after it came "ON" and remains OFF after it went "OFF". The diode possesses two functional states conducting and non-conducting. During non-conducting state the diode allows current to flow with reduced voltage.</li>
+                         
+                <h3>Shockley Diode Applications</h3>
+                    <li>Trigger switches for SCR.</li>
+                    <li>Acts as relaxation oscillator.</li>
+                         
+                <h3>Tunnel diode:</h3>
+                    <li>It is employed as high-speed switch, with switching speed of the order of few nano-seconds. Because of tunneling effect it has extremely fast operation in microwave frequency range. It is a two-terminal device where concentration of dopants is too high.</li>
+                    <li> The transient response is being restricted by junction capacitance and stray wiring capacitance. Primarily utilized in microwave amplifiers and oscillators. It is used as most negative conductance device. Tunnel diodes are both electrically and mechanically tunable.</li> 
+                             
+                        
+                     
+                <h3>Tunnel Diode Applications</h3>
+                    <li>Oscillatory circuits.</li>
+                    <li>Microwave circuits.</li>
+                    <li>Resistant to nuclear radiation.</li>
+                       
+                     
+                <h3>Lazer diode:</h3>
+                    <li>Like LED where active region is created by p-n junction. Electrically laser diode is P-I-N diode where active region is in intrinsic region. Employed in fiber optic communications, barcode scanners, laser pointers, CD/DVD/Blu-ray reading and writing, Laser printing.</li>
+                     
+                    <h3>Laser Diode Types:</h3>
+                    <ol>
+                    <li>Double Heterostructure Laser: Free electrons and holes simultaneously present in the region.</li>
+                    <li>Quantum Well Lasers: lasers with greater than one quantum well are multi quantum well lasers.</li>
+                    <li>Quantum Cascade Lasers: These are heterojunction lasers which make laser action at relatively long wavelengths possible.</li>
+                    <li>Separate Confinement Heterostructure Lasers: In order to overcome the thin layer issue in quantum lasers we resort to separate confinement heterostructure lasers.</li>
+                    <li>Distributed Bragg Reflector Lasers: It can be edge emitting lasers or VCSELS.</li>
+                    </ol>
+                         
+                <h3>Avalanche diode:</h3>
+                    <li>It is a passive element operates based on principle of Avalanche Breakdown. It operates in reverse bias condition. It causes a huge current due to the ionization caused by P – N junction under reverse bias condition. These diodes are designed in such a way that they break down at certain reverse voltage to avoid the damage.
+                    </li>
+                    <h3>Zener Diode I-V Characteristics Curve</h3>
+                    <li>In the forward bias condition, zener diode is like an ideal diode with in certain current and power limits, but it's different in reverse bias condition as zener diode has very sharp avalanche characteristic at reverse breakdown voltage.<br>
+                             Zener functions predominantly in reverse bias mode by linking anode to the power supply negative terminal. Zener diodes are classified and graded by voltage at which they will conduct or begin to conduct the reverse bias current.</li>
+                         
+                     
+                <h3>Symbol of Zener diode</h3>
+                    <li>The maximum power for a zener diode is defined as Pz=VzIz max and it depends on the plan and structure of the diode. The knee of the curve is typically approximated to be 10% of Iz max, i.e., Iz min=0.1Iz max.</li>
+                         
+                     
+                <h3>I-V characteristics of Zener Diode</h3>
+                    <li>Typically these zener diodes are applied to control the voltage. After break down under reverse bias condition zener diode offers a constant output voltage even if we raise the input voltage. There are particularly two distinct mechanisms that could result in a breakdown of a zener diode.
+                     </li>
+                    <img src="zenerdiode.png" height="230px" width="350px" style="margin-left: 35%;">
+                <h3>Avalanche Breakdown</h3>
+                    <li>It is predominant above approximately 5.5 volts. This mechanism is also referred to as impact ionisation or avalanche multiplication. For reverse conduction it is necessary to visualise the phenomenon of avalanche breakdown. This process begins when a large negative bias is applied to the PN junction, sufficient energy is imparted to thermally generated minority charge carriers in the semiconductors.<br>*Consequently, the free carriers gain necessary kinetic energy to destroy the covalent bonds and generate an electric field by colliding with crystal particles. <br>*The charge carriers generated by collision are responsible for the reverse current, far beyond the usual reverse saturation current and can also have sufficient energy to contribute through collisions, generating an additional electric field and the avalanche effect by impact ionization, once a sufficiently high reverse bias is applied this process of conduction occurs very much like an avalanche: one electron can ionise several.</li> 
+                    <img src="avalanche.png" height="230px" width="350px" style="margin-left: 35%;">
+                     
+                <h3>Zener Breakdown</h3>
+                    <li>It is dominant below about 5.5 volts. This mechanism is also known as a high field emission mechanism.<br> The zener breakdown phenomenon is connected with the avalanche breakdown concept. <br>*Zener breakdown is attained by heavily doped areas in the vicinity of ohmic contact.</li>
+                    <li>It is the second way of disrupting the covalent bonds of the crystal atoms and raising the reverse bias zener diode current, to be maintained at a significantly lower specific voltage than a regular diode. The opposite voltage bias, the zener voltage, wherein this process is occurring is regulated by the diode doping density and happens whenever the field width of the depletion layer is adequate enough to hinder the covalent bonds and produce an excess number of free charge carriers by electric field generation.<br>
+                                 *The actual Zener effect in semiconductors can be described in terms of two higher energy bands are of concern. The two higher energy bands are specifically the conduction band and the valence band.</li> 
+                    <img src="zenerbreak.png" height="230px" width="350px">  
+                         </p>
+    <p id="Zener_as_a_voltage_regulator"><h3>Zener as a Voltage regulator.</h3>
+                <p><h3>Zener Diode as Voltage Regulator</h3>
+                    <li>I-V characteristics of zener diode make it suitable for application such as a voltage regulator. *A voltage stabilizer is a combination of elements that are designed to ensure the output voltage of a supply fairly remains constant.<br> Excess voltage protection is done by using zener diodes because there will be reverse current due to minority charge carriers starts flowing through the diode after the reverse bias voltage exceeds a certain value.</li>
+                             
+                    <li>Keeping the zener diode in parallel with a variable load resistance RL, ensures a constant output voltage even though the load current and the supply voltage varies. In practical circuits the simplest form of current source is a resistor.<br> The key in using the zener diode as voltage regulator is that as long as the zener diode is reverse biased, the flow of current  greater than a few micro amperes must be accompanied by a voltage greater than the Zener voltage.</li>
+                             
+                    <li>This type of arrangement of the circuit provides safety for equipment connected to terminals. This arrangement of regulator circuit is referred to as a shunt regulator in which the regulating element is placed in parallel with the load.<br>* The input voltage to the system is a few volts and as long as it is more than the desired output voltage, a stable voltage will be produced across the zener diode.</li> 
+                    <li>Usually the reverse current should not exceed normal value but, if due to any fault in circuit construction the current exceeds maximum allowable limit, the system will damage permanently. <br>*However to avoid unbalanced performance, zener diodes are used for voltage reference in many measuring instruments.<br>
+                                 As the input voltage increases, current through the zener diode increases, but the drop in voltage remains constant which is the necessary feature required for zener diodes. <br>*Therefore, reverse current in the circuit has increased, voltage drop across the resistor increases by an amount equal to the difference between the applied input voltage and the zener knee voltage of the zener diode.</li>
+                             
+                    <li>The output voltage of regulator system is fixed as the zener knee voltage of the zener diode and can be used in power devices requiring a fixed voltage of firm value. <br>*The zener diode will continue in regulating the voltage till the zener diode current falls below the minimum Iz min value in the reverse breakdown region.
+                             </li> 
+                            
+                     
+            <h3>Conclusion</h3>
+                    <li>Diodes are general-purpose semiconductor devices that may be employed for a wide range of applications. One of the most universal applications of diodes is as a rectifier. Diodes are employed to supply AC power that is converted into DC power. This makes diodes perfect to be utilized within power supplies, battery chargers, car alternators, and radio receivers. </li>
+        </div>
+    </div>
+
+    <script>
+         document.querySelectorAll(".questions a").forEach(link => {
+            link.addEventListener("click", function(event) {
+                event.preventDefault();
+                let targetId = this.getAttribute("href").substring(1);
+                let targetElement = document.getElementById(targetId);
+                
+                document.querySelectorAll(".answers h2").forEach(el => {
+                    el.classList.remove("highlight");
+                });
+
+                targetElement.scrollIntoView({ behavior: "smooth", block: "start" });
+
+                setTimeout(() => {
+                    targetElement.classList.add("highlight");
+                }, 500);
+
+                setTimeout(() => {
+                    targetElement.classList.remove("highlight");
+                }, 2000);
+            });
+        });   
+    </script>
+</body>
+</html>

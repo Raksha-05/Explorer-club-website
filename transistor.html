@@ -1,0 +1,1020 @@
+<!DOCTYPE html>
+<html lang="en"></html>
+<head>
+    <title>electroyodha.com</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transistor</title>
+    <style>
+        .mainHeader {
+        color: rgb(0, 0, 0);
+        text-align: center;
+        padding: 10px;
+        font-size: 30px;
+        font-family: 'Times New Roman', Times, serif;
+        font-weight: bolder;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        position: relative;
+        }
+        .bodyAccessButtons {
+        border: none;
+        font-weight: bold;
+        width: 150px;
+        height: 40px;
+        cursor: pointer;
+        font-family: 'Times New Roman', Times, serif;
+        }
+        .bodyAccessButtons:hover {
+        background-color: #a9a9a9c8;
+        }
+        .bodyAccessButtons:active {
+        box-shadow: 1px #666;
+        transform: translateY(2px);
+        }
+        .search-container {
+        position: absolute;
+        top: 30px;
+        right: 30px;
+        display: flex;
+        align-items: center;
+        }
+        .search-icon {
+        cursor: pointer;
+        width: 30px;
+        height: 30px;
+        border: none;
+        background: none;
+        padding: 0;
+        margin-left: 5px;
+        }
+        .search-input {
+        display: none;
+        padding: 10px;
+        font-size: 16px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        margin-left: 5px;
+        }
+        .search-container:focus-within .search-input {
+        display: inline-block;
+        }
+        .electronicComponentsStyles {
+        padding-left: 50px;
+        margin-top: 20px;
+        }
+        .networkAnalysisStyles {
+        padding: 0px;
+        margin-top: 0px;
+        }
+        .formula-container {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between; /* Important for side alignment */
+        font-size: 1.2em;
+        }
+        .formula-side {
+        width: 20%; /* Adjust width for side formulas */
+        text-align: left;
+        margin: 10px;
+        }
+        .formula-middle {
+        width: 50%; /* Adjust width for middle formulas */
+        text-align: center;
+        margin: 10px;
+        }
+        table {
+        border-collapse: collapse;
+        width: 100%;
+        }
+        th, td {
+        border: 1px solid black;
+        padding: 8px;
+        text-align: left;
+        }
+        th1 {
+        background-color: #f2f2f2;
+        }
+        .container1 {
+        display: flex;
+        justify-content: space-around;
+        padding: 20px;
+        }
+        .box {
+        border: 1px solid #ccc;
+        padding: 10px;
+        width: 300px;
+        }
+        .box h2 {
+        text-align: center;
+        }
+        body {
+        font-family: 'Times New Roman', Times, serif;
+        margin: 0;
+        padding: 0;
+        background-color: #d3d0d0;
+        }
+        .container {
+        width: 80%;
+        margin: auto;
+        text-align: center;
+        padding: 20px;
+        }
+        header {
+        background: #7e7d7d;
+        color: #fcf6f6;
+        padding: 20px;
+        text-align: center;
+        font-size: 24px;
+        }
+        .questions {
+        background: rgb(242, 240, 240);
+        padding: 20px;
+        box-shadow: 5px 5px 10px rgba(148, 49, 10, 0.1);
+        border-radius: 5px;
+        margin: 20px auto;
+        border: 2px solid rgb(244, 243, 243);
+        text-align: left;
+        }
+        .questions a {
+        display: block;
+        padding: 10px;
+        text-decoration: none;
+        color: #0c0b0b;
+        border-bottom: 1px solid #ccc;
+        }
+        .questions a:last-child {
+        border-bottom: none;
+        }
+        .questions a:hover {
+        color: #007bff;
+        }
+        .answers {
+        text-align: left;
+        background: #fff;
+        padding: 20px;
+        margin-top: 20px;
+        border-radius: 5px;
+        }
+        .highlight {
+        background-color: rgb(185, 185, 183);
+        transition: background-color 0.5s ease-in-out;
+        }
+        .ceneteredimg
+        {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="mainHeader">
+        <a href="homePage.html">
+        <img src="electroYodha.png" width="440px" height="90px" alt="">
+        </a>
+        <p style="font-family: 'Times New Roman', Times, serif; font-size: 15px; margin-top: 0;">Environment to meet the hardware</p>
+        <div class="search-container" tabindex="0">
+            <input type="text" placeholder="Search" class="search-input">
+            <button class="search-icon">
+            <img src="searchIcon.png" alt="Search" style="width: 100%; height: 100%;">
+            </button>
+        </div>
+    </div>
+    <header>
+        <h1>Transistor</h1>
+    </header>
+    <div class="container">
+    <div class="questions">
+        <a href="#Transistor">What is Transistor?</a>
+        <a href="#BJT">What is BJT?</a>
+        <a href="#Transistor_connection">Types of Transistor Connection</a>
+        <a href="#Comparision">Comparison of Transistor Connection</a>
+        <a href="#FET">What is FET?</a>
+        <a href="#Difference1">Difference between N-Channel and P-Channel FET</a>
+        <a href="#Difference2">Difference between FET and BJT</a>
+        <a href="#JFET">What is JFET?</a>
+        <a href="#MOSFET">What is MOSFET?</a>
+        <a href="#Types">Types of MOSFET</a>
+        <a href="#UJT">What is UJT?</a> 
+    </div>
+    <div class="answers">
+    <h2 id="Transistor">What is a Transistor?</h2>
+    <p>A transistor is a tiny but incredibly important electronic component that acts as both a switch and an amplifier. It is a semiconductor device that controls the flow of current between the terminals based on the voltage applied to it. Transistors are mostly made up of silicon, these materials have properties that allow them to control the flow of electricity. Other materials like Germanium can also be used. In simple words, transistors acts like a tiny electronic switch or an amplifier. Some of the applications of transistors are: Computers, Smartphones, Televisions, Radios and other electronic systems.
+    </p>
+    <h3>The three main components of a transistor</h3>
+    <p>A transistor consists of three main components: the emitter, the base and the collector.</p>
+    <p>1.	<b>Emitter:</b> The emitter supplies the charge carriers to the base. The charge carriers can be either electrons or holes. The emitter is heavily doped, it means they have high concentration of impurities to provide large number of carriers. Emitter is always forward biased with respect to base so it can supply carrier.</p>
+    <p>2.	<b>Base:</b> The primary role of base is to control the flow of charge carriers from the emitter to the collector. It is highly doped compared to the emitter and collector. </p>
+    <p>3.	<b>Collector:</b>The collector as the name suggests collects the carriers that have been supplied by the emitter and passed through the base. The collector is moderately doped. The collector is always reverse biased with respect to base.</p>
+    <div class="ceneteredimg">
+        <img src="transistor.png"  height="230px" width="350px" *style="margin-left: 35%;*">
+    </div>
+    <p><b>Types of transistor</b><br>
+        There are two types of transistors-
+    <ol>
+        <li>Bipolar Junction Transistors (BJTs)</li>
+        <li>Field Effect Transistors (FETs)</li>
+    </ol>
+    </p>
+    <h2 id="BJT">1.	Bipolar Junction Transistors (BJTs):</h2>
+    <p>BJTs use both electrons and holes for current conduction (hence bipolar). They are current-controlled devices, meaning that a small current flowing into the base terminal controls a much larger current flowing between the collector and emitter terminals. BJTs are widely used in Amplifiers (audio, radio frequency, etc.), switching circuits, and Voltage regulators.</p>
+    <p>There are mainly 2 types of BJTs: NPN and PNP.</p>
+    <p><b>a. NPN:</b>It consists of a thin layer of P-type semiconductor sandwiched between two N-type semiconductors.</p>
+    <p>Working: - By adjusting the base current, the NPN transistor regulates the movement of electrons from the emitter to the collector. When a small positive voltage is applied to the n base terminal comparable to the emitter, the base-emitter junction becomes forward biased. This will allow the electrons from the emitter to flow to the base region. Since the base region is very thin and lightly doped, most of the electrons supplied from the emitter don't recombine with the holes in the base. Instead, they are carried to the base-collector junction (which is reversed-biased) and into the collector region. A small change in the base current results in a much larger change in the collector current. This is the amplification property of the transistor. A small current supplied into the base, controls a much larger current flow from the collector to the emitter. They have three terminals: Emitter, Base and Collector.</p>
+    <div class="ceneteredimg">
+        <img src="NPN.png"  height="230px" width="350px" *style="margin-left: 35%;*">
+    </div>
+    <p><b>b. PNP:</b>Consists of a thin layer of N-type semiconductor sandwiched between two P-type semiconductors.</p>
+    <p>Working: - A PNP transistor works by essentially regulating how many holes move from the emitter to the collector, and this flow is controlled by the small current flowing through the base terminal. The emitter-base junction must be forward-biased, for a PNP transistor to conduct. This is obtained by applying a negative voltage to the base comparative to the emitter. This forward bias causes holes from the emitter to be injected into the base region. The base region is thin and lightly doped, so most of the injected holes don't recombine with electrons in the base. Instead, they are supplies across the base-collector (which is reverse-biased) and into the collector region. A small change in the base current (which is actually a flow of electrons leaving the base) results in a much larger change in the collector current (flow of holes). This is the transistor's amplification property. The conventional current flows from the emitter to the collector, opposite to the direction of electron flow but in the same direction as the holes flow. The current flows from the emitter to the collector.</p>
+    <div class="ceneteredimg">
+        <img src="PNP.png"  height="230px" width="350px" *style="margin-left: 35%;*">
+    </div>
+    <h2 id="Transistor_connection">Transistor connection:</h2>
+    <p>Transistor can be connected in circuit in following three ways-
+    </p>
+    <ol>
+        <li>Common Base</li>
+        <li>Common Emitter </li>
+        <li>Common collector</li>
+    </ol>
+    <h3>1. Common Base Connection:</h3>
+    <p>The common-base terminology is derived from the fact that the base is common to both the input and output of the configuration.</p>
+    <div class="ceneteredimg">
+        <img src="cb.png"  height="230px" width="350px" *style="margin-left: 35%;*">
+    </div>
+    <p>First Figure shows common base npn configuration and second figure shows common base pnp configuration</p>
+    <p><b>Current Amplification factor (α):</b></p>
+    <p>The ratio of change in collector current to the change in emitter current at constant VCB is known as current amplification factor.</p>
+    <p align="center"><strong>α= ∆Ic/∆IE</strong></p>
+    <p>Practical value of is less than unity, but in the range of 0.9 to 0.99.</p>
+    <p><b>Expression for Collector Current</b></p>
+    <p>Total emitter current does not reach the collector terminal, because a small portion of it constitute base current. So, <br>      IE = IB + IC</p>
+    <p>Also, collector diode is reverse biased, so very few minority carrier passes the collector-base junction which actually constitute leakage current. So, collector current constitute of portion of emitter current αIE and leakage current ICBO.</p>
+    <p align="center"><strong>IC = α IE + ICBO</strong></p>
+    <p align="center"><strong>IC = α(IC + ICBO) + ICBO</strong></p>
+    <p align="center"><strong>IC (1 – α) = α IB + ICBO</strong></p>
+    <p align="center"><strong>IC = ( α )/(1- α) IB + ICBO/(1- α)</strong></p>
+    <p><b>Characteristics of Common base configuration</b></p>
+    <p><b>Input characteristics:</b></p>
+    <ul>
+        <li>VBE vs IE characteristics is called input characteristics. </li>
+        <li>IE increases rapidly with VBE. It means input resistance is very small.</li>
+        <li>IE almost independent of VCB.</li>
+    </ul>
+    <div class="ceneteredimg">
+        <img src="ip_cb.png"  height="230px" width="350px" *style="margin-left: 35%;*">
+    </div>
+    <p><b>Output characteristics:</b></p>
+    <ul>
+        <li>VBc vs Ic characteristics is called output characteristics. </li>
+        <li>IC varies linearly with VBc, only when VBc is very small. </li>
+        <li>As, VBc increases, Ic becomes constant.</li>
+    </ul>
+    <div class="ceneteredimg">
+        <img src="op_cb.png"  height="230px" width="350px" *style="margin-left: 35%;*">
+    </div>
+    <h4>Input and output resistance of a common base configuration</h4>
+    <p><b>Input Resistance: </b>The ratio of change in emitter-base voltage to the change in emitter current is called Input Resistance.</p>
+    <p>ri = <sup>∆VBE</sup>/<sup>∆IE</sup></p>
+    <p><b>Output Resistance: </b>The ratio of change in collector-base voltage to the change in collector current is called Output Resistance.</p>
+    <p>r0 = ∆VBC/∆IC</p>
+    <h3>2. Common Emitter Connection:</h3>
+    <p>The common-emitter terminology is derived from the fact that the emitter is common to both the input and output sides of the configuration.</p>
+    <div class="ceneteredimg">
+        <img src="ce.png"  height="230px" width="350px" *style="margin-left: 35%;*">
+    </div>
+    <p>First Figure shows common emitter npn configuration and second figure shows common emitter pnp configuration.</p>
+    <p><b>Base Current amplification factor (β):</b></p>
+    <ol>
+        <li>In common emitter connection input current is base current and output current is collector current.</li>
+        <li>The ratio of change in collector current to the β change in base current is known as base current amplification factor,</li>
+    </ol>
+    β = <sup>ΔIC</sup>/<sub>ΔIB</sub><br>
+    <p>Normally only 5% of emitter current flows to base, so amplification factor is greater than 20. Usually this range varies from 20 to 500.</p>
+    <p align="center"><b>Relation Between α and β</b></p>
+    <div class="formula-container">
+        <div class="formula-side">
+            <strong>β = <sup>ΔIC</sup>/<sub>ΔIB</sub><br><br>
+            α = <sup>ΔIC</sup>/<sub>ΔIE</sub><br><br>
+            IE = IB + IC<br><br>
+            ΔIE = ΔIB + ΔIC<br><br>
+            ΔIB = ΔIE - ΔIC</strong>
+        </div>
+        <div class="formula-middle">
+            <strong>β = <sup>(ΔIC / ΔIE)</sup>/<sub>(ΔIE - ΔIC) / ΔIE</sub><br><br>
+            β = <sup>ΔIC</sup>/<sub>(ΔIE - ΔIC)</sub><br><br>
+            β = <sup>α</sup>/<sub>(1 - α)</sub></strong>
+        </div>
+    </div>
+    <p align="center"><b>Relation Between α and β</b></p>
+    <div align="center">
+        <strong>IC = α IE + ICBO<br><br>
+        IE = IB + IC = IB + (α IE + ICBO)<br><br>
+        IE (1 - α) = IB + ICBO<br><br>
+        IE = <sup>(IB)</sup> / <sup>(1 - α)</sup>+ <sup>ICBO</sup> / <sup>(1 - α)</sup><br><br>
+        IE = (β + 1) IB + (β + 1) ICBO<br><br></strong>
+    </div>
+    <p><b>Characteristics of common emitter configuration<br><br>
+        Input characteristics
+        </b>
+    </p>
+    <ul>
+        <li>VBE vs IB characteristics is called input characteristics.</li>
+        <li>IB increases rapidly with VBE. It means input resistance is very small.</li>
+        <li>IE almost independent of VCE.</li>
+        <li>IB is of the range of micro amps.</li>
+    </ul>
+    <div class="ceneteredimg">
+        <img src="ip_ce.png"  height="230px" width="350px" *style="margin-left: 35%;*">
+    </div>
+    <p><b>Output characteristics</b></p>
+    <ul>
+        <li>VCE vs Ic characteristics is called output characteristics.</li>
+        <li>IC varies linearly with VCE, only when VCE is very small.</li>
+        <li>As, VCE increases, IC becomes constant.</li>
+    </ul>
+    <div class="ceneteredimg">
+        <img src="op_ce.png"  height="230px" width="350px" *style="margin-left: 35%;*">
+    </div>
+    <p><b>Input and Output Resistance of common emitter configuration</b><br><br>
+        <b>Input Resistance:</b> The ratio of change in emitter-base voltage to the change in base current is called Input Resistance.<br>
+    <p align="center"><strong>ri = ∆VBE/∆IB</strong><br><br></p>
+    <b>Output Resistance:</b> The ratio of change in collector-emitter voltage to the change in collector current is called Output Resistance.<br>
+    <p align="center"><strong>r0 = ∆VCE/∆IC</strong><br><br></p>
+    <h3>3.	Common Collector configuration</h3>
+    <p>The common-collector terminology is derived from the fact that the collector is common to both the input and output sides of the configuration.</p>
+    <div class="ceneteredimg">
+        <img src="cc.png"  height="230px" width="350px" *style="margin-left: 35%;*">
+    </div>
+    <p><b>Current amplification factor (γ):</b>
+    <ul>
+        <li>In common emitter connection input current is base current and output current is emitter
+            current.
+        </li>
+        <li>The ratio of change in emitter current to the change in base current is known as current amplification factor in common collector configuration.</li>
+    </ul>
+    <p align="center"><strong>γ = ΔIE/ΔIB</strong></p>
+    </p>
+    <p><b>Relation between γ and α:</b></p>
+    <div class="formula-container">
+        <div class="formula-side">
+            <strong> γ = <sup>ΔIE</sup>/<sup>ΔIB</sup><br><br>
+            α = <sup>(ΔIC)</sup>/<sup>ΔIE</sup> <br><br> </strong>            
+        </div>
+        <div class="formula-middle">
+            <strong>γ = <sup>ΔIE</sup>/<sup>((ΔIE - ΔIC))</sup><br><br>
+            β = <sup>(ΔIE / ΔIE)</sup>/<sub>(ΔIE / ΔIE) -(ΔIC / IE) </sub><br><br></strong>
+        </div>
+    </div>
+    <div align="center">
+        <strong>IE = IB + IC<br><br>
+        ΔIE = ΔIB + ΔIC<br><br>
+        ΔIB = ΔIE - ΔIC<br><br> </strong>                                                           
+    </div>
+    <p><b>Expression for collector current:</b></p>
+    <div align="center">
+       <strong> β = <sup>α</sup>/<sup>((1 - α))</sup><br><br>            
+        ⸫ β + 1= <sup>α</sup>/<sup>(1 − α)  + 1  </sup> = <sup>1</sup>/<sup>(1 − α)</sup><br><br></strong>
+    </div>
+    <h2 id="Comparision"><strong>Comparision of Transistor Connection:</strong> of Transistor Connection:</h2>
+    <p></p>
+    <table>
+        <tr>
+            <th>S. No.</th>
+            <th>Characteristic</th>
+            <th>Common Base</th>
+            <th>Common Emitter</th>
+            <th>Common Collector</th>
+        </tr>
+        <tr>
+            <td>1.</td>
+            <td>Input resistance</td>
+            <td>Low (about 100 Ω)</td>
+            <td>Low (about 750 Ω)</td>
+            <td>Very high (about 750 kΩ)</td>
+        </tr>
+        <tr>
+            <td>2.</td>
+            <td>Output resistance</td>
+            <td>Very high (about 450 kΩ)</td>
+            <td>High (about 45 kΩ)</td>
+            <td>Low (about 50 Ω)</td>
+        </tr>
+        <tr>
+            <td>3.</td>
+            <td>Voltage gain</td>
+            <td>about 150</td>
+            <td>about 500</td>
+            <td>less than 1</td>
+        </tr>
+        <tr>
+            <td>4.</td>
+            <td>Applications</td>
+            <td>For high frequency applications</td>
+            <td>For audio frequency applications</td>
+            <td>For impedance matching</td>
+        </tr>
+        <tr>
+            <td>5.</td>
+            <td>Current gain</td>
+            <td>No (less than 1)</td>
+            <td>High (β)</td>
+            <td>Appreciable</td>
+        </tr>
+    </table>
+    <p><b>Transistor as a switch:</b><br>
+        When used as an electronic switch, the transistor is normally operated alternately in cut-off and saturation regions.
+    </p>
+    <div class="ceneteredimg">
+        <img src="amp.png"  height="230px" width="350px" *style="margin-left: 35%;*">
+    </div>
+    <p><b>Transistor as Amplifier:</b><br>
+        Due to the small changes in base current the collector current will mimic the input with greater amplitude.
+    </p>
+    <div class="ceneteredimg">
+        <img src="TAsAmp.png"  height="230px" width="350px" *style="margin-left: 35%;*">
+    </div>
+    <br>
+    <div class="ceneteredimg">
+        <img src="TAsAmp3.png"  height="230px" width="350px" *style="margin-left: 35%;*">
+    </div>
+    <p>Figure shows CE amplifier for npn transistor</p>
+    <ul>
+        <li>Battery VBB is connected with base in-order to make base forward biased, regardless of input ac polarity.</li>
+        <li>Output is taken across Load R.</li>
+        <li>During positive half cycle input ac will keep the emitter base junction more forward biased. So, more carrier will be emitted by emitter, this huge current will flow through load and we will find output amplified signal.</li>
+        <li>During negative half cycle input ac will keep the emitter-base junction less forward biased. So, less carrier will be emitted by emitter. Hence collector current decreases.</li>
+        <li>This results in decreased output voltage (In opposite direction).</li>
+    </ul>
+    <p><b>Transistor Load line analysis</b><br>
+        Consider common emitter npn transistor circuit shown in figure.
+    </p>
+    <ul>
+        <li>There is no input signal.</li>
+        <li>Apply KVL in the output circuit.</li>
+    </ul>
+    <div class="ceneteredimg">
+        <img src="TAsAmp2.png"  height="230px" width="350px" *style="margin-left: 35%;*">
+    </div>
+    <p align="center"><strong>VCE = VCC – ICRC</strong></p>
+    <p>(i) When the collector current I<sub>C</sub> = 0, then collector-emitter voltage is maximum and is equal to V<sub>CC</sub> i.e.<br>
+        <strong>Max. V<sub>CE</sub> = V<sub>CC</sub> - I<sub>C</sub>R<sub>C</sub><br>
+        Max. V<sub>CE</sub> = V<sub>CC</sub>  (∵ I<sub>C</sub> = 0)<br><br></strong>
+        When the collector-emitter voltage VCE = 0,<br>
+        <strong>V<sub>CE</sub> = V<sub>CC</sub> - I<sub>C</sub>R<sub>C</sub><br>
+        0 = V<sub>CC</sub> - I<sub>C</sub>R<sub>C</sub><br>
+        Max. I<sub>C</sub> = V<sub>CC</sub>/R<sub>C</sub></strong>
+    </p>
+    </p>
+    <div class="ceneteredimg">
+        <img src="loadline.png"  height="230px" width="350px" *style="margin-left: 35%;*">
+    </div>
+    <p><b>Operating point</b><br>
+        The zero signal values of IC and VCE is known as operating point.
+    </p>
+    <ul>
+        <li>It is called operating point because variation of IC takes place about this point.</li>
+        <li>It is also called quiescent point or Q-point.</li>
+        <div class="ceneteredimg">
+            <img src="operatingpoint.png"  height="230px" width="350px" *style="margin-left: 35%;*">
+        </div>
+    </ul>
+    <h2 id="FET">2. Field Effect Transistors (FETs)</h2>
+    <p>FETs use an electric field to control current flow. They are unipolar, meaning they use either electrons or holes as charge carriers, but not both. A very common type of FET is MOSFET. FETs are voltage-controlled devices. This means that the voltage applied to the gate terminal controls the current flow between the source and the drain terminal. They have three terminals: Source, Drain and Gate.</p>
+    <ol>
+        <li><b>Source:</b> The terminal from which charge carriers enter the channel.</li>
+        <li><b>Drain:</b> The terminal through which charge carriers leave the channel.</li>
+        <li><b>Gate:</b>The terminal that controls the current flow.</li>
+    </ol>
+    <div class="ceneteredimg">
+        <img src="FET.png"  height="230px" width="350px" *style="margin-left: 35%;*">
+    </div>
+    <p>There are two types of FETs: 
+    <ol>
+        <li>Junction Field-Effect Transistor (JFETs).</li>
+        <li>Metal-oxide-Semiconductor Field Effect Transistors (MOSFETs).</li>
+    </ol>
+    </p>
+    <p><b>Working: -</b></p>
+    <br>
+    <div class="container1">
+        <div class="box">
+            <h2>N Channel FET</h2>
+            <p>Source connected to -VE</p>
+            <p>Drain Connected to +ve</p>
+            <p>Gate connected to -ve (Reverse Biased)</p>
+        </div>
+        <div class="box">
+            <h2>P Channel FET</h2>
+            <p>Source connected to +VE</p>
+            <p>Drain Connected to -ve</p>
+            <p>Gate connected to +ve (Reverse Biased)</p>
+        </div>
+    </div>
+    <h2 id="Difference1">Difference between N-channel FET and P-channel FET</h2>
+    <table>
+        <tr>
+            <th class="n-channel">N Channel FET</th>
+            <th class="p-channel">P Channel FET</th>
+        </tr>
+        <tr>
+            <td class="n-channel">1. Current carriers are Electrons</td>
+            <td class="p-channel">1. Current carriers are holes</td>
+        </tr>
+        <tr>
+            <td class="n-channel">2. Mobility of electrons is almost twice that of Holes in P channel FET</td>
+            <td class="p-channel">2. Mobility of holes is poor</td>
+        </tr>
+        <tr>
+            <td class="n-channel">3. Low input Noise</td>
+            <td class="p-channel">3. More noise</td>
+        </tr>
+        <tr>
+            <td class="n-channel">4. Large Transconductance</td>
+            <td class="p-channel">4. Low Transconductance</td>
+        </tr>
+    </table>
+    <h2 id="Difference2"><strong>Difference between FET and BJT</strong></h2>
+    <table>
+        <tr>
+            <th class="fet">FET</th>
+            <th class="bjt">BJT</th>
+        </tr>
+        <tr>
+            <td class="fet">1. Uni polar device</td>
+            <td class="bjt">1. Bipolar device</td>
+        </tr>
+        <tr>
+            <td class="fet">2. Voltage controlled Device</td>
+            <td class="bjt">2. Current controlled device</td>
+        </tr>
+        <tr>
+            <td class="fet">3. High input impedance (in Mega ohms)</td>
+            <td class="bjt">3. Low input impedance</td>
+        </tr>
+        <tr>
+            <td class="fet">4. Better thermal stability</td>
+            <td class="bjt">4. Low thermal stability</td>
+        </tr>
+        <tr>
+            <td class="fet">5. High switching speeds</td>
+            <td class="bjt">5. Lower switching speeds</td>
+        </tr>
+        <tr>
+            <td class="fet">6. Less Noisy</td>
+            <td class="bjt">6. More noisy</td>
+        </tr>
+        <tr>
+            <td class="fet">7. Easy to fabricate</td>
+            <td class="bjt">7. Difficult to fabricate on IC</td>
+        </tr>
+    </table>
+    <h2 id="JFET"><strong>a. Junction Field Effect Transistor (JFETs):</strong></h2>
+    <p>The Junction Field-Effect Transistor (JFET) is a type of field-effect transistor that uses a reverse-biased p-n junction to control the flow of current in a channel. Unlike bipolar junction transistors (BJTs) which are current-controlled, JFETs are voltage-controlled. This means the voltage applied to the gate terminal controls the current flow between the source and drain terminals. JFETs are commonly used in amplifiers. They can be used as voltage-controlled switches. They are used in sensors and transducers to convert physical quantities into electrical signals. Some advantages are High impedance, low noise and gives linear output.<br>
+        <b>Working: -</b> The JFET has a channel (either n-type or p-type semiconductor) through which current flows. Surrounding this channel are regions of the opposite semiconductor type, forming p-n junctions. When a reverse bias is applied to these p-n junctions (between the gate and the channel), a depletion region forms. This depletion region is devoid of mobile charge carriers. By varying the voltage applied to the gate, the width of the depletion region is altered. An increased reverse bias widens the depletion region, effectively narrowing the conductive channel. A decreased reverse bias allows the depletion region to shrink, widening the channel. The current flowing between the source and drain is determined by the width of the conductive channel. A narrower channel restricts current flow, while a wider channel allows more current to pass.<br>
+        JFETs come in two main types: 
+    </p>
+    <p>i. <b>N-channel JFETs:</b> The channel is made of n-type semiconductor material, and current flow is primarily due to electrons.</p>
+    <p><b>Working: -</b>
+    <ol>
+        <li>Zero Gate Voltage (VGS = 0V): </li>
+        <ul>
+            <li>With no voltage applied to the gate, the depletion regions are relatively small, and the channel is wide.</li>
+            <li>Maximum current (IDSS) flows between the source and drain when a voltage (VDS) is applied.</li>
+        </ul>
+        <li>Negative Gate Voltage (VGS < 0V): </li>
+        <ul>
+            <li>Applying a negative voltage to the gate increases the reverse bias on the p-n junctions, widening the depletion regions.</li>
+            <li>This narrows the channel, reducing the current flow between the source and drain.</li>
+            <li>As the negative gate voltage increases, the channel becomes progressively narrower, and the current decreases.</li>
+        </ul>
+        <li>Pinch-Off:</li>
+        <ul>
+            <li>	At a specific negative gate voltage (the pinch-off voltage, VP), the depletion regions meet, completely closing the channel.</li>
+            <li>At this point, the current flow between the source and drain is nearly zero.</li>
+        </ul>
+        <li>Saturation Region: </li>
+        <ul>
+            <li>After the pinch off voltage is reached, the drain current becomes relatively constant, and is then said to be in the saturation region.</li>
+        </ul>
+    </ol>
+    <p><b>ii. P-channel JFETs:</b>The channel is made of p-type semiconductor material, and current flow is primarily due to holes.</p>
+    <p><b>Working: -</b>
+    <ul>
+        <li>The operation of a p-channel JFET is similar to that of an n-channel JFET, but the polarities of the voltages are reversed.</li>
+        <li>A positive gate voltage controls the width of the depletion region.</li>
+    </ul>
+    </p>
+    <p><b>JFET Parameters:</b>
+        Electrical behaviour is described in terms of the parameters of the Device. They are obtained from the characteristics. Important Parameters for FET are
+    <ol>
+        <li>DC Drain resistance</li>
+        <li>AC drain Resistance </li>
+        <li>Transconductance</li>
+    </ol>
+    1. <b>DC Drain resistance: </b>Defined as ratio of Drain to source Voltage VDS to Drain current ID. Also called static or Ohmic Resistance.<br><br>
+    <p align="center"><strong>RDS = VDS / ID</strong><br><br></p>
+    2. <b>AC Drain resistance:</b> Defined as the resistance between Drain to source when JFET is operating in Pinch off Region or saturation Region.<br><br>
+    <p align="center"><strong>rD = VDS / ID </strong>   When is VGS constant<br><br></p>
+    3. <b>Transconductance (gm):</b> It is given by the ratio of small change in drain current to the Corresponding change in the Gate to source Voltage VGS. Also known as Forward Transmittance.<br><br>
+    <p align="center"><strong>gm = ΔID  / ΔVDS</strong><br><br></p>
+    <p><b>Drain Characteristics</b><br>
+        Drain characteristics show the relation between the drain to source voltage and VDS and drain current ID.<br>
+    <div class="ceneteredimg">
+        <img src="Drainchar.png"  height="230px" width="350px" *style="margin-left: 35%;*">
+    </div>
+    <ul>
+        <li>At the Drain to source Voltage corresponding to point B Channel width reduces to a minimum value and is known as pinch off</li>
+        <li>
+            Drain current ID is given by,<br><br>
+            <p align="center"><strong>ID = IDSS (1 - VGS/VP) ²</strong><br><br></p>
+        </li>
+        <li>The device gets damaged due to avalanche Breakdown mechanism.</li>
+    </ul>
+    </p>
+    <p><b>FET Applications:</b>
+    <ul>
+        <li>Phase shift oscillators: The high input impedance of FET is especially valuable in phase shift oscillator to minimize the loading effect.</li>
+        <li>In voltmeters: The high input impedance of FET is useful in voltmeters to act as an input stage.</li>
+        <li>As a buffer amplifier which isolates the preceding stage from the following stage.</li>
+        <li>FET has low noise operation. So it is used in RF amplifiers in FM tuners and communication equipment.</li>
+        <li>FET has low input capacitance, so it is used in cascade amplifiers in measuring and test equipment.</li>
+        <li>Since FET is a voltage controlled device, it is used as a voltage variable resistor in operational amplifiers and tone controls.</li>
+        <li>FET has low inner modulation distortion. So it is used in mixer circuits in FM and TV receivers, and communication equipment.</li>
+        <li>Since it is low-frequency drifts, it is used in oscillator circuits.</li>
+    </ul>
+    </p>
+    <p><b>Disadvantages of BJT over FET</b>
+    <ul>
+        <li>Lower Gain-Bandwidth: BJTs often amplify better at high frequencies.</li>
+        <li>Slower Switching: BJTs can switch faster. </li>
+        <li>Lower Transconductance: FETs may have less gain in some amplifiers. </li>
+        <li>Static Sensitivity: MOSFETs are easily damaged by static. </li>
+        <li>Power Limitations: Some BJTs handle very high power better.</li>
+    </ul>
+    </p>
+    <h2 id="MOSFET"><strong>b.	Metal-oxide-Semiconductor Field Effect Transistors (MOSFETs):</strong></p></h2>
+    <p>Like other FETs, the MOSFET's operation is based on controlling the conductivity of a channel by applying an electric field. A key characteristic is the insulated gate, typically separated from the channel by a thin layer of silicon dioxide (or another insulating material). This insulation gives the MOSFET a very high input impedance. The voltage applied to the gate terminal controls the flow of current between the source and drain terminals. MOSFETs are the building blocks of digital integrated circuits, including microprocessors and memory chips. They are used in power electronics for switching applications due to their ability to handle high currents and voltages. MOSFETs can also be used as amplifiers. Some advantages are High input impedance, low power consumption and Scalable.
+    <ul>
+        <li>MOSFET is an important semiconductor device and is widely used in many circuit application.</li>
+        <li>The input impedance of a MOSFET is much more than that if a FET because of very small leakage current.</li>
+        <li>MOSFETs has much greater commercial Importance than JFET.</li>
+        <li>The MOSFET can be used in any of the circuits covered for the FET.</li>
+        <li>Therefore all the equations apply equally well to the MOSFET and FET in amplifier connections.</li>
+        <li>MOSFETs uses a metal gate electrode (instead of p-n junction in JFET), separated from the semi-conductor by an Insulating thin layer SiO2 to modulate the resistance of the conduction channel.</li>
+        <li>It is also called as insulated gate FET (IGFET).</li>
+        <li>MOSFETs operates both in the depletion mode as well as the enhancement mode.</li>
+    </ul>
+    </p>
+    <p><b>Circuit symbols of MOSFET</b><br>
+    <div class="ceneteredimg">
+        <img src="MOSFET.png"  height="230px" width="350px" *style="margin-left: 35%;*">
+        <img src="MOSFET1.png"  height="230px" width="350px" *style="margin-left: 35%;*">
+    </div>
+    </p>
+    <p><b>Differences between FET and MOSFET</b>
+    <ul>
+        <li>There is only a single p-region. This is called substrate.</li>
+        <li>A thin layer of metal oxide is deposited over the left side of the channel. A metallic gate is deposited over the oxide layer. As silicon dioxide is an insulator, therefore a gate is insulated from the channel. For this reason MOSFET is sometimes called insulated gate FET.</li>
+    </ul>
+    </p>
+    <h2 id="sTypes"><strong>Types of MOSFET:</strong></h2>
+    i.	<b>N-channel MOSFET (NMOS):</b> Uses electrons as charge carriers. <br>  
+    ii.	<b>P-channel MOSFET (PMOS):</b> Uses holes as charge carriers.  <br> 
+    iii.	<b>Enhancement-mode MOSFET:</b> Normally off; requires a gate voltage to create a channel. <br>
+    iv.	<b>Depletion-mode MOSFET:</b> Normally on; a gate voltage is needed to deplete the channel. <br>
+    v.	<b>CMOS (Complementary MOS):</b> A common configuration that uses both NMOS and PMOS transistors to create logic gates with very low power consumption.<br></p>
+    <h3><b>i.	N-channel MOSFET (NMOS):</b><br></h3>
+    <p>An N-channel MOSFET (NMOS) is a fundamental type of Metal-Oxide-Semiconductor Field-Effect Transistor that utilizes electrons as the primary charge carriers. The "N-channel" designation indicates that the conductive channel formed between the source and drain is composed of n-type semiconductor material. This channel is created within a p-type substrate. NMOS transistors can be either enhancement-mode or depletion-mode -
+    </p>
+    <ul>
+        <li><b>Enhancement-mode NMOS:</b>These are the most common. They are normally "off" (no current flow) when the gate voltage is zero. A positive voltage applied to the gate creates the n-channel, allowing current to flow.</li>
+        <li><b>Depletion-mode NMOS:</b>These are normally "on" when the gate voltage is zero. A negative voltage applied to the gate depletes the channel, reducing or stopping current.</li>
+    </ul>
+    <p><b>Working: -</b> 
+    <ul>
+        <li>When a positive voltage is applied to the gate, an electric field is created.</li>
+        <li>This field attracts free electrons from the p-type substrate to the region beneath the gate, forming an n-type channel.</li>
+        <li>With the channel established, current can flow between the source and drain when a voltage is applied between them.</li>
+    </ul>
+    </p>
+    <h3><b>ii.	P-channel MOSFET (PMOS):</b>  <br></h3>
+    <p> A P-channel MOSFET (PMOS) is a type of MOSFET where the channel is formed by holes, which are positive charge carriers. The "P-channel" designation signifies that the conductive channel created between the source and drain is composed of p-type semiconductor material. This channel is formed within an n-type substrate.   A crucial difference from NMOS is that PMOS transistors are activated by a negative voltage applied to the gate. Specifically, to turn a PMOS on, the gate voltage must be lower than the source voltage. The primary charge carriers in a PMOS transistor are holes. Holes have lower mobility than electrons, meaning PMOS transistors generally have slower switching speeds compared to NMOS transistors.
+    </p>
+    <p><b>Working: -</b>
+    <ul>
+        <li>When a sufficiently negative voltage is applied to the gate of a PMOS transistor, it creates an electric field that repels electrons and attracts holes from the n-type substrate to the region beneath the gate.</li>
+        <li>This accumulation of holes forms a p-type channel, allowing current to flow between the source and drain.</li>
+        <li>The amount of current flow is controlled by the magnitude of the negative gate voltage.</li>
+    </ul>
+    </p>
+    <h3><b>iii.	Enhancement-mode MOSFET:</b></h3>
+    <p> An enhancement-mode MOSFET is a type of MOSFET that is normally "off" when the gate-source voltage (Vgs) is zero. Unlike depletion-mode MOSFETs, enhancement-mode MOSFETs do not have a built-in channel. This means that when there is no voltage applied to the gate, there is no conductive path between the source and drain. Applying a voltage to the gate creates an electric field that induces a conductive channel in the semiconductor material. In an N-channel enhancement-mode MOSFET, a positive gate voltage attracts electrons to form an N-type channel. In a P-channel enhancement-mode MOSFET, a negative gate voltage attracts holes to form a P-type channel. A certain minimum gate voltage, called the threshold voltage, is required to create a conductive channel. Once the gate voltage exceeds the threshold voltage, the MOSFET begins to conduct. Enhancement-mode MOSFETs are the most common type of MOSFET and are widely used in digital logic circuits, including microprocessors, memory chips, and other integrated circuits. They are also used in various switching applications.
+    </p>
+    <p><b>a.	N-Channel Enhancement MOSFET:</b>
+        An N-channel MOSFET (Metal-Oxide-Semiconductor Field-Effect Transistor) is a type of transistor that uses an electric field to control the flow of current.
+    <div class="ceneteredimg">
+        <img src="NMosfet.png"  height="230px" width="350px" *style="margin-left: 35%;*">
+    </div>
+    </p>
+    <p>
+    <ul>
+        <b>Working:</b><br>
+        <div class="ceneteredimg">
+            <img src="NMosfet1.png"  height="230px" width="350px" *style="margin-left: 35%;*">
+        </div>
+        <li>It consists of a lightly doped p type substrate in to which two heavily doped n type material are diffused.  </li>
+        <li>The surface is coated with a layer of silicon dioxide (SiO2).</li>
+        <li>Holes are cut through the SiO2 to make contact with n-type blocks.</li>
+        <li>Metal (Al) is deposited through the Holes to form drain and source terminals.</li>
+        <li>The surface area between drain and source a metal plate is deposited from which gate terminal is taken out.
+        </li>
+        <li>Gate is insulated from the body of FET so it is called insulated gate FET (IGFET).</li>
+        <li>Structurally there exists no channel between source and drain so MOSFET sometimes called as N-channel enhancement type.</li>
+        <li>Because a thin layer of P-type substrate touching the metal oxide film provides channel for electrons and hence acts like N-type material.</li>
+        <li>Drain is made positive with respect to the source and no potential is applied to the gate as shown in figure.</li>
+        <li>The two n-blocks and p-type substrate form back to back pn junctions connected by the Resistance of the p-type material.</li>
+        <li>Both the junctions cannot be forwarded at the same time so small drain current order of few nano amperes flows.</li>
+        <li>So MOSFET is cut off when gate source voltage is zero.</li>
+        <li>That is why it is called normally- OFF MOSFET.</li>
+        <li>The gate is made positive with respect to source substrate as shown in figure.</li>
+        <li>A channel of electrons (n channel) is formed in between the source and drain regions.</li>
+        <li>Behaves as a capacitor with gate metal acting as one electrode, upper surface of the substrate as other electrode and sio2 layer as dielectric medium.</li>
+        <li>When positive voltage is applied to gate the capacitor begin to charge.</li>
+        <li>Consequently positive charges appears on the gate and negative charges appears in the substrate between the drain and source.</li>
+        <li>The n-channel thus formed is called induced n-channel or n-type inversion layer.</li>
+        <li>As V GS increases, no. electrons in the channel increases, ID increases.</li>
+        <li>The minimum gate source voltage which produces then induced n-channel is called threshold voltage VGS (th).when VGS < VGS (th), ID=0.</li>
+        <li>Drain current starts only VGS >VGS (th).</li>
+        <li>For a given value of VDS as VGS is increased, more and more electrons accumulate under the gate and ID increases.</li>
+        <li>So the conductivity of the channel is enhanced by the positive bias on the gate, the device is known as enhancement mode MOSFET.</li>
+        <li>The n-channel MOSFET can never operate with a negative gate voltage.</li>
+    </ul>
+    </p>
+    <p><b>b. P-Channel Enhancement MOSFET:</b><br>
+        A P-channel MOSFET (Metal-Oxide-Semiconductor Field-Effect Transistor) is a type of MOSFET where the channel between the source and drain terminals is made of P-type semiconductor material.
+    <div class="ceneteredimg">
+        <img src="PMosfet.png"  height="230px" width="350px" *style="margin-left: 35%;*">
+    </div>
+    </p>
+    <p><b>Construction:</b><br>  
+    <div class="ceneteredimg">
+        <img src="PMosfet1.png"  height="230px" width="350px" *style="margin-left: 35%;*">
+    </div>
+    <ul>
+        <li>Holes are cut into this SiO2 layer for making contact with p+ source and drain regions.</li>
+        <li>On the SiO2 layer, a metal (aluminium) layer is overlaid covering the entire channel region from source to drain.</li>
+        <li>This aluminium layer constitutes the gate.</li>
+        <li>The area of MOSFET is typically 5 square mills or less. </li>
+        <li>This area is extremely small being only about 5% of the area required for a bipolar junction transistor.</li>
+        <li>A parallel plate capacitor is formed with the metal areas of the gate and the semiconductor channel acting as the electrodes of the capacitor.</li>
+        <li>The oxide layer acts as the dielectric between the electrodes.</li>
+    </ul>
+    </p>
+    <p><b>Working:</b>
+    <ul>
+        <li>The substrate will be connected to the common terminal i.e., to the ground terminal. </li>
+        <li>A negative potential will be applied to the gate.</li>
+        <li>This results in the formation of an electric field normal the SiO2.</li>
+        <li>This electric field originates from the induced positive charges on the semiconductor side on the lower surface of the SiO2 layer.</li>
+        <li>The induced positive charge become minority carriers in the n-type of substrate.</li>
+    </ul>
+    </p>
+    <p><b>Drain characteristics</b><br>
+        It is observed that the drain current has been enhanced on application of negative gate voltage.
+    <ul>
+        <li>This is the reason for calling it as enhancement MOSFET.</li>
+        <li>By increasing the gate potential, pinch off voltage and drain currents are increased.</li>
+        <li>The curves are similar to drain characteristics of JFET.</li>
+    </ul>
+    <div class="ceneteredimg">
+        <img src="dc.png"  height="230px" width="350px" *style="margin-left: 35%;*">
+    </div>
+    </p>
+    <h3><b>iv. Depletion-mode MOSFET:</b><br><br></h3>
+    <p> A depletion-mode MOSFET is a type of MOSFET that is normally "on" when the gate-source voltage (Vgs) is zero. A depletion-mode MOSFET has a physically implanted channel during manufacturing. This means that even with no voltage applied to the gate, there is a conductive path between the source and drain. To reduce or stop the current flow, a voltage is applied to the gate that "depletes" the channel of charge carriers. In an N-channel depletion-mode MOSFET, a negative gate voltage repels electrons from the channel, reducing its conductivity. In a P-channel depletion-mode MOSFET, a positive gate voltage repels holes from the channel.
+    </p>
+    <div class="ceneteredimg">
+        <img src="DeplitionMosfet.png"  height="230px" width="350px" *style="margin-left: 35%;*">
+    </div>
+    <p><b>Working: -</b><br>
+    <div class="ceneteredimg">
+        <img src="DepltionMosfet1.png"  height="230px" width="350px" *style="margin-left: 35%;*">
+    </div>
+    <ul>
+        <li>Negative gate operation of a depletion MOSFET is called Its depletion mode Operation</li>
+        <li>When Vgs =0 electrons can flow freely from source to drain through the conducting channel. Since a channel exists between drain & source, Id flows even when Vgs=0.</li>
+        <li>It is also known as normally – ON MOSFET.</li>
+        <li>When negative voltage is applied to the gate as shown.</li>
+        <li>In Fig positive charges are induced in the channel by capacitor action.</li>
+        <li>The induced positive charges make the channel less conductive and drain current decreases as V GS is made more negative.</li>
+        <li>With negative voltage a depletion MOSFET behave like JFET.</li>
+        <li>When positive voltage is applied to the gate free electrons are Induced channel.</li>
+        <li>This enhances the conductivity of the channel so increasing amount of current between terminals.</li>
+        <li>Since the action of negative voltage on gate is to deplete the channel of free n-type charge carriers so named as depletion MOSFET.</li>
+    </ul>
+    </p>
+    <p><b>Drain characteristics</b><br>
+    <div class="ceneteredimg">
+        <img src="DrainChar1.png"  height="230px" width="350px" *style="margin-left: 35%;*">
+    </div>
+    <ul>
+        <li>When the gate source voltage is zero considerable drain current flows.</li>
+        <li>When the gate is applied with negative voltage, positive charge are induced in the n channel through the SiO2 layer of the gate capacitor. </li>
+        <li>The conduction in n channel FET is due to electrons i.e., the majority carriers.</li>
+        <li>Therefore the induced positive charges make the n-channel less conductive.</li>
+        <li>The drain current therefore gets reduced with increase in the gate bias voltage.</li>
+        <li>The distribution of charges in the channel results in depletion of majority carriers.</li>
+        <li>That is why this type of FET is called depletion MOSFET.</li>
+        <li>The voltage drop due to the drain current causes the channel region nearer to the drain to be more depleted than the region due to the source.</li>
+        <li>The depletion MOSFET can also be operated in enhancement mode simply by applying a positive voltage to the gate.</li>
+    </ul>
+    </p>
+    <p><b>Comparison of MOSFET and JFET</b></p>
+    <br><br><br>
+    <table>
+        <tr>
+            <th>Sl no</th>
+            <th>JFET</th>
+            <th>MOSFET</th>
+        </tr>
+        <tr>
+            <td>1.</td>
+            <td>JFET Gate is not insulated from the channel</td>
+            <td>MOSFET or IGFET is insulated from the channel</td>
+        </tr>
+        <tr>
+            <td>2.</td>
+            <td>Channel and gate forms two pn junctions</td>
+            <td>Channel and gate forms parallel plate capacitor.</td>
+        </tr>
+        <tr>
+            <td>3.</td>
+            <td>There are only 3 leads</td>
+            <td>There are 4 leads</td>
+        </tr>
+        <tr>
+            <td>4.</td>
+            <td>Can be operated in depletion mode only</td>
+            <td>Can be operated in both depletion and enhancement mode</td>
+        </tr>
+        <tr>
+            <td>5.</td>
+            <td>Input impedance is high</td>
+            <td>Input impedance is very high</td>
+        </tr>
+        <tr>
+            <td>6.</td>
+            <td>Signal handling capacity is less</td>
+            <td>Signal handling capacity is more</td>
+        </tr>
+        <tr>
+            <td>7.</td>
+            <td>Gate current is more</td>
+            <td>Gate current is very less</td>
+        </tr>
+        <tr>
+            <td>8.</td>
+            <td>Fabrication is complex and costly</td>
+            <td>Easy to fabricate and cheap.</td>
+        </tr>
+    </table>
+    <p><b>Advantages of MOSFET over JFET</b>
+    <ul>
+        <li>The insulated gate in MOSFET s result in much greater input impedance than that of JFET.</li>
+        <li>Inter electrode capacitance are independent of bias voltage and these capacitances are smaller in case of MOSFETs than JEFT.</li>
+        <li>It is easier to fabricate MOSFET than JFET.</li>
+        <li>MOSFET has no gate diode. This makes it possible to operate with +ve or –ve gate voltages.</li>
+    </ul>
+    </p>
+    <p><b>Applications of MOSFETs</b>
+    <ul>
+        <li>Because of higher input resistance, the enhancement type MOS devices have been used as micro-resistor in integrated micro-circuits.</li>
+        <li>For electrometer circuits where exceptionally low currents are to be measured MOSFETs are most nearly ideal.</li>
+        <li>MOSFET s are very small in size .which make them suitable for highly complex digital arrays.</li>
+        <li>MOSFET is used for switching and amplifying electronics signals in the electronic devices.</li>
+        <li>It is used as an inverter.</li>
+        <li>It can be used in digital circuit.</li>
+        <li>MOSFET can be used as a high frequency amplifier.</li>
+        <li>It can be used as a passive element e.g. resistor, capacitor and inductor.</li>
+        <li>It can be used in brushless DC motor drive.</li>
+        <li>It can be used in electronic DC relay.</li>
+        <li>It is used in switch mode power supply (SMPS).</li>
+    </ul>
+    </p>
+    <h3><b>v. CMOS (Complementary MOS):</b><br></h3>
+    <p>CMOS, or Complementary Metal-Oxide-Semiconductor, is a technology that's fundamental to modern digital electronics. CMOS technology uses both N-channel MOSFETs (NMOS) and P-channel MOSFETs (PMOS) in a complementary configuration. This means they work together in a way that minimizes power consumption. The key advantage of CMOS is its very low static power consumption. In a stable state (not switching), one of the MOSFETs is always off, which greatly reduces the flow of current. CMOS is the dominant technology for building digital logic circuits, including: Microprocessors, Memory chips (like RAM) and Microcontrollers.
+    </p>
+    <div class="ceneteredimg">
+        <img src="CMOS.png"  height="230px" width="350px" *style="margin-left: 35%;*">
+    </div>
+    <p><b>Key Features and Operation:</b>
+    <ul>
+        <li><b>Complementary Transistors: </b></li>
+        <ul>
+            <li>NMOS transistors conduct well when their gate voltage is high (logic 1).</li>
+            <li>PMOS transistors conduct well when their gate voltage is low (logic 0).</li>
+        </ul>
+        <li><b>Low Power Consumption:</b> </li>
+        <ul>
+            <li>The complementary arrangement is the key to CMOS's low power consumption.</li>
+            <li>In a stable state (either logic 0 or logic 1), one of the transistors is always off. This minimizes the flow of current between the power supply and ground, resulting in very low static power dissipation.</li>
+            <li>Power is primarily consumed during switching, when both transistors momentarily conduct.</li>
+        </ul>
+        <li><b>Basic Building Block: The CMOS Inverter: </b></li>
+        <ul>
+            <li>The simplest CMOS circuit is the inverter, which consists of one NMOS and one PMOS transistor.</li>
+            <li>When the input is high (logic 1), the NMOS is on and the PMOS is off, pulling the output low (logic 0).</li>
+            <li>When the input is low (logic 0), the PMOS is on and the NMOS is off, pulling the output high (logic 1).</li>
+        </ul>
+        <li><b>Logic Gates:</b></li>
+        <ul>
+            <li>More complex logic gates (like NAND and NOR gates) are created by combining multiple NMOS and PMOS transistors in specific configurations.</li>
+            <li>The complementary nature of CMOS ensures that these gates also have low power consumption.</li>
+        </ul>
+    </ul>
+    </p>
+    <div class="ceneteredimg">
+        <img src="KeyFeature.png"  height="230px" width="350px" *style="margin-left: 35%;*"> 
+    </div>
+    <p>
+        <strong>
+    <h2 id="UJT">Unit Junction transistor</strong></h2></p>             
+    <ul>
+        <li>The UJT as the name implies, is characterized by a single pn junction.</li>
+        <li>It exhibits negative resistance characteristic that makes it useful in oscillator circuits.</li>
+        <li>With only one p-n junction, the device is really a form of diode because two base terminal are taken from one section of the diode this device is also called double-based diode.</li>
+        <li>The emitter is heavily doped the n-region, is lightly doped for this reason the resistance between the base terminals is very high (5to10 k ohms) when emitter lead is open.</li>
+    </ul>
+    </p>
+    <div class="ceneteredimg">
+        <img src="UJT.png"  height="230px" width="350px" *style="margin-left: 35%;*">
+    </div>
+    <br>
+    <div class="ceneteredimg">
+        <img src="UJT1.png"  height="230px" width="350px" *style="margin-left: 35%;*">
+    </div>
+    <p><b>Equivalent circuit of UJT</b><br>
+    <ul>
+        <li>The PN junction behaves like a diode.</li>
+        <li>The lightly doped silicon bar has high resistance can be represented by two resistors connected in series RB1 and R B2.</li>
+        <li>The Resistance offered by N-type bar between Base-1 and Emitter is referred as R B1.</li>
+        <li>The Resistance offered by N-type bar between Base-2 and Emitter is referred as R B2.</li>
+        <li>The Resistance of N-type bar is known as Base spreading resistance RBB.</li>
+        <li>R BB = RB1 + RB2.</li>
+    </ul>
+    </p>
+    <p><b>Intrinsic stand of ratio</b><br>
+    <ul>
+        <li>The intrinsic stand-off ratio is denoted by η.</li>
+        <li>η = RB1 / (RB1 + RB2)</li>
+        <li>The intrinsic stand-off ratio is the property of a UJT is always less than unity.</li>
+        <li>Typical range of η is lies between 0.5 to 0.8.</li>
+    </ul>
+    </p>
+    <p><b>Applications of UJT</b>
+    <ul>
+        <li>Phase control.</li>
+        <li>Relaxation oscillator.</li>
+        <li>Timing circuits.</li>
+        <li>Switching.</li>
+        <li>Pulse generation.</li>
+        <li>Sine wave generator. </li>
+        <li>Voltage or current regulator supplies.</li>
+    </ul>
+    </p>
+    <p><b>Features of UJT</b><br>
+    <ul>
+        <li>A stable triggering voltage i.e., a fixed fraction of applied inter base voltage VBB.</li>
+        <li>A very low value of triggering current.</li>
+        <li>A high pulse current capability.</li>
+        <li>	A negative resistance characteristic.</li>
+        <li>Low cost.</li>
+    </ul>
+    </p>
+    <script>
+        document.querySelectorAll(".questions a").forEach(link => {
+           link.addEventListener("click", function(event) {
+               event.preventDefault();
+               let targetId = this.getAttribute("href").substring(1);
+               let targetElement = document.getElementById(targetId);
+               
+               document.querySelectorAll(".answers h2").forEach(el => {
+                   el.classList.remove("highlight");
+               });
+        
+               targetElement.scrollIntoView({ behavior: "smooth", block: "start" });
+        
+               setTimeout(() => {
+                   targetElement.classList.add("highlight");
+               }, 500);
+        
+               setTimeout(() => {
+                   targetElement.classList.remove("highlight");
+               }, 2000);
+           });
+        });   
+    </script>
+</body>
+</html>

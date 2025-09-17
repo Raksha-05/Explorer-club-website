@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html>
+   <head>
+      <title>electroyodha.com</title>
+      <style>
+         .mainHeader {
+         color: rgb(0, 0, 0);
+         text-align: center;
+         padding: 10px;
+         font-size: 30px;
+         font-family: 'Times New Roman', Times, serif;
+         font-weight: bolder;
+         display: flex;
+         flex-direction: column;
+         align-items: center;
+         position: relative;
+         }
+         .bodyAccessButtons {
+         border: none;
+         font-weight: bold;
+         width: 150px;
+         height: 40px;
+         cursor: pointer;
+         font-family: 'Times New Roman', Times, serif;
+         }
+         .bodyAccessButtons:hover {
+         background-color: #a9a9a9c8;
+         }
+         .bodyAccessButtons:active {
+         box-shadow: 1px #666;
+         transform: translateY(2px);
+         }
+         .search-container {
+         position: absolute;
+         top: 30px;
+         right: 30px;
+         display: flex;
+         align-items: center;
+         }
+         .search-icon {
+         cursor: pointer;
+         width: 30px;
+         height: 30px;
+         border: none;
+         background: none;
+         padding: 0;
+         margin-left: 5px;
+         }
+         .search-input {
+         display: none;
+         padding: 10px;
+         font-size: 16px;
+         border: 1px solid #ccc;
+         border-radius: 5px;
+         margin-left: 5px;
+         }
+         .search-container:focus-within .search-input {
+         display: inline-block;
+         }
+         .electronicComponentsStyles {
+         padding-left: 50px;
+         margin-top: 20px;
+         }
+         .networkAnalysisStyles {
+         padding: 0px;
+         margin-top: 0px;
+         }
+         .clickable {
+         cursor: pointer;
+         }
+         .question p:hover{
+         color: #007bff;
+         }
+         .spacer {
+         height: 0px; /* Space to create scroll effect */
+         }
+         .head{
+         background: #6b6868;
+         color: #fcf6f6;
+         padding: 50px;
+         text-align: center;
+         font-size: 56px;
+         font-weight: bold;
+         margin-top: 0;
+         margin-bottom: 0;
+         }
+         .targetParagraph{
+         text-align: left;
+         background: #fff;
+         padding: 20px;
+         margin-top: 20px;
+         border-radius: 5px;
+         cursor: pointer;
+         }
+         .targetParagraph1{
+         text-align: left;
+         background: #fff;
+         padding: 20px;
+         margin-top: 20px;
+         border-radius: 5px;
+         cursor: pointer;
+         }
+         .targetParagraph2{
+         text-align: left;
+         background: #fff;
+         padding: 20px;
+         margin-top: 20px;
+         border-radius: 5px;
+         cursor: pointer;
+         }
+         .targetParagraph3{
+         text-align: left;
+         background: #fff;
+         padding: 20px;
+         margin-top: 20px;
+         border-radius: 5px;
+         cursor: pointer;
+         }
+         .targetParagraph4{
+         text-align: left;
+         background: #fff;
+         padding: 20px;
+         margin-top: 20px;
+         border-radius: 5px;
+         cursor: pointer;
+         }
+         .targetParagraph5{
+         text-align: left;
+         background: #fff;
+         padding: 20px;
+         margin-top: 20px;
+         border-radius: 5px;
+         cursor: pointer;
+         }
+         .targetParagraph6{
+         text-align: left;
+         background: #fff;
+         padding: 20px;
+         margin-top: 20px;
+         border-radius: 5px;
+         cursor: pointer;
+         }
+         .targetParagraph7{
+         text-align: left;
+         background: #fff;
+         padding: 20px;
+         margin-top: 20px;
+         border-radius: 5px;
+         cursor: pointer;
+         }
+         .question{
+         background: rgb(242, 240, 240);
+         padding: 20px;
+         box-shadow: 5px 5px 10px rgba(148, 49, 10, 0.1);
+         border-radius: 5px;
+         margin: 20px auto;
+         border: 2px solid rgb(244, 243, 243);
+         text-align: left;
+         margin-top: 0;
+         }
+         .container {
+         width: 80%;
+         margin: 0;
+         text-align: center;
+         padding: 20px;
+         }
+         body{
+         font-family: 'Times New Roman', Times, serif;
+         margin: 0;
+         padding: 0;
+         background-color: #d3d0d0;
+         }
+         .answer{
+         background-color: white;
+         }
+      </style>
+      <script>
+         function scrollToParagraph() {
+         document.getElementById('targetParagraph').scrollIntoView({ behavior: 'smooth' });
+         }
+         function scrollToParagraph1() {
+         document.getElementById('targetParagraph1').scrollIntoView({ behavior: 'smooth' });
+         }
+         function scrollToParagraph2() {
+         document.getElementById('targetParagraph2').scrollIntoView({ behavior: 'smooth' });
+         }
+         function scrollToParagraph3() {
+         document.getElementById('targetParagraph3').scrollIntoView({ behavior: 'smooth' });
+         }
+         function scrollToParagraph4() {
+         document.getElementById('targetParagraph4').scrollIntoView({ behavior: 'smooth' });
+         }
+         function scrollToParagraph5() {
+         document.getElementById('targetParagraph5').scrollIntoView({ behavior: 'smooth' });
+         }
+         function scrollToParagraph6() {
+         document.getElementById('targetParagraph6').scrollIntoView({ behavior: 'smooth' });
+         }
+         function scrollToParagraph7() {
+         document.getElementById('targetParagraph7').scrollIntoView({ behavior: 'smooth' });
+         }
+         
+      </script>
+   </head>
+   <body>
+      <div class="mainHeader">
+         <a href="homePage.html">
+         <img src="electroYodha.png" width="440px" height="90px" alt="">
+         </a>
+         <p style="font-family: 'Times New Roman', Times, serif; font-size: 15px; margin-top: 0;">Environment to meet the hardware</p>
+         <div class="search-container" tabindex="0">
+            <input type="text" placeholder="Search" class="search-input">
+            <button class="search-icon">
+            <img src="searchIcon.png" alt="Search" style="width: 100%; height: 100%;">
+            </button>
+         </div>
+      </div>
+      <div>
+      <p class="head">Electroactive polymers actuators</p>
+      <div style=" margin-left: 100px; margin-right:100px;">
+         <p style="font-size: 16px;" class="container">
+         <div class="question">
+            <p><span class="clickable" onclick="scrollToParagraph()">What are Electroactive Polymers (EAPs)? </span></p>
+            <div class="spacer"></div>
+            <hr style="margin: 0;">
+            <p><span class="clickable" onclick="scrollToParagraph1()"> Types of EAP Actuators?</span></p>
+            <div class="spacer"></div>
+            <hr style="margin: 0;">
+            <p><span class="clickable" onclick="scrollToParagraph2()"> Key Properties and Advantages of EAP Actuators ?</span></p>
+            <div class="spacer"></div>
+            <hr style="margin: 0;">
+            <p><span class="clickable" onclick="scrollToParagraph3()">Applications of EAP Actuators ?</span></p>
+            <div class="spacer"></div>
+            <hr style="margin: 0;">
+            <p><span class="clickable" onclick="scrollToParagraph4()"> Challenges and Future Directions </span></p>
+            <div class="spacer"></div>
+            <hr style="margin: 0;">
+         </div>
+         <div style="background-color: white;padding-left: 30px;padding-top: 30px;padding-bottom: 30px;">
+            <p id="targetParagraph">
+            <p style="font-weight: bold;font-size: 18px">What are Electroactive Polymers (EAPs)? </p>
+            <ul>
+               <br>- Definition: EAPs are a class of smart materials that exhibit shape or size changes in 
+               response to an applied electric field. 
+               <br>- Function: They act as actuators, converting electrical energy into mechanical work or 
+               movement. 
+               <br>- Analogy: Often referred to as "artificial muscles" due to their ability to mimic biological 
+               muscle movement.
+               <br> - History: EAPs were first discovered in the 1960s, but significant advancements have been 
+               made in recent years.
+               <img src="EAPSS.png"height="230px" width="350px" style="margin-left:35%;">
+            </ul>
+            </p>
+            <p id="targetParagraph1">
+            <p style="font-weight: bold;font-size: 18px">Types of EAP Actuators?</p>
+            <ul>
+               <br> Types of EAP Actuators - Ionic Polymer Metal Composites 
+               <br>(IPMC): - Bend when a low voltage current is applied, using ion migration within the polymer.
+               <br> - Typically made from a polymer membrane with metal electrodes. 
+               <br>- 
+               <h3>Applications: </h3>
+               hrobotics, prosthetics, and biomedical devices. 
+               <br>- Dielectric Elastomers: - Known for large strain capabilities and fast response times, using electrostatic forces.
+               <br> - Typically made from a polymer film with compliant electrodes. 
+               <br>- Applications: actuators, generators, and sensors.
+               <br> - Carbon Nanotube Polymers: - Offer excellent mechanical and electrical properties, making them promising for EAP 
+               <br>actuators. - Typically made from a polymer matrix with carbon nanotube fillers.
+               <br> - Applications: aerospace, biomedical, and energy harvesting. - Other EAP Material
+               <br>- Polypyrrole (PPy) and polyvinylidene fluoride (PVDF) are being explored for actuator 
+               <br>applications. - Other materials include polyurethane, silicone, and hydrogels.
+            </ul>
+            </p>
+            <p id="targetParagraph2">
+            <p style="font-weight: bold;font-size: 18px">Key Properties and Advantages of EAP Actuators ?</p>
+            <ul>
+               <br>- Compliance: Soft and compliant, allowing deformation and movement like biological 
+               <br>tissues. - Noiseless Operation: Operate quietly, unlike many other actuators.
+               <br> - Lightweight and Flexible: Suitable for applications where size and weight are critical.
+               <br> - Low Power Consumption: Can operate with low power requirements. 
+               <br>- Fast Response Times: Some EAP actuators, like dielectric elastomers, have very fast 
+               <br>response times. - Large Strain Capabilities: Certain EAP actuators can generate large strains.
+               <br> - Self-Healing: Some EAP materials have self-healing properties, making them more durable.
+            </ul>
+            </p>
+            <p id="targetParagraph3">
+            <p style="font-weight: bold;font-size: 18px">Applications of EAP Actuators ?</p>
+            <ul>
+               <br>- Robotics: Soft robots, grippers, and other robotic components. 
+               <br>- Prosthetics: Developing more natural-feeling and functional prosthetic limbs.
+               <br> - Haptic Devices: Creating haptic feedback devices for virtual objects. 
+               <br>- Micro-Robotics: Actuators for small-scale devices and systems.
+               <br> - Energy Harvesting: Using EAP actuator movement to generate electricity.
+               <br> - Sensors: Using EAP materials as sensors.
+               <br> - Bio-inspired Devices: Mimicking biological systems, such as artificial muscles and skin. 
+               <br>- Medical Devices: EAP actuators are being explored for use in medical devices, such as 
+               implantable devices and surgical instruments. 
+            </ul>
+            </p>
+            <p id="targetParagraph4">
+            <p style="font-weight: bold;font-size: 18px">Challenges and Future Directions ?</p>
+            <ul>
+               <br> - Scalability: EAP actuators are often limited in size and scalability. 
+               <br> - Reliability: EAP actuators can be prone to failure due to material degradation.
+               <br>  - Control Systems: Developing control systems that can effectively control EAP actuators is a 
+               challenge. 
+               <br> - Biocompatibility: Ensuring the biocompatibility of EAP materials is crucial for medical 
+               <br> applications. - Energy Efficiency: Improving the energy efficiency of EAP actuators is essential for 
+               widespread adoption.
+            </ul>
+            </p>      
+         </div>
+         </p>
+      </div>
+   </body>
+</html>

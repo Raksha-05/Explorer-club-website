@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>electroyodha.com</title>
+        <style>
+            .mainHeader {
+            color: rgb(0, 0, 0);
+            text-align: center;
+            padding: 10px;
+            font-size: 30px;
+            font-family: 'Times New Roman', Times, serif;
+            font-weight: bolder;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            position: relative;
+            }
+            .bodyAccessButtons {
+            border: none;
+            font-weight: bold;
+            width: 150px;
+            height: 40px;
+            cursor: pointer;
+            font-family: 'Times New Roman', Times, serif;
+            }
+            .bodyAccessButtons:hover {
+            background-color: white;
+            }
+            .bodyAccessButtons:active {
+            box-shadow: 1px white;
+            transform: translateY(2px);
+            }
+            .search-container {
+            position: absolute;
+            top: 30px;
+            right: 30px;
+            display: flex;
+            align-items: center;
+            }
+            .search-icon {
+            cursor: pointer;
+            width: 30px;
+            height: 30px;
+            border: none;
+            background: none;
+            padding: 0;
+            margin-left: 5px;
+            }
+            .search-input {
+            display: none;
+            padding: 10px;
+            font-size: 16px;
+            border: 1px solid white;
+            border-radius: 5px;
+            margin-left: 5px;
+            }
+            .search-container:focus-within .search-input {
+            display: inline-block;
+            }
+            .electronicComponentsStyles {
+            padding-left: 50px;
+            margin-top: 20px;
+            }
+            .networkAnalysisStyles {
+            padding: 0px;
+            margin-top: 0px;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="mainHeader">
+            <a href="homePage.html">
+            <img src="electroYodha.png" width="440px" height="90px" alt="">
+            </a>
+            <p style="font-family: 'Times New Roman', Times, serif; font-size: 15px; margin-top: 0;">Environment to meet the hardware</p>
+            <div class="search-container" tabindex="0">
+                <input type="text" placeholder="Search" class="search-input">
+                <button class="search-icon">
+                <img src="searchIcon.png" alt="Search" style="width: 100%; height: 100%;">
+                </button>
+            </div>
+        </div>
+    </body>
+</html>
+<style>
+    body {
+    font-family: 'Times New Roman', Times, serif;
+    margin: 0;
+    padding: 0;
+    background-color:#d3d0d0
+    ;
+    }
+    .container {
+    width: 80%;
+    margin: auto;
+    text-align: center;
+    padding: 20px;
+    }
+    header {
+    background: #6b6868;
+    color:white;
+    padding: 20px;
+    text-align: center;
+    font-size: 24px;
+    }
+    .questions {
+    background: rgb(242, 240, 240);
+    padding: 20px;
+    box-shadow: 5px 5px 10px rgba(148, 49, 10, 0.1);
+    border-radius: 5px;
+    margin: 20px auto;
+    border: 2px solid rgb(244, 243, 243);
+    text-align: left;
+    }
+    .questions a {
+    display: block;
+    padding: 10px;
+    text-decoration: none;
+    color: #0c0b0b;
+    border-bottom: 1px solid  #ccc;
+    font-size: 16px;
+    }
+    .questions a:last-child {
+    border-bottom: none;
+    }
+    .questions a:hover {
+    color: #007bff;
+    }
+    .answers {
+    text-align: left;
+    background:#fff;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 5px;
+    font-size: 18px;
+    }
+    .highlight {
+    background-color: rgb(185, 185, 183);
+    transition: background-color 0.5s ease-in-out;
+    }
+</style>
+</head>
+<body>
+    <header>
+        <h1>Integrated circuits</h1>
+    </header>
+    <div class="container">
+        <div class="questions">
+            <a href="#ic">What is an IC?</a>
+            <a href="#component">What are the advantages of ICs over discrete component circuits?</a>
+            <a href="#classification">What are various classification of ICs?</a>
+            <a href="#chips">Give reasons of choosing silicon for fabricating general purpose IC chips.</a>
+            <a href="#diff">Explain the difference between digital and linear ICs.</a>
+            <a href="#mono">How is SiO2 layer formed in a monolithic IC?</a>
+            <a href="#used">Why is the plastic DIP IC package most widely used?</a>
+            <a href="#fabrication">Ic fabrication process</a>
+            <a href="#bipolar">Construction of a Monolithic Bipolar Transistor:</a>
+            <a href="#packages">Common IC Packages:</a>
+            <a href="#applications">Applications of Integrated Circuits</a>
+            <a href="#comparision">Comparison of Monolithic NPN and PNP Transistor</a>
+            <a href="#inductor">Applications of Inductors in ICs</a>
+            <a href="#advantage">Advantages of Thin Film Resistors</a>
+            <a href="#cap">Monolithic Capacitors</a>
+        </div>
+        <div class="answers">
+            <h2 id="ic">What is an IC?</h2>
+            <p>An integrated circuit (IC) is a miniature, low cost electronic circuit consisting of active and passive 
+                components fabricated together on a single crystal of silicon. The active components are transistors 
+                and diodes and passive components are resistors and capacitors.
+            </p>
+            <h2 id="component">What are the advantages of ICs over discrete component circuits?</h2>
+            <p>The advantages of ICs over discrete component circuits are extremely small size, very small weight, very low cost, lower power consumption, more reliability, easy replacement, increased operating speed, close matching, improved functional performance, suitability for small signal operation etc.
+            </p>
+            <h2 id="classification">What are various classification of ICs?</h2>
+            <p>
+            <h2>Generations</h2>
+            <h3>SSI, MSI, and LSI</h3>
+            <p>The first integrated circuits contained only a few transistors. Called "Small-Scale Integration" (SSI), digital circuits containing transistors numbering in the tens provided a few logic gates for example, while early linear ICs such as the Plessey SL201 or the Philips TAA320 had as few as two transistors. The term Large Scale Integration was first used by IBM scientist Rolf Landauer when describing the theoretical concept, from there came the terms for SSI, MSI, VLSI, and ULSI. They began to appear in consumer products at the turn of the decade, a typical application being FM inter-carrier sound processing in television receivers.</p>
+            <p>The next step in the development of integrated circuits, taken in the late 1960s, introduced devices which contained hundreds of transistors on each chip, called "Medium-Scale Integration" (MSI). They were attractive economically because while they cost little more to produce than SSI devices, they allowed more complex systems to be produced using smaller circuit boards, less assembly work (because of fewer separate components), and a number of other advantages.</p>
+            <h3>VLSI</h3>
+            <p>The final step in the development process, starting in the 1980s and continuing through the present,
+                was "very large-scale integration" (VLSI). The development started with hundreds of thousands of
+                transistors in the early 1980s, and continues beyond several billion transistors as of 2007. In 1986 the
+                first one-megabit RAM chips were introduced, which contained more than one million transistors.
+                Microprocessor chips passed the million-transistor mark in 1989 and the billion-transistor mark in
+                2005.
+            </p>
+            <h3>ULSI, WSI, SOC and 3D-IC</h3>
+            <p>To reflect further growth of the complexity, the term ULSI that stands for "Ultra-Large-Scale
+                Integration" was proposed for chips of complexity of more than 1 million transistors. Wafer-scale
+                integration (WSI) is a system of building very-large integrated circuits that uses an entire silicon
+                wafer to produce a single "super-chip". Through a combination of large size and reduced packaging,
+                WSI could lead to dramatically reduced costs for some systems, notably
+                massively parallel supercomputers. The name is taken from the term Very-Large-Scale Integration,
+                the current state of the art when WSI was being developed. System-on-a-Chip (SoC or SOC) is an
+                integrated circuit in which all the components needed for a computer or other system are included on
+                a single chip. The design of such a device can be complex and costly, and building disparate
+                components on a single piece of silicon may compromise the efficiency of some elements.
+            </p>
+            <p>However, these drawbacks are offset by lower manufacturing and assembly costs and by a greatly
+                reduced power budget: because signals among the components are kept on-die, much less power is
+                required. Three Dimensional Integrated Circuit (3D-IC) has two or more layers of active electronic
+                components that are integrated both vertically and horizontally into a single circuit. Communication
+            </p>
+            <h2 id="chips">Give reasons of choosing silicon for fabricating general pur­pose IC chips.</h2>
+            <p>Silicon is chosen for fabrication of general purpose IC chips because of the following reasons:
+                Silicon is available in abundance in the form of sand.
+                Silicon is thermally stable, and therefore, can withstand high temperature.
+                Silicon can be grown into single structure using CZ and float zone method.
+                Silicon has less leakage currents because of its moderate band-gap.
+                Silicon forms native oxide SiO2 which is extremely useful as an insulator.
+                High voltage rectifying devices and certain infrared sensing devices are practical with silicon owing to much higher intrinsic resistivity of silicon (230 Ω-m) as compared to that of germanium (0.47 Ω-m).
+            </p>
+            <h2 id="diff">Explain the difference between digital and linear ICs.</h2>
+            <p>Linear ICs are equivalent of discrete transistor networks whereas digital ICs are completely functioning logic networks that are equivalents of basic transistor logic circuits.
+                Linear ICs are concerned with numerous level of voltages whereas digital ICs are primarily concerned with only two lev­els of voltage (or current) —low or high.
+                Linear ICs are used as amplifiers, filters, frequency multtipliers, modulators etc. whereas digital ICs are used to form such circuits as gates, counters, multiplexers, demultiplexers etc.
+                Linear ICs need accurate control of operating region characteristics whereas digital ICs do not need accurate control of operating region characteristics.
+            </p>
+            <h2 id="mono">How is SiO2 layer formed in a monolithic IC?</h2>
+            <p>The SiO2 layer is grown by exposing the epitaxial layer to an oxygen atmosphere to about 1,000°C.
+            </p>
+            <h2 id="used">Why is the plastic DIP IC package most widely used?</h2>
+            <p>The plastic dual-in-line package is much cheaper than other types of packages and is, therefore, most widely used.
+            </p>
+            <h2 id="fabrication">Ic fabrication process</h2>
+            <p>The steps involved in manufacturing an IC, including wafer preparation, layer deposition, lithography, etching, doping, and metallization.</p>
+            <ol>
+                <li><strong>Wafer Preparation:</strong> Preparing the silicon wafer for fabrication.</li>
+                <li><strong>Layer Deposition:</strong> Depositing thin layers of insulating and conducting materials.</li>
+                <li><strong>Lithography:</strong> Transferring patterns onto the wafer using light.</li>
+                <li><strong>Etching:</strong> Removing material from the wafer to create patterns.</li>
+                <li><strong>Doping:</strong> Introducing impurities into the semiconductor material.</li>
+                <li><strong>Metallization:</strong> Adding metal interconnects to the IC.</li>
+            </ol>
+            </p>
+            <h2 id="bipolar"><strong>Construction of a Monolithic Bipolar Transistor:</strong></p></h2>
+            <p>The fabrication of a monolithic transistor includes the following steps:</p>
+            <ol>
+            <li>Epitaxial growth</li>
+            <li>Oxidation</li>
+            <li>Photolithography</li>
+            <li>Isolation diffusion</li>
+            <li>Base diffusion</li>
+            <li>Emitter diffusion</li>
+            <li>Contact mask</li>
+            <li>Aluminium metallization</h2>
+            <li>Passivation
+                The letters P and N in the figures refer to the type of doping, and a minus (-) or plus (+) with P and N indicates lighter or heavier doping respectively.</p>
+            </li>
+            </p>
+            <h2 id="packages"><strong>Common IC Packages:</strong></h2>
+            <p>
+                1.DIP (Dual In-line Package) - Used in older circuits, easy to handle.<br>
+                2.SOP (Small Outline Package) - Used in compact devices.<br>
+                3.QFP (Quad Flat Package) - Used in high-speed processors.<br>
+                4.BGA (Ball Grid Array) Used in modern CPUs and GPUs.<br>
+                5.TO (Transistor Outline) Package - Used for power transistors.
+            </p>
+            <p>
+            <h2 id="applications">Applications of Integrated Circuits</strong></h2>
+            </p>
+            <p>ICs are found in almost every electronic device:</p>
+            <h4>A. Consumer Electronics</h4>
+            <p>Smartphones, computers, smart TVs, gaming consoles.</p>
+            <h4>B. Automotive Electronics</h4>
+            <p>Engine control, airbag systems, infotainment.</p>
+            <h4>C. Medical Devices</h4>
+            <p>Pacemakers, diagnostic machines, biosensors.</p>
+            <h4>D. Industrial Automation</h4>
+            <p>Robotics, control systems, AI processors</p>
+            <h4>E. Communication Systems</h4>
+            <p>Wireless networks, satellites, optical fiber transmission</p>
+            <p>
+                <strong>
+            <h2 id="comparision">Comparison of Monolithic NPN and PNP Transistor</strong></h2></p>             
+            <p>Normally, the NPN transistor is preferred in monolithic circuits due to the following reasons:</p>
+            The vertical PNP transistor must have its collector held at a fixed negative voltage.<br>
+            The lateral PNP transistor has a very wide base region and has limitations due to the lateral diffusion of P-type impurities into the N-type base region. This makes the photographic mask making, alignment, and etching processes very difficult, reducing the current gain of lateral PNP transistors to as low as 1.5 to 30, compared to 50 to 300 for a monolithic NPN transistor.<br>
+            <p>The N-type collector performs better than the P-type collector, making the NPN transistor preferable for monolithic fabrication due to easier process control.</p>
+            <h2>Transistor with Multiple Emitters</h2>
+            <p>Applications such as transistor-transistor logic (TTL) require multiple emitters. The figure (not included here) shows a circuit sectional view of three N-emitter regions diffused in three places inside the P-type base. This arrangement saves chip area and enhances the component density of the IC.</p>
+            <p>The metal contacts are required to be ohmic and no PN junctions to be formed between the metal and silicon layers. The N+ diffusion region serves the purpose of generating ohmic contacts. On the other hand, if aluminium is deposited directly on the N-type silicon, then a metal semiconductor diode can be said to be formed. Such a metal semiconductor diode junction exhibits the same type of V-I characteristics as that of an ordinary PN junction.</p>
+            <p>The cross-sectional view and symbol of a Schottky barrier diode as shown in figure. Contact 1 shown in figure is a Schottky barrier and the contact 2 is an ohmic contact. The contact potential between the semiconductor and the metal generated a barrier for the flow of conducting electrons from semiconductor to metal. When the junction is forward biased this barrier is lowered and the electron flow is allowed from semiconductor to metal, where the electrons are in large quantities.</p>
+            <p>The minority carriers carry the conduction current in the Schottky diode whereas in the PN junction diode, minority carriers carry the conduction current and it incurs an appreciable time delay from ON state to OFF state. This is due to the fact that the minority carriers stored in the junction have to be totally removed. This characteristic puts the Schottky barrier diode at an advantage since it exhibits negligible time to flow the electron from N-type silicon into aluminium almost right at the contact.</p>
+            <p>
+            <h2 id="inductor"><strong>Applications of Inductors in ICs</strong></h2>
+            <p>
+            <p> 
+            <h4>1. Parasitic Capacitance:</h4>
+            <p>Unwanted capacitance that can affect the inductor's performance.</p>
+            <h4>2. RF Circuits:</h4>
+            <p>Inductors are used in RF circuits, such as filters, amplifiers, and oscillators.</p>
+            <h4>3. Analog Circuits:</h4>
+            <p>Inductors are used in analog circuits, such as filters, amplifiers, and analog-to-digital converters.</p>
+            <h4>4. Power Management:</h4>
+            <p>Inductors are used in power management circuits, such as DC-DC converters and filters.</p>
+            <h4>5. Sensors and Actuators:</h4>
+            <p>Inductors are used in sensors and actuators, such as position sensors and magnetic field sensors.</p>
+            <p>
+            <h2 id="advantage">Advantages of Thin Film Resistors </h2>
+            </p>
+            <p>
+                1.They have smaller parasitic components which makes their high frequency behavior good.<br>
+                2.The thin film resistor values can be very minutely controlled using laser trimming.<br>
+                3.They have a low temperature coefficient of resistance and this makes them more stable. The thin film resistor can be obtained by the use of tantalum deposited over a silicon dioxide layer. The main disadvantage of thin film resistor is that its fabrication requires additional processing steps.
+            </p>
+            <h2 id="cap">Monolithic Capacitors</h2>
+            <p><img src ="ic12.png">
+            <p>Monolithic capacitors are not frequently used in integrated circuits since they are limited in the range of values obtained and their performance. There are, however, two types available:</p>
+            1.The junction capacitor is a reverse-biased PN junction formed by the collector-base or emitter-base diffusion of the transistor.
+            <br>
+            2.The capacitance is proportional to the area of the junction and inversely proportional to the depletion thickness.
+            <br>
+            3.C α A, where A is the area of the junction<br>
+            4.C α 1/T, where T is the thickness of the depletion layer.<br>
+            The capacitance value thus obtainable can be around 1.2 nF/mm<sup>2</sup>.
+            The thin film or metal oxide silicon capacitor uses a thin layer of silicon dioxide as the dielectric. One plate is the connecting metal, and the other is a heavily doped layer of silicon, which is formed during the emitter diffusion. This capacitor has a lower leakage current and is nondirectional, since the emitter plate can be biased positively. The capacitance value of this method can be varied between.</li>
+            </p>
+        </div>
+    </div>
+    <script>
+        document.querySelectorAll(".questions a").forEach(link => {
+        link.addEventListener("click", function(event) {
+        event.preventDefault();
+        let targetId = this.getAttribute("href").substring(1);
+        let targetElement = document.getElementById(targetId);
+        
+        document.querySelectorAll(".answers h2").forEach(el => {
+            el.classList.remove("highlight");
+        });
+        
+        targetElement.scrollIntoView({ behavior: "smooth", block: "start" });
+        
+        setTimeout(() => {
+            targetElement.classList.add("highlight");
+        }, 500);
+        
+        setTimeout(() => {
+            targetElement.classList.remove("highlight");
+        }, 2000);
+        });
+        });  
+    </script>
+</body>
+</html>

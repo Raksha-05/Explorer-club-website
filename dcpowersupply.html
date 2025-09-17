@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>electroyodha.com</title>
+    <style>
+        .mainHeader {
+            color: rgb(0, 0, 0);
+            text-align: center;
+            padding: 10px;
+            font-size: 30px;
+            font-family: 'Times New Roman', Times, serif;
+            font-weight: bolder;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            position: relative;
+        }
+ 
+        .bodyAccessButtons {
+            border: none;
+            font-weight: bold;
+            width: 150px;
+            height: 40px;
+            cursor: pointer;
+            font-family: 'Times New Roman', Times, serif;
+        }
+ 
+        .bodyAccessButtons:hover {
+            background-color:  #a9a9a9c8;
+        }
+ 
+        .bodyAccessButtons:active {
+            box-shadow: 1px  #666;
+            transform: translateY(2px);
+        }
+ 
+        .search-container {
+            position: absolute;
+            top: 30px;
+            right: 30px;
+            display: flex;
+            align-items: center;
+        }
+ 
+        .search-icon {
+            cursor: pointer;
+            width: 30px;
+            height: 30px;
+            border: none;
+            background: none;
+            padding: 0;
+            margin-left: 5px;
+        }
+ 
+        .search-input {
+            display: none;
+            padding: 10px;
+            font-size: 16px;
+            border: 1px solid  #ccc;
+            border-radius: 5px;
+            margin-left: 5px;
+        }
+ 
+        .search-container:focus-within .search-input {
+            display: inline-block;
+        }
+ 
+        .electronicComponentsStyles {
+            padding-left: 50px;
+            margin-top: 20px;
+        }
+ 
+        .networkAnalysisStyles {
+            padding: 0px;
+            margin-top: 0px;
+        }
+    </style>
+</head>
+<body>
+    <div class="mainHeader">
+        <a href="homePage.html">
+            <img src="electroYodha.png" width="440px" height="90px" alt="">
+        </a>
+        <p style="font-family: 'Times New Roman', Times, serif; font-size: 15px; margin-top: 0;">Environment to meet the hardware</p>
+        <div class="search-container" tabindex="0">
+            <input type="text" placeholder="Search" class="search-input">
+            <button class="search-icon">
+                <img src="searchIcon.png" alt="Search" style="width: 100%; height: 100%;">
+            </button>
+        </div>
+    </div>
+</body>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diode</title>
+    <style>
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            margin: 0;
+            padding: 0;
+            background-color: #d3d0d0 ;
+        }
+        .container {
+            width: 80%;
+            margin: auto;
+            text-align: center;
+            padding: 20px;
+        }
+        header {
+            background:  #7e7d7d;
+            color:  #fcf6f6;
+            padding: 20px;
+            text-align: center;
+            font-size: 24px;
+        }
+        .questions {
+            background: rgb(242, 240, 240);
+            padding: 20px;
+            box-shadow: 5px 5px 10px rgba(148, 49, 10, 0.1);
+            border-radius: 5px;
+            margin: 20px auto;
+            border: 2px solid rgb(244, 243, 243);
+            text-align: left;
+        }
+        .questions a {
+            display: block;
+            padding: 10px;
+            text-decoration: none;
+            color: #0c0b0b;
+            border-bottom: 1px solid #ccc;
+        } .questions a:last-child {
+            border-bottom: none;
+       
+        }
+        .questions a:hover {
+            color: #007bff;
+        }
+        .answers {
+            text-align: left;
+            background:  #fff;
+            padding: 20px;
+            margin-top: 20px;
+            border-radius: 5px;
+        }
+        .highlight {
+            background-color: rgb(185, 185, 183);
+            transition: background-color 0.5s ease-in-out;
+        }
+    </style>
+</head>
+<body>
+    
+    <header>
+        <h1>DC POWER SUPPLY</h1>
+    </header>
+    <div class="container">
+        <div class="questions">
+            <a href="#dc1">1. What is a DC power supply?</a>
+            <a href="#dc2">2. What are the main components of a DC power supply?</a>
+            <a href="#dc3">3. What is the function of a rectifier?</a>
+            <a href="#dc4">4. What are types of dc power supply? </a>
+            <a href="#dc5">5. What are Characteristics of dc power supply?</a>
+            <a href="#dc6">6. What are specifications of dc power supply?</a>
+            <a href="#dc7">7. What are common voltage regulator ICs?</a>
+            <a href="#dc8">8. What are the protection features in a DC power supply?</a>
+            <a href="#dc9">9. Where are DC power supplies used?</a>
+            <a href="#dc10">10. How do you test a DC power supply?</a>
+            
+        </div>
+
+        <div class="answers">
+
+        <!--Introduction of dc power supply-->
+
+        <h2>Introduction</h2>
+        
+
+        <p>
+            <p id="dc1">A DC (Direct Current) power supply is an electronic device or circuit that provides a constant voltage or current to power electronic components, devices, or circuits.</p>
+            It is commonly used in:
+            <li>Laboratories</li>
+            <li>Embedded systems</li>
+            <li>Industrial automation</li>
+            <li>Consumer electronics</li>
+            <li>Communication systems</li>
+            
+        </p>
+        
+        
+            <!--Basic Working Principle -->
+
+        <h2>Basic Working Principle</h2>
+        
+        <p>A DC power supply converts AC voltage (from mains) into a stable DC output using these stages:</p>
+            <p>Conversion Stages:</p>
+                <p>
+                1.	Step-Down Transformer (Optional) – Lowers AC voltage<br>
+                2.	Rectification – Converts AC to pulsating DC (using diodes or bridge rectifier)<br>
+                3.	Filtering – Smooths the pulsating DC (using capacitors/inductors)<br>
+                4.	Regulation – Maintains a steady DC output despite load or input changes<br>
+                </p>
+        <!--Main Components-->
+        <h2>Main Components</h2>
+        <p id="dc2">
+        <p>
+            1.	Transformer – Steps voltage up or down (in linear supplies).
+            <p id="dc3"> 2.	Rectifier –  A rectifier converts alternating current (AC) into direct current (DC). Types include half-wave, full-wave, and bridge rectifiers.</p>
+            <p>3.	Filter – Removes ripples from the DC output.</p>
+            <p>4.	Voltage Regulator – Provides stable and regulated output </p>
+            <p>5.	Protection Circuitry – Prevents overvoltage, overcurrent, or overheating.</p>
+        </p>
+        </p>
+        <img src="dc_power_supply_img.png" height="230px" width="350px" style="margin-left: 35%;">
+        <p>
+            <li>1.Voltage and Current LED display</li>
+            <li>2.Voltage adjustment</li>
+            <li>3.Current adjustment</li>
+            <li>4.On/Off button</li>
+            <li>5.Current Output Range button: Can choose between 0.85 and 1.5 A output current limit.</li>
+            <li>6onstant Current button: Allows switching from Constant Voltage output to Constant Current output.</li>
+            <li>7.Positive Output jack</li>
+            <li>8.Negative Output jack</li>
+            <li>9.Common/Ground jack</li>
+        </p>
+
+        <!--Types of DC Power Supply-->
+        <h2>Types of DC Power Supply</h2>
+        <p id="dc4">
+            <strong>1. Linear DC Power Supply</strong>
+            <li>Uses a transformer, rectifier, filter, and linear voltage regulator.</li>
+            <li>Pros: Simple design, low noise.</li>
+            <li>Cons: Bulky and less efficient (heat loss).</li>
+            <strong>2. Switching DC Power Supply (SMPS)</strong>
+            <li>Converts AC to high-frequency AC and then to DC.</li>
+            <li>Pros: Highly efficient, compact, lightweight.</li>
+            <li>Cons: More complex, generates electrical noise.</li>
+            <strong>3. Regulated vs. Unregulated</strong>
+            <li>Regulated: Constant output voltage.</li>
+            <li>Unregulated: Output voltage changes with load.</li>
+            <strong>4. Adjustable (Variable) DC Power Supply</strong>
+            <li>Output voltage and/or current can be varied manually or automatically.</li>
+
+        </p>
+    
+        
+        <!--Characteristics-->
+
+        <h2>Characteristics</h2>
+        <p id="dc5">
+            <li>Voltage Output Range: (e.g., 0–30V)</li>
+            <li>Current Capacity: (e.g., 0–5A)</li>
+            <li>Voltage Regulation: Ability to maintain constant voltage.</li>
+            <li>Load Regulation: Ability to maintain output with changing load.</li>
+            <li>Ripple: Residual AC component in the DC output (lower is better).</li>
+            <li>Efficiency: Ratio of output power to input power.</li>
+        </p>
+            
+        <!--Specifications to Check-->
+        <h2> Specifications to Check </h2>
+        <p id="dc6">
+            <li>Output voltage and current</li>
+            <li>Load and line regulation</li>
+            <li>Ripple and noise</li>
+            <li>Efficiency</li>
+            <li>Protection features (short circuit, overvoltage, thermal)</li>
+            <li>Display features (LED, LCD, analog)</li>
+        </p>
+
+        <!--Applications-->
+        <h2> Applications </h2>
+        <p id="dc9">
+            <li>Powering electronic circuits, devices, microcontrollers, sensors</li>
+            <li>Used in laboratories and R&D</li>
+            <li>Battery charging</li>
+            <li>LED lighting systems</li>
+            <li>Automation and control systems</li>
+            <li>Communication equipment</li>
+            <li>Industrial machines</li>
+        </p>
+
+        <!--Protection Features-->
+        <h2> Protection Features </h2>
+            
+            <li>Overvoltage Protection (OVP)</li>
+            <li>Overcurrent Protection (OCP)</li>
+            <li>Short Circuit Protection</li>
+            <li>Thermal Shutdown</li>
+            
+
+        <!--Popular ICs Used-->
+        <h2> Popular ICs Used </h2>
+            
+            <li>7805 / 7812 – Fixed voltage regulators</li>
+            <li>LM317 – Adjustable voltage regulator</li>
+            <li>LM723 – Precision voltage regulator</li>
+            <li>TL494, UC3842 – PWM controllers for SMPS</li>
+            
+
+            <!--Testing Tools-->
+        <h2> Testing Tools </h2>
+        <p id="dc10">
+            <li>Multimeter – To measure output voltage and current</li>
+            <li>Oscilloscope – To observe ripple and transient response.</li>
+            <li>Electronic Load – To test stability under load conditions.</li>
+            
+        </p>
+        </div>
+    </div>
+    
+
+    <script>
+        document.querySelectorAll(".questions a").forEach(link => {
+            link.addEventListener("click", function(event) {
+                event.preventDefault();
+                let targetId = this.getAttribute("href").substring(1);
+                let targetElement = document.getElementById(targetId);
+                
+                document.querySelectorAll(".answers h2").forEach(el => {
+                    el.classList.remove("highlight");
+                });
+
+                targetElement.scrollIntoView({ behavior: "smooth", block: "start" });
+
+                setTimeout(() => {
+                    targetElement.classList.add("highlight");
+                }, 500);
+
+                setTimeout(() => {
+                    targetElement.classList.remove("highlight");
+                }, 2000);
+            });
+        });   
+    </script>
+</body>
+</html>

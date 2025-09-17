@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>electroyodha.com</title>
+    <style>
+        .mainHeader {
+            color: rgb(0, 0, 0);
+            text-align: center;
+            padding: 10px;
+            font-size: 30px;
+            font-family: 'Times New Roman', Times, serif;
+            font-weight: bolder;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            position: relative;
+        }
+ 
+        .bodyAccessButtons {
+            border: none;
+            font-weight: bold;
+            width: 150px;
+            height: 40px;
+            cursor: pointer;
+            font-family: 'Times New Roman', Times, serif;
+        }
+ 
+        .bodyAccessButtons:hover {
+            background-color:  #a9a9a9c8;
+        }
+ 
+        .bodyAccessButtons:active {
+            box-shadow: 1px  #666;
+            transform: translateY(2px);
+        }
+ 
+        .search-container {
+            position: absolute;
+            top: 30px;
+            right: 30px;
+            display: flex;
+            align-items: center;
+        }
+ 
+        .search-icon {
+            cursor: pointer;
+            width: 30px;
+            height: 30px;
+            border: none;
+            background: none;
+            padding: 0;
+            margin-left: 5px;
+        }
+ 
+        .search-input {
+            display: none;
+            padding: 10px;
+            font-size: 16px;
+            border: 1px solid  #ccc;
+            border-radius: 5px;
+            margin-left: 5px;
+        }
+ 
+        .search-container:focus-within .search-input {
+            display: inline-block;
+        }
+ 
+        .electronicComponentsStyles {
+            padding-left: 50px;
+            margin-top: 20px;
+        }
+ 
+        .networkAnalysisStyles {
+            padding: 0px;
+            margin-top: 0px;
+        }
+    </style>
+</head>
+<body>
+    <div class="mainHeader">
+        <a href="homePage.html">
+            <img src="electroYodha.png" width="440px" height="90px" alt="">
+        </a>
+        <p style="font-family: 'Times New Roman', Times, serif; font-size: 15px; margin-top: 0;">Environment to meet the hardware</p>
+        <div class="search-container" tabindex="0">
+            <input type="text" placeholder="Search" class="search-input">
+            <button class="search-icon">
+                <img src="searchIcon.png" alt="Search" style="width: 100%; height: 100%;">
+            </button>
+        </div>
+    </div>
+</body>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temperature Sensor</title>
+    <style>
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            margin: 0;
+            padding: 0;
+            background-color: #d3d0d0 ;
+        }
+        .container {
+            width: 80%;
+            margin: auto;
+            text-align: center;
+            padding: 20px;
+        }
+        header {
+            background:  #7e7d7d;
+            color:  #fcf6f6;
+            padding: 20px;
+            text-align: center;
+            font-size: 24px;
+        }
+        .questions {
+            background: rgb(242, 240, 240);
+            padding: 20px;
+            box-shadow: 5px 5px 10px rgba(148, 49, 10, 0.1);
+            border-radius: 5px;
+            margin: 20px auto;
+            border: 2px solid rgb(244, 243, 243);
+            text-align: left;
+        }
+        .questions a {
+            display: block;
+            padding: 10px;
+            text-decoration: none;
+            color: #0c0b0b;
+            border-bottom: 1px solid #ccc;
+        } .questions a:last-child {
+            border-bottom: none;
+       
+        }
+        .questions a:hover {
+            color: #007bff;
+        }
+        .answers {
+            text-align: left;
+            background:  #fff;
+            padding: 20px;
+            margin-top: 20px;
+            border-radius: 5px;
+        }
+        .highlight {
+            background-color: rgb(185, 185, 183);
+            transition: background-color 0.5s ease-in-out;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Temperature Sensor</h1>
+    </header>
+    <div class="container">
+        <div class="questions">
+            <a href="#temperature_sensor">What is a Temperature Sensor?</a>
+            <a href="#how_they_work">How they Work?</a>
+            <a href="#common_types">Common Types</a>
+            <a href="#applications">Applications</a>
+            <a href="#key_features">Key features and details</a>
+        </div>
+         <div class="answers">
+    <p id="temperature_sensor"><h3>What is a Temperature Sensor?</h3>
+        <p>A temperature sensor is a devic
+            e that measures the temperature of an object or environment and provides a readable output, typically an electrical signal. </p>
+        <img src="temp4.jpeg" height="230" width="250" style="margin-left: 35%;" >
+    <p id="how_they_work"><h3>How they Work?</h3>
+        <li>Visual Readings:</li>
+            &nbsp;&nbsp;&nbsp;Simple thermometers provide a visual representation of temperature, often relying on the expansion and contraction of liquids within a sealed glass tube. 
+        <li>Electrical Signals:</li>
+            &nbsp;&nbsp;&nbsp;More advanced temperature sensors, like thermocouples or resistance temperature detectors (RTDs), convert temperature changes into electrical signals. For example, an RTD changes its resistance &nbsp;&nbsp;&nbsp;proportionally to temperature.
+        <li>Non-contact Measurement:</li>
+            &nbsp;&nbsp;&nbsp;Some sensors measure temperature without direct contact, like pyrometers that detect infrared radiation. 
+    <p id="common_types"><h3>Common Types</h3>
+        <li>Thermocouples:</li>
+            &nbsp;&nbsp;&nbsp;These consist of two different metals joined together, generating a voltage that changes with temperature. 
+        <li>RTDs (Resistance Temperature Detectors):</li>
+            &nbsp;&nbsp;&nbsp;These sensors change resistance with temperature, and the material used (like platinum) affects accuracy.
+        <li>Thermistors:</li>
+            &nbsp;&nbsp;&nbsp;These have a non-linear temperature-resistance relationship and can be negative temperature coefficient (NTC) or positive temperature coefficient (PTC) types, impacting their application. 
+        <li>Integrated Circuit (IC) Sensors:</li>
+            &nbsp;&nbsp;&nbsp;These are compact and can produce a digital output, often used in applications where space and power consumption are critical.
+        </p>
+        </p>
+        <img src="temp2.jpeg" height="200" width="250" style="margin-left: 35%;">
+    <p id="applications"><h3> Applications:</h3>
+        <p>These sensors are used in a wide variety of applications, from thermometers to industrial processes, and can be as basic as a visual reading on a thermometer or as sophisticated as an integrated circuit sensor with a digital output.
+        <li>Everyday Devices: Thermometers, refrigerators, air conditioners, ovens, and more.</li> 
+        <li>Industrial Processes: Monitoring and controlling temperatures in various industries, including manufacturing, energy, and transportation. </li>
+        <li>Environmental Monitoring: Measuring temperature in soil, water, and buildings. </li>
+        <li>Medical Applications: Body temperature monitoring, patient monitoring, and medical equipment. </li>
+        <li>Automotive: Engine temperature monitoring, climate control, and other applications. </li>
+        <br>*There are four main temperature sensors used today in modern-day electronics: Negative temperature coefficient (NTC) thermistors, resistance temperature detectors (RTDs), thermocouples, and &nbsp;&nbsp;&nbsp;semiconductor-based integrated (IC) sensors.
+        <br>*There are four main types of temperature scales used to measure the hotness or coldness of an object: Celsius, Fahrenheit, Kelvin, and Rankine.
+         <br>*These scales are used to quantify temperature and provide a numerical representation of the average kinetic energy of molecules within a system. 
+        <br>*The DHT11 is a low-cost digital temperature and humidity sensor. 
+        <br>&nbsp;*It measures both relative humidity and temperature and provides a digital output on a single data pin. This makes it easy to interface with microcontrollers like Arduino and Raspberry Pi for various &nbsp;&nbsp;&nbsp;applications like weather monitoring, smart homes, and more.
+    <p id="key_features"><h3>Key features and details:</h3>
+            <img src="temp1.jpeg" height="230" width="250" style="margin-left: 35%;">
+        <li>Low-cost and simple: The DHT11 is designed to be affordable and easy to use. </li>
+        <li>Digital output: It provides a digital signal on the data pin, simplifying data processing. </li>
+        <li>Two main components: It uses a capacitive humidity sensor and a thermistor to measure temperature and humidity. </li>
+        <li>Limited refresh rate: The sensor provides new data once every two seconds, which may require some care in timing when accessing data. </li>
+        <li>Accuracy: The DHT11 has a temperature accuracy of +/- 2.0°C and a humidity accuracy of +/- 5%. </li>
+        <li>Temperature range: It can measure temperatures from 0°C to 50°C.</li> 
+        <li>Humidity range: It can measure relative humidity from 20% to 90%. </li>
+        </p>
+    </div>
+    <script>
+        document.querySelectorAll(".questions a").forEach(link => {
+           link.addEventListener("click", function(event) {
+               event.preventDefault();
+               let targetId = this.getAttribute("href").substring(1);
+               let targetElement = document.getElementById(targetId);
+               
+               document.querySelectorAll(".answers h2").forEach(el => {
+                   el.classList.remove("highlight");
+               });
+
+               targetElement.scrollIntoView({ behavior: "smooth", block: "start" });
+
+               setTimeout(() => {
+                   targetElement.classList.add("highlight");
+               }, 500);
+
+               setTimeout(() => {
+                   targetElement.classList.remove("highlight");
+               }, 2000);
+           });
+       });   
+   </script>
+</body>
+</html>

@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>electroyodha.com</title>
+        <style>
+            .mainHeader {
+            color: rgb(0, 0, 0);
+            text-align: center;
+            padding: 10px;
+            font-size: 30px;
+            font-family: 'Times New Roman', Times, serif;
+            font-weight: bolder;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            position: relative;
+            }
+            .bodyAccessButtons {
+            border: none;
+            font-weight: bold;
+            width: 150px;
+            height: 40px;
+            cursor: pointer;
+            font-family: 'Times New Roman', Times, serif;
+            }
+            .bodyAccessButtons:hover {
+            background-color:  #a9a9a9c8;
+            }
+            .bodyAccessButtons:active {
+            box-shadow: 1px  #666;
+            transform: translateY(2px);
+            }
+            .search-container {
+            position: absolute;
+            top: 30px;
+            right: 30px;
+            display: flex;
+            align-items: center;
+            }
+            .search-icon {
+            cursor: pointer;
+            width: 30px;
+            height: 30px;
+            border: none;
+            background: none;
+            padding: 0;
+            margin-left: 5px;
+            }
+            .search-input {
+            display: none;
+            padding: 10px;
+            font-size: 16px;
+            border: 1px solid  #ccc;
+            border-radius: 5px;
+            margin-left: 5px;
+            }
+            .search-container:focus-within .search-input {
+            display: inline-block;
+            }
+            .electronicComponentsStyles {
+            padding-left: 50px;
+            margin-top: 20px;
+            }
+            .networkAnalysisStyles {
+            padding: 0px;
+            margin-top: 0px;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="mainHeader">
+            <a href="homePage.html">
+            <img src="electroYodha.png" width="440px" height="90px" alt="">
+            </a>
+            <p style="font-family: 'Times New Roman', Times, serif; font-size: 15px; margin-top: 0;">Environment to meet the hardware</p>
+            <div class="search-container" tabindex="0">
+                <input type="text" placeholder="Search" class="search-input">
+                <button class="search-icon">
+                <img src="searchIcon.png" alt="Search" style="width: 100%; height: 100%;">
+                </button>
+            </div>
+        </div>
+    </body>
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Battery</title>
+        <style>
+            body {
+            font-family: 'Times New Roman', Times, serif;
+            margin: 0;
+            padding: 0;
+            background-color: #d3d0d0 ;
+            }
+            .container {
+            width: 80%;
+            margin: auto;
+            text-align: center;
+            padding: 20px;
+            }
+            header {
+            background:  #7e7d7d;
+            color:  #fcf6f6;
+            padding: 20px;
+            text-align: center;
+            font-size: 24px;
+            }
+            .questions {
+            background: rgb(242, 240, 240);
+            padding: 20px;
+            box-shadow: 5px 5px 10px rgba(148, 49, 10, 0.1);
+            border-radius: 5px;
+            margin: 20px auto;
+            border: 2px solid rgb(244, 243, 243);
+            text-align: left;
+            }
+            .questions a {
+            display: block;
+            padding: 10px;
+            text-decoration: none;
+            color: #0c0b0b;
+            border-bottom: 1px solid #ccc;
+            } .questions a:last-child {
+            border-bottom: none;
+            }
+            .questions a:hover {
+            color: #007bff;
+            }
+            .answers {
+            text-align: left;
+            background:  #fff;
+            padding: 20px;
+            margin-top: 20px;
+            border-radius: 5px;
+            }
+            .highlight {
+            background-color: rgb(185, 185, 183);
+            transition: background-color 0.5s ease-in-out;
+            }
+        </style>
+    </head>>
+    <body>
+        <header>
+            <h1>Battery</h1>
+        </header>
+        <div class="container">
+            <div class="questions">
+                <a href="#battery">What is a Battery?</a>
+                <a href="#cell">What is a Cell?</a>
+                <a href="#components">What are the 3 major components of a cell?</a>
+                <a href="#cell_vs_battery">What is the difference between a cell and a battery?</a>
+                <a href="#classification">What are the classifications of cells?</a>
+      >          <a href="#reserve_batteries">What are Reserve Batteries?</a>
+                <a href="#types">What are the Types of Batteries?</a>
+                <a href="#zinccarbonbattery">About Zinc carbon battery?</a>
+                <a href="#mercuric">About Mercuric oxide battery?</a>
+                <a href="#cadmium">About Cadmium or mercuric oxide?</a>
+                <a href="#silver oxide battery">About Silver oxide battery?</a> 
+                <a href="#airbattery">About Air battery?</a>
+                <a href="#maganesebattery">About Magnesium battery?</a>
+                <a href="#magnesiumbattery">About Maganese battery?</a>
+                <a href="#aluminumbattery">About Aluminium batteries?</a>
+                <a href="#lithiumbattery">About Lithium battery?</a>
+                <a href="#functions">What are the Functions of Batteries?</a>
+            </div>
+            <div class="answers">
+                <h2 id="battery">What is a Battery?</h2>
+                <p>A battery is a device that converts chemical energy into electrical energy via electrochemical reactions.</p>
+                <img src="battery1.png" height="230px" width="350px" style="margin-left: 35%;">
+
+                <h2 id="cell">What is a Cell?</h2>
+                <p>A cell is the basic electrochemical unit that provides electrical energy.</p>
+                <h2 id="components">What are the 3 major components of a cell?</h2>
+                <p><strong>Anode:</strong> Where oxidation occurs (e.g., Zinc in Zinc-Carbon batteries).</p>
+                <p><strong>Cathode:</strong> Where reduction occurs (e.g., Manganese dioxide in Alkaline batteries).</p>
+                <p><strong>Electrolyte:</strong> Transfers charge inside the cell.</p>
+                <h2 id="cell_vs_battery">What is the difference between a cell and a battery?</h2>
+                <p>
+                <li>A cell is basic electrochemical unit providing a source of electrical energy by direct conversion of chemical energy. The cell consists of an assembly of electrodes, separators, electrolyte, container and terminals.</li>
+                </p>
+                <li>A battery consist of one or more electrochemical cells, electrically connected in an appropriate series /parallel arrangement to provide the required operating voltage and current levels.</li>
+                <h2 id="classification">What are the classifications of cells?</h2>
+                <p><strong>Primary Cells:</strong>
+                <li>
+                    These batteries are not capable of being easily or effectively recharged electrically and hence, are discharged once and discarded. Many primary cells in which the electrolyte is contained by an absorbent or separator material (there is no free or liquid electrolyte) are termed “dry cells”.
+                </li>
+                <li>The primary batteries is a convenient, usually inexpensive , lightweight  source of packages power for portable electronic and electric devices, lighting , photographic equipment, toys ,memory backup and a host of other applications.
+                </li>
+                <strong>Advantage</strong> 
+                <li>Good shelf life</li>
+                <li>High energy density at low moderate discharge rates</li>
+                <li>Majority of primary batteries are familiar single cell cylindrical  and flat button batteries or multicell batteries using these components cells.</li>
+                </li> 
+                <strong>Seconadry or Rechargeable cells or Batteries:</strong>
+                <li>
+                    These batteries can be recharged electrically, after discharge , to their original condition by passing current through them in the opposite direction to that of the discharge current. 
+                </li>
+                <li>They are storage devices for electric energy and are known also as “storage batteries” or “accumulators”.</li>
+                </p>
+                <p><strong>Advantage</strong>
+                <li>
+                    Rechargeable & Cost-Effective – Can be used multiple times, saving money in the long run.
+                </li>
+                <li>High Power Output – Suitable for heavy-duty applications like electric vehicles and industrial use.</li>
+                <li>
+                    Eco-Friendly – Reduces battery waste and supports renewable energy storage.
+                </li>
+                <li>
+                    Stable & Efficient Performance – Provides consistent voltage and better energy utilization.
+                </li>
+                </li></p>
+                <h2 id="reserve_batteries">What are Reserve Batteries?</h2>
+                <p>
+                <li>The reserve battery design is used to meet extremely long or environmentally serve storage requirements that cannot be met with an “active” battery designed for the same performance characteristics. </li>
+                <li>These batteries are used for example , to deliver high power for relatively short periods of time, in missiles, torpedoes and other weapon systems.</li>
+                </p>
+                <h2 id="types"><strong>TYPES</strong></h2>
+                <h2 id="zinccarbonbattery"><strong>ZINC CARBON BATTERY</strong></h2>
+                <img src="battery2.png" height="230px" width="350px" style="margin-left: 35%;">
+
+                <p>
+                <li>The Leclanche´ or zinc-carbon dry cell battery has existed for over 100 years and had been the most widely used of all the dry cell batteries because of its low cost, relatively good performance, and ready availability.</li>
+                <li>The zinc-carbon cell uses a zinc anode, a manganese dioxide cathode, and an electrolyte of ammonium chloride and/or zinc chloride dissolved in water. </li>
+                <li>Carbon (acetylene black) is mixed with the manganese dioxide to improve conductivity and retain moisture. As the cell is discharged, the zinc is oxidized and the manganese dioxide is reduced. A simplified overall cell reaction is:</li>
+               <p style="text-align: center;"> Zn  + 2MnO2 →Zn O Mn 2 O3</p>
+                <p>
+                <li>For cells with ammonium chloride as the primary electrolyte:</li>
+                </p>
+                <p>Light discharge: Zn  + 2MnO2 + 2NH 4Cl → 2MnOOH  + Zn(NH 3 )2Cl 2</p>
+                <p> Heavy discharge: Zn  + 2MnO 2 +  NH4 Cl +  H2 O → 2MnOOH  + NH 3 + Zn(OH)Cl</p>
+                <p> Prolonged discharge: Zn 6MnOOH → 2Mn 3 O4 +  Zn O +  3H 2O
+                </p>
+                <h2 id="mercuric"><strong>ZINC OR MERCURIC OXIDE BATTERY</strong></h2>
+                <img src="battery3.png" height="230px" width="350px" style="margin-left: 35%;">
+
+                <p>
+                <li>A Mercuric Oxide (HgO) battery, also known as a mercury battery, is a type of primary (non-rechargeable) electrochemical cell that uses zinc as the anode and mercuric oxide as the cathode.</li>
+                </p>
+                <P> 
+                <li>It was commonly used in small electronic devices due to its stable voltage and long shelf life but has been largely phased out due to environmental concerns over mercury toxicity.</p>
+                <li>
+                    Anode reaction (oxidation):
+                    <p style="text-align: center;"> Zn → Zn 2+2e</p>
+                <li>
+                    Cathode reaction (reduction):
+                    <p style="text-align: center;"> Hg O +H 2O+2e− → Hg+2OH−</p>
+                </li>
+                </li></p>
+                <h2 id="cadmium"><strong>CADMIUM OR MERCURIC OXIDE BATTERY</strong></p></h2>
+                <p>
+                <li>A Cadmium-Mercuric Oxide battery is a specialized primary battery that uses cadmium (Cd) as the anode and mercuric oxide (HgO) as the cathode, with an alkaline electrolyte (usually potassium hydroxide, KOH).</li>
+                <li>It was primarily used in military and aerospace applications due to its high energy density and stable voltage output.</li>
+                <p>1.	Electrochemical Reaction:</p>
+                <li>Anode (cadmium) reaction: </li>
+                <p style="text-align: center;"> Cd+2OH−→Cd(OH) 2+2e−</
+                <p>
+                <li>Cathode (mercuric oxide) reaction:</li>
+                <p style="text-align: center;"> HgO+H2O+2e−→Hg+2OH−</li></p>
+                <h2 id="silver oxide battery"><strong>SILVER OXIDE BATTERY</strong></h2>
+                <img src="battery4.png" height="230px" width="350px" style="margin-left: 35%;">
+
+                <p>
+                <li>The primary zinc/silver oxide battery is similar in design to the small zinc/mercuric oxide button cell, but it has a higher energy density (on a weight basis) and performs better at low temperatures.</li>
+                <li>These characteristics make this battery system desirable for use in hearing aids, photographic applications, and electronic watches. </li>
+                <li>However, because of its high cost and the development of other battery systems, the use of this battery system, as a primary battery, has been limited mainly to small button battery applications where the higher cost is justified.</li>
+                </p>
+                <p><strong>Electrochemical Reaction:</strong></p>
+                <li><strong>Anode reaction (oxidation):</strong></li>
+                At the anode, zinc is oxidized, releasing electrons. 
+                <p style="text-align: center;"> Zn→ Zn 2++2e-</p>
+                <li><strong>Cathode reaction (reduction):</strong></li>
+                <p>At the cathode, silver oxide is reduced, consuming electrons.</p>
+                <p style="text-align: center;"> Ag 2O+H 2O+2e− →2Ag+2OH−</p>
+                </li></p>
+                <p>
+                    <h2
+                    <strong>
+                <h2 id="airbattery">AIR BATTERY</strong></h2></p>
+                <p>
+                <li>A zinc-air battery is a type of primary (non-rechargeable) or secondary (rechargeable) electrochemical cell that uses zinc (Zn) as the anode and oxygen (O₂) from the air as the cathode.</li>
+                <li>These batteries are commonly used in hearing aids, medical devices, and some larger-scale energy storage applications due to their high energy density and low cost.</li>
+                </p>
+                <p><strong>Electrochemical Reaction: </strong>
+                    The reaction in a zinc-air battery involves zinc being oxidized at the anode and oxygen being reduced at the cathode. The overall reaction is as follows:
+                </p>
+                <li><strong>Anode reaction (oxidation):</strong></li>
+                <p style="text-align: center;"> Zn+2OH−→Zn(OH)2+2e−</p>
+                <li><strong>Cathode reaction (reduction):</strong></li>
+                <p style="text-align: center;"> O2+2H 2O+4e−→4OH−</p>
+                <p>
+                    <strong>
+                <h2 id="maganesebattery">Magnesium Batteries:</strong></h2></p>  
+                 <img src="battery8.png" height="230px" width="350px" style="margin-left: 35%;">         
+                <p>
+                <li>Magnesium batteries are a type of electrochemical battery that use magnesium (Mg) as the anode. </li>
+                <li>These batteries are being researched as a potential alternative to lithium-ion batteries due to their higher energy density, safety, and abundance of magnesium compared to lithium.</li>
+                </p>
+                <p><strong>Electrochemical Reaction:</strong></p>
+                <p>
+                <li>The basic idea behind magnesium batteries is that magnesium metal (Mg) undergoes oxidation at the anode during discharge, while a suitable cathode material undergoes reduction.</li>
+                </p>
+                <p>
+                <li><strong>Anode reaction (oxidation):</strong></li>
+                </p>
+                <p style="text-align: center;"> Mg→Mg2++2e−</p>
+                <li><strong></strong>Cathode reaction (reduction): </strong>The exact reaction at the cathode depends on the specific material used, but it typically involves the reduction of a metal oxide or other compounds, leading to the release of electrons.</li>
+                <p>
+                <h2 id="magnesiumbattery"><strong>MAGANESE DIOXIDE BATTERY</strong></h2>
+                <p>
+                     <img src="battery7.png" height="230px" width="350px" style="margin-left: 35%;">
+                <li>A manganese dioxide battery is a type of dry-cell battery that utilizes manganese dioxide (MnO₂) as the cathode material and typically zinc as the anode. These batteries are widely used due to their reliability, affordability, and relatively high energy density.</li>
+                </P>
+                <p><strong>Electrochemical Reactions:</strong>The electrochemical reactions in a zinc-alkaline-manganese dioxide battery occur at the anode and cathode during discharge:</p>
+                <p><strong>Anode reactions (oxidation):</strong>
+                <p>At the anode, zinc undergoes oxidation, releasing electrons that travel through the external circuit to the cathode.
+                <p style="text-align: center;"> Zn+2OH−→Zn(OH) 2+2e−</p>
+                <p><strong>	Cathode Reaction (reduction):</strong></p>
+                At the cathode, manganese dioxide is reduced by accepting electrons, which react with water and hydroxide ions from the electrolyte.
+                <p>
+                </p>
+               <p style="text-align: center;">  MnO 2+H 2O+2e−→Mn(OH) 2+OH−</p>
+                <p><strong>Overall:</strong></p>
+                <p style="text-align: center;"> Zn+MnO 2→Zn(OH) 2+Mn(OH)2</p>
+                </p>
+                <p>
+                <h2 id="aluminumbattery"><strong>Aluminum Batteries: </strong></h2>
+                <img src="battery6.png" height="230px" width="350px" style="margin-left: 35%;">
+
+                </h></p>
+                <p>Aluminum is another attractive anode material with a high theoretical energy density, but problems such as polarization and parasitic corrosion have inhibited the development of a commercial product.</p>
+                <p>It,too, is being considered for a number of applications, with the best promise as a reserve or mechanically rechargeable battery.</p>
+                </p>
+                <p><strong>•	Anode: </strong></p>
+                <p>The anode in an aluminum battery is made of aluminum (Al), which is highly abundant and inexpensive.</p>
+                <p><strong>•	Cathode:</strong></p>
+                <p>The cathode can be made from a variety of materials, such as graphene oxide, manganese oxide, or other advanced materials.</p>
+                <p>The choice of cathode material significantly affects the battery's efficiency and performance.</p>
+                <p><strong>•	Electrolyte</strong></p>
+                <p>A key element of aluminum batteries is the electrolyte, which can be a liquid or solid medium that facilitates the movement of ions between the anode and cathode during charge and discharge cycles.</p>
+                <p> The electrolyte must be optimized for the aluminum ion transfer process to ensure high efficiency and stability.</p>
+                <p>
+                <h2 id="lithiumbattery"><strong>Lithium Batteries: </strong></h2>
+                <img src="battery5.png" height="230px" width="350px" style="margin-left: 35%;">
+
+                </p>
+                <p>Lithium batteries are a type of rechargeable or non-rechargeable battery that use lithium as a key component.</p>
+                <p>They are known for their high energy density, lightweight design, and long lifespan, making them popular for various applications.</p>
+                <p><strong>•	Anode (Negative Electrode):</strong></p>
+                <p>The anode is typically made of graphite, which stores lithium ions during the charging process. When the battery is discharged, lithium ions move from the anode to the cathode.</p>
+                <p><strong>•	Cathode (Positive Electrode): </strong></p>
+                <p>The cathode is usually made from lithium metal oxides such as lithium cobalt oxide (LiCoO2), lithium iron phosphate (LiFePO4), or lithium manganese oxide (LiMn2O4). It is where lithium ions move during discharge.</p>
+                <p><strong>•	Electrolyte: </strong></p>
+                <p>The electrolyte is a lithium salt (such as LiPF6 or LiClO4) dissolved in an organic solvent. It allows the flow of lithium ions between the anode and cathode during charge and discharge cycles.</p>
+                <h2 id="functions">What are the Functions of Batteries?</h2>
+                <p>Batteries provide portable energy for devices and are used in automotive, medical, and industrial applications.</p>
+                <p>Energy Storage – Store electrical energy in chemical form for later use.</p>
+                <p>
+                <li>Power Supply – Provide a steady and reliable source of electricity to devices.</li>
+                </p>
+                <p>
+                <li>Portability – Enable mobile and wireless operation of electronic gadgets.</li>
+                </p>
+                <p>
+                <li>Backup Power – Act as a backup during power outages (e.g., UPS, emergency lights).</li>
+                <p>
+                <li>Starting Power – Provide the initial burst of energy needed to start engines (e.g., car batteries).</li>
+                </p>
+                <p>
+                <li>Voltage Regulation – Maintain a consistent voltage level for sensitive electronics.</li>
+                </p>
+                <p>
+                <li>Renewable Energy Storage – Store energy from solar panels and wind turbines for later use.</li>
+                </p>
+                <p>
+                <li>Medical Applications – Power life-saving devices like pacemakers and hearing aids.</li>
+                </p>
+                <p>
+                <li>Miniaturization – Enable compact and lightweight designs for wearables and small electronics.</li>
+                </p>
+                <p>
+                <li>Environmental Benefits – Support cleaner energy alternatives, reducing reliance on fossil fuels.</li>
+                </p>
+            </div>
+        </div>
+        <script>
+            document.querySelectorAll(".questions a").forEach(link => {
+               link.addEventListener("click", function(event) {
+                   event.preventDefault();
+                   let targetId = this.getAttribute("href").substring(1);
+                   let targetElement = document.getElementById(targetId);
+                   
+                   document.querySelectorAll(".answers h2").forEach(el => {
+                       el.classList.remove("highlight");
+                   });
+            
+                   targetElement.scrollIntoView({ behavior: "smooth", block: "start" });
+            
+                   setTimeout(() => {
+                       targetElement.classList.add("highlight");
+                   }, 500);
+            
+                   setTimeout(() => {
+                       targetElement.classList.remove("highlight");
+                   }, 2000);
+               });
+            });   
+        </script>
+    </body>
+</html>

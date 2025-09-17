@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>electroyodha.com</title>
+    <style>
+        .mainHeader {
+            color: rgb(0, 0, 0);
+            text-align: center;
+            padding: 10px;
+            font-size: 30px;
+            font-family: 'Times New Roman', Times, serif;
+            font-weight: bolder;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            position: relative;
+        }
+ 
+        .bodyAccessButtons {
+            border: none;
+            font-weight: bold;
+            width: 150px;
+            height: 40px;
+            cursor: pointer;
+            font-family: 'Times New Roman', Times, serif;
+        }
+ 
+        .bodyAccessButtons:hover {
+            background-color:  #a9a9a9c8;
+        }
+ 
+        .bodyAccessButtons:active {
+            box-shadow: 1px  #666;
+            transform: translateY(2px);
+        }
+ 
+        .search-container {
+            position: absolute;
+            top: 30px;
+            right: 30px;
+            display: flex;
+            align-items: center;
+        }
+ 
+        .search-icon {
+            cursor: pointer;
+            width: 30px;
+            height: 30px;
+            border: none;
+            background: none;
+            padding: 0;
+            margin-left: 5px;
+        }
+ 
+        .search-input {
+            display: none;
+            padding: 10px;
+            font-size: 16px;
+            border: 1px solid  #ccc;
+            border-radius: 5px;
+            margin-left: 5px;
+        }
+ 
+        .search-container:focus-within .search-input {
+            display: inline-block;
+        }
+ 
+        .electronicComponentsStyles {
+            padding-left: 50px;
+            margin-top: 20px;
+        }
+ 
+        .networkAnalysisStyles {
+            padding: 0px;
+            margin-top: 0px;
+        }
+    </style>
+</head>
+<body>
+    <div class="mainHeader">
+        <a href="homePage.html">
+            <img src="electroYodha.png" width="440px" height="90px" alt="">
+        </a>
+        <p style="font-family: 'Times New Roman', Times, serif; font-size: 15px; margin-top: 0;">Environment to meet the hardware</p>
+        <div class="search-container" tabindex="0">
+            <input type="text" placeholder="Search" class="search-input">
+            <button class="search-icon">
+                <img src="searchIcon.png" alt="Search" style="width: 100%; height: 100%;">
+            </button>
+        </div>
+    </div>
+</body>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unregulated Linear Power Supply</title>
+    <style>
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            margin: 0;
+            padding: 0;
+            background-color: #d3d0d0 ;
+        }
+        .container {
+            width: 80%;
+            margin: auto;
+            text-align: center;
+            padding: 20px;
+        }
+        header {
+            background:  #7e7d7d;
+            color:  #fcf6f6;
+            padding: 20px;
+            text-align: center;
+            font-size: 24px;
+        }
+        .questions {
+            background: rgb(242, 240, 240);
+            padding: 20px;
+            box-shadow: 5px 5px 10px rgba(148, 49, 10, 0.1);
+            border-radius: 5px;
+            margin: 20px auto;
+            border: 2px solid rgb(244, 243, 243);
+            text-align: left;
+        }
+        .questions a {
+            display: block;
+            padding: 10px;
+            text-decoration: none;
+            color: #0c0b0b;
+            border-bottom: 1px solid #ccc;
+        } .questions a:last-child {
+            border-bottom: none;
+       
+        }
+        .questions a:hover {
+            color: #007bff;
+        }
+        .answers {
+            text-align: left;
+            background:  #fff;
+            padding: 20px;
+            margin-top: 20px;
+            border-radius: 5px;
+        }
+        .highlight {
+            background-color: rgb(185, 185, 183);
+            transition: background-color 0.5s ease-in-out;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Unregulated Linear Power Supply</h1>
+    </header>
+    <div class="container">
+        <div class="questions">
+            <a href="#Introduction">Introduction</a>
+            <a href="#Characteristics">Characteristics</a>
+            <a href="#uses">Uses</a>
+            <a href="#applications">Application</a>
+            <a href="#working">Working</a>
+        </div>
+         <div class="answers">
+        <p id="Introduction"><h3>Introduction</h3>
+        <p>
+        An Unregulated Linear Power Supply is a type of power supply that converts AC (alternating current) to DC (direct current) without using voltage regulation components. It provides a relatively stable DC voltage, but the output can vary significantly with changes in input voltage or load current. These supplies are called "linear" because they use linear components (like transformers, diodes, and capacitors), not switching devices.
+        </p>
+        </p>
+        <img src="reg_ps.jpg" height="230" width="250" style="margin-left: 35%;">
+        <p id="Characteristics"><h3>Characteristics</h3>
+        <p>
+            <li>Simple Design: Consists of a transformer, rectifier, and filter (no regulator).</li>
+            <li>Output Voltage Varies: Voltage drops under high load; rises with low load.</li>
+            <li>Low Efficiency: Energy lost as heat due to linear operation.</li> 
+            <li>Bulky Size: Large transformer needed for high power output.</li>
+            <li>High Ripple: Compared to regulated supplies, more ripple in the output.</li>
+            <li>Inexpensive: Lower cost due to absence of regulator circuitry.</li>
+                 
+        </p>
+    
+
+        <p id="uses"><h3>Uses</h3>
+        <p>
+            <li>Powering analog circuits that tolerate voltage variation</li>
+            <li>Audio equipment (with ripple-tolerant designs)</li>
+            <li>Battery chargers (simple models)</li>
+            <li>Hobbyist and DIY electronics projects</li>
+        </p>
+        <img src="reg_ps1.jpg" height="250" width="300" style="margin-left: 35%;">
+        <p id="applications"><h3>Application</h3>
+        <p>
+            <li>Basic Electronics Labs: Teaching rectification and filtering.</li>
+            <li>Lighting Systems: Where voltage stability isn't critical.</li>
+            <li>Motors and Relays: Where precise voltage isn’t essential.</li>
+            <li>Old Analog Devices: Compatible with voltage variation.</li> 
+                         
+        </p>
+                   
+
+        <p id="working"><h3>Working</h3>
+        <p>
+            The working of an Unregulated Linear Power Supply involves the following steps:
+        <li>Step-down Transformer:</li>
+        &nbsp;&nbsp;&nbsp;Converts high-voltage AC (e.g., 230V) to a lower AC voltage (e.g., 12V).
+        <li>Rectification:</li>
+        &nbsp;&nbsp;&nbsp;A diode bridge (or single diode in half-wave designs) converts AC to pulsating DC.
+        <li>Filtering:</li>
+        &nbsp;&nbsp;&nbsp;A capacitor smooths out the ripples in the DC signal.
+            &nbsp;&nbsp;&nbsp;o	However, some ripple remains since there’s no regulation.
+        <li>Output:</li>
+        &nbsp;&nbsp;&nbsp;The filtered but unregulated DC voltage is supplied to the load.
+        &nbsp;&nbsp;&nbsp;Voltage changes with variations in input voltage or load resistance.
+
+        <p>Example Circuit Components:</p>
+        <li>Transformer (e.g., 230V to 12V)</li>
+        <li>Diodes (e.g., 1N4007)</li>
+        <li>Filter capacitor (e.g., 1000 µF / 25V)</li>
+        <li>Load resistor or device</li>
+                
+                        
+    </p>
+</p>
+</div>
+<script>
+    document.querySelectorAll(".questions a").forEach(link => {
+       link.addEventListener("click", function(event) {
+           event.preventDefault();
+           let targetId = this.getAttribute("href").substring(1);
+           let targetElement = document.getElementById(targetId);
+           
+           document.querySelectorAll(".answers h2").forEach(el => {
+               el.classList.remove("highlight");
+           });
+
+           targetElement.scrollIntoView({ behavior: "smooth", block: "start" });
+
+           setTimeout(() => {
+               targetElement.classList.add("highlight");
+           }, 500);
+
+           setTimeout(() => {
+               targetElement.classList.remove("highlight");
+           }, 2000);
+       });
+   });   
+</script>
+</body>
+</html>

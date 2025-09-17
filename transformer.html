@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html>
+   <head>
+      <title>electroyodha.com</title>
+      <style>
+         .mainHeader {
+         color: rgb(0, 0, 0);
+         text-align: center;
+         padding: 10px;
+         font-size: 30px;
+         font-family: 'Times New Roman', Times, serif;
+         font-weight: bolder;
+         display: flex;
+         flex-direction: column;
+         align-items: center;
+         position: relative;
+         }
+         .bodyAccessButtons {
+         border: none;
+         font-weight: bold;
+         width: 150px;
+         height: 40px;
+         cursor: pointer;
+         font-family: 'Times New Roman', Times, serif;
+         }
+         .bodyAccessButtons:hover {
+         background-color: #a9a9a9c8;
+         }
+         .bodyAccessButtons:active {
+         box-shadow: 1px #666;
+         transform: translateY(2px);
+         }
+         .search-container {
+         position: absolute;
+         top: 30px;
+         right: 30px;
+         display: flex;
+         align-items: center;
+         }
+         .search-icon {
+         cursor: pointer;
+         width: 30px;
+         height: 30px;
+         border: none;
+         background: none;
+         padding: 0;
+         margin-left: 5px;
+         }
+         .search-input {
+         display: none;
+         padding: 10px;
+         font-size: 16px;
+         border: 1px solid #ccc;
+         border-radius: 5px;
+         margin-left: 5px;
+         }
+         .search-container:focus-within .search-input {
+         display: inline-block;
+         }
+         .electronicComponentsStyles {
+         padding-left: 50px;
+         margin-top: 20px;
+         }
+         .networkAnalysisStyles {
+         padding: 0px;
+         margin-top: 0px;
+         }
+      </style>
+   </head>
+   <body>
+      <div class="mainHeader">
+         <a href="homePage.html">
+         <img src="electroYodha.png" width="440px" height="90px" alt="">
+         </a>
+         <p style="font-family: 'Times New Roman', Times, serif; font-size: 15px; margin-top: 0;">Environment to meet the hardware</p>
+         <div class="search-container" tabindex="0">
+            <input type="text" placeholder="Search" class="search-input">
+            <button class="search-icon">
+            <img src="searchIcon.png" alt="Search" style="width: 100%; height: 100%;">
+            </button>
+         </div>
+      </div>
+   </body>
+   <head>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Battery</title>
+      <style>
+         body {
+         font-family: 'Times New Roman', Times, serif;
+         margin: 0;
+         padding: 0;
+         background-color: #d3d0d0;
+         }
+         .container {
+         width: 80%;
+         margin: auto;
+         text-align: center;
+         padding: 20px;
+         }
+         header {
+         background: #7e7d7d;
+         color: #fcf6f6;
+         padding: 20px;
+         text-align: center;
+         font-size: 24px;
+         }
+         .questions {
+         background: rgb(242, 240, 240);
+         padding: 20px;
+         box-shadow: 5px 5px 10px rgba(148, 49, 10, 0.1);
+         border-radius: 5px;
+         margin: 20px auto;
+         border: 2px solid rgb(244, 243, 243);
+         text-align: left;
+         }
+         .questions a {
+         display: block;
+         padding: 10px;
+         text-decoration: none;
+         color: #0c0b0b;
+         border-bottom: 1px solid #ccc;
+         } .questions a:last-child {
+         border-bottom: none;
+         }
+         .questions a:hover {
+         color: #007bff;
+         }
+         .answers {
+         text-align: left;
+         background: #fff;
+         padding: 20px;
+         margin-top: 20px;
+         border-radius: 5px;
+         }
+         .highlight {
+         background-color: rgb(185, 185, 183);
+         transition: background-color 0.5s ease-in-out;
+         }
+      </style>
+   </head>
+   <body>
+      <header>
+         <h1>Transformer</h1>
+      </header>
+      <div class="container">
+         <div class="questions">
+            <a href="#battery">What is a transformer in electrical engineering?</a>
+            <a href="#cell">working of transformer?</a>
+            <a href="#components">Types of Transformers?</a>
+            <a href="#cell_vs_battery">what are the ideal transformation equation?</a>
+            <a href="#classification">what is ideal transformer?</a>
+            <a href="#reserve_batteries">what is the working principle of ideal transformer?</a>
+            <a href="#zinccarbonbattery">what is real transformer</a>
+            <a href="#mercuric"> what is Flux Leakage?</a>
+            <a href="#cadmium">Instrument Transformer</a>
+            <a href="#aluminumbattery"> give Transformer EMF Equation?</a>
+            <a href="#functions">what is polarity?</a>
+            <a href="#functions1">Energy Losses in Transformers</a>
+            <a href="#functions2">write a Types of Transformer Losses</a>
+            <a href="#functions3">what is Laminated Steel Cores i transformer</a>
+            <a href="#functions4">Windings</a>
+            <a href="#functions5">History of transformer</a>
+         </div>
+         <div class="answers">
+            <h2 id="battery">What is a transformer in electrical engineering?</h2>
+            <p>Definition:
+               A transformer is a device that transfers electrical energy from one circuit to another without a direct connection
+            </p>
+            <h2 id="cell">working of transformer?</h2>
+            <p>It has two or more coils (windings) wrapped around a core.
+               <br> When AC (alternating current) flows through one coil (primary coil), it creates a magnetic field in the core.
+               <br>This changing magnetic field induces voltage in the other coil (secondary coil) due to Faradays Law of Induction.
+               <br> Key Features:
+               <br>✅ Works only with AC (Alternating Current).
+               <br>✅ No direct electrical connection between circuits—energy transfers through the magnetic field.
+               <br>✅ Used to increase (step-up) or decrease (step-down) voltage levels.
+               .
+            </p>
+            <h2 id="components">Types of Transformers?</h2>
+            <br>Step-Down Transformer → Decreases voltage.
+            <br> Isolation Transformer → Provides safety by separating circuits without changing voltage.
+            <br> 
+            <p>what are the uses of transformer</p>
+            <br>Uses of Transformers:
+            <br>Used in power transmission and distribution (electricity from power plants to homes).
+            <br> Found in electronic devices (chargers, adapters, radios, etc.).
+            <br> Used for signal processing in communication systems.
+            <br>  Sizes of Transformers:
+            <br> Small transformers → Used in mobile chargers and electronic circuits.
+            <br> Large transformers → Used in power grids and industries, weighing hundreds of tons.
+            . </p>
+            <img src="transformer.jpg" height="230px" width="350px" style="margin-left:35%;">
+            <h2 id="cell_vs_battery">what are the ideal transformation equation?</h2>
+            <p>
+            <li>
+               Principles Ideal transformer equations
+               </h3>
+               <p>By Faraday's law of induction:</p>
+               <p>The voltage induced in a coil is proportional to the rate of change of magnetic flux.</p>
+               <img src="formula_of_ideal_transformation_equation.png" height="230px" width="350px" style="margin-left:35%;">>
+               <p>Vp and Vs are the primary and secondary voltages.
+                  <br> Np and Ns are the number of turns in the primary and secondary windings.
+                  <br> Φ is the magnetic flux.
+               </p>
+               <br>
+               <p>what is voltage ratio in transformer
+               </p>
+               <h3>Voltage Ratio (Turns Ratio Formula):</h3>
+               <p>The ratio of primary to secondary voltage is equal to the ratio of turns:
+                  Step-up Transformer: 
+                  <br> a &gt; 1 (Secondary voltage &gt; Primary voltage).
+                  <br> Step-down Transformer: 
+                  <br>lesser (Secondary voltage  Primary voltage).
+                  <img src="voltage_ratioformula.png" height="230px" width="350px" style="margin-left:10%;">
+                  <br>
+               <p>what is power conservation</p>
+               <h3>Power Conservation (Ideal Transformer Assumption):</h3>
+               <p>
+                  <br>According to the law of conservation of energy, power remains the same in primary and secondary windings:
+                  <br>Pp = Ps
+                  <br>
+               <p>what is apparent power equation</p>
+               <h3>Apparent Power:</h3>
+               <br>Vp &times; Ip = Vs &times; Is
+               <br>Real and Reactive Power are also conserved.</p>
+               <br>
+               <p>what is current ration in transformer</p>
+               <h3>🔹 Current Ratio:</h3>
+               <p>
+                  <br>Using power conservation, we derive the current relation:
+                  <br>Is / Ip = Np / Ns = 1 / a
+                  <br>🔹 Ohm's Law and Impedance Transformation:
+                  <br>By applying Ohm's Law and the transformer identity, we get:
+                  <br>Zs = Zp &times; a&sup2;
+                  <br>This shows how impedance is reflected from one side to the other in a transformer.
+               </p>
+               <h2 id="classification">what is ideal transformer?</h2>
+               <p><strong>Ideal transformer:</strong>
+            <li>
+               Definition:
+               <br>An ideal transformer is linear, lossless, and perfectly coupled.
+               </p>
+               <br>🔹 Perfect Coupling Assumptions:
+               <br>Infinitely high core magnetic permeability.
+               <br> Zero net magnetomotive force (MMF):
+               <br>
+               i<sub>p</sub> N<sub>p</sub> -i<sub>s</sub> N<sub>s</sub> = 0
+               <br>
+               where:
+               <br>
+               i<sub>p</sub>, i<sub>s</sub> are the primary and secondary currents.
+               <br>
+               N<sub>p</sub>, N<sub>s</sub> are the number of turns in the primary and secondary windings.
+               are the primary and secondary turns.
+               </p><br>🔹 Ideal Transformer Circuit:
+               <img src="transformer_core.png"  height="230px" width="350px" style="margin-left:18%;">
+               <br> Connected to a voltage source 
+               V<sub>P</sub> on the primary side.
+               <br>Load impedance Z<sub>L</sub> on the secondary side, where 0 &lt; Z<sub>L</sub> &lt; ∞.
+               <h2 id="reserve_batteries">what is the working principle of ideal transformer?</h2>
+               <h2 id="types"><strong> Working Principle:</strong></h2>
+               <p><br>A varying current in the primary winding creates a varying magnetic flux in the core.
+                  <br>This flux links to the secondary winding, inducing a voltage (EMF) due to electromagnetic induction.
+                  <br>Lenz's Law: The secondary current creates a flux opposite to the primary flux.
+                  <br>🔹 Magnetic Flux and Winding Coupling:
+                  <br>The core has infinite permeability, ensuring all magnetic flux passes through both windings.
+                  <br>With a voltage source connected to the primary and a load on the secondary, the MMF cancels to zero.
+               </p>
+               <h2 id="zinccarbonbattery"><strong>what is real transformer</strong></h2>
+               <p>
+               <h3>Real transformer</h3>
+               <img src="real_transformer (2).png" height="230px" width="350px" style="margin-left:35%;">
+               <h2 id="mercuric"><strong> what is Flux Leakage?</strong></h2>
+               <p>The ideal transformer model assumes that all flux generated by the primary winding links all the turns of every winding, 
+                  including itself. In practice, some flux traverses paths that take it outside the windings. Such flux is termed 
+                  <b>leakage flux</b>, and results in leakage inductance in series with the mutually coupled transformer windings.
+               </p>
+               <p>Leakage flux results in energy being alternately stored in and discharged from the magnetic fields with each cycle of the power supply. 
+                  It is not directly a power loss, but it causes <b>inferior voltage regulation</b>, making the secondary voltage not 
+                  directly proportional to the primary voltage, especially under heavy loads. Transformers are therefore normally designed 
+                  to have very low leakage inductance.
+               </p>
+               <p>In some applications, increased leakage is desired, and long magnetic paths, air gaps, or magnetic bypass shunts may 
+                  deliberately be introduced in a transformer design to limit the short-circuit current it will supply. <b>Leaky transformers</b> 
+                  may be used to supply loads that exhibit negative resistance, such as:
+               </p>
+               <p>
+                  • Electric arcs <br>
+                  • Mercury- and sodium-vapor lamps <br>
+                  • Neon signs <br>
+                  • Electric arc welders (for safely handling loads that periodically short-circuit)
+               </p>
+               <p>Air gaps are also used to prevent a transformer from saturating, especially in <b>audio-frequency transformers</b> where 
+                  DC current flows in the windings. A <b>saturable reactor</b> exploits core saturation to control alternating current.
+               </p>
+               <p>Knowledge of leakage inductance is useful when transformers are operated in parallel. If two transformers have the same 
+                  <b>percent impedance</b> and <b>winding leakage reactance-to-resistance (X/R) ratio</b>, they will share load power 
+                  in proportion to their ratings. However, in commercial transformers, impedance tolerances vary significantly, and the 
+                  impedance and X/R ratio of different capacity transformers also tend to differ.
+               </p>
+               <br>
+               <h3>Equivalent Circuit</h3>
+               <p><b>See also:</b> Steinmetz Equivalent Circuit</p>
+               <p>A practical transformer's behavior can be represented by an <b>equivalent circuit model</b>, which includes an 
+                  ideal transformer.
+               </p>
+               <p><b>Winding Joule Losses and Leakage Reactance:</b><br>
+                  These are represented by the following series loop impedances in the model:<br>
+                  • <b>Primary winding:</b> R<sub>P</sub>, X<sub>P</sub> <br>
+                  • <b>Secondary winding:</b> R<sub>S</sub>, X<sub>S</sub> 
+               </p>
+               <p>In circuit equivalence transformation, R<sub>S</sub> and X<sub>S</sub> are usually referred to the primary side by multiplying 
+                  these impedances by the turns ratio squared, (N<sub>P</sub> / N<sub>S</sub>)² = a².
+               </p>
+               <img src="real_transformer.png" height="230px" width="350px" style="margin-left:35%;">
+               <h3>Equivalent Circuit</h3>
+               <p><b>Core loss and reactance</b> are represented by the following shunt leg impedances in the model:</p>
+               <p>
+                  • <b>Core or iron losses:</b> R<sub>C</sub> <br>
+                  • <b>Magnetizing reactance:</b> X<sub>M</sub> <br>
+               </p>
+               <p>R<sub>C</sub> and X<sub>M</sub> together form the <b>magnetizing branch</b> of the model.</p>
+               <p>Core losses occur due to:</p>
+               <p><b>Hysteresis losses</b> (due to the nonlinear magnetic effects in the core). <br>
+                  • <b>Eddy current losses</b> (due to Joule heating in the core, proportional to the square of the core flux). <br>
+               </p>
+               <p>A <b>magnetizing current</b> (I<sub>M</sub>) is needed to maintain the mutual flux in the core. This current is in phase with the flux, and its relationship is nonlinear due to core saturation.</p>
+               <p>However, in transformer models, all impedances are assumed to be <b>linear</b>, so saturation effects are usually not included.</p>
+               <p>When a sinusoidal supply is applied, the <b>core flux</b> lags the induced EMF by <b>90°</b>. With the secondary winding open, the magnetizing branch current (I<sub>0</sub>) equals the no-load current of the transformer.</p>
+               <h2 id="cadmium"><strong>Instrument Transformer</strong></p></h2>
+               <img src="Instrument_transformer.jpg" height="230px" width="350px" style="margin-left:35%;">
+               <p>
+               <p>Instrument transformers use a <b>polarity dot</b> and markings (e.g., X1 on the low-voltage side) to indicate the phase relationship between primary and secondary windings.</p>
+               <p>The equivalent circuit model, though called "exact," includes approximations. For simplicity, the magnetizing branch impedance is assumed to be high and moved to the left of the primary impedance. This introduces some error but allows easy combination of primary and secondary impedances.</p>
+               <p>Transformer impedance and ratio parameters can be determined using these tests:</p>
+               </p>• <b>Open-circuit test</b> <br>
+               • <b>Short-circuit test</b> <br>
+               • <b>Winding resistance test</b> <br>
+               • <b>Transformer ratio test</b> <br>
+               <p>
+               <h2 id="aluminumbattery"><strong> give Transformer EMF Equation </strong></h2>
+               </h></p>
+               <h3>Transformer EMF Equation</h3>
+               <p>If the flux in the core is sinusoidal, the voltage (E<sub>rms</sub>) of a winding is given by:</p>
+               <p>
+                  E<sub>rms</sub> = 4.44 * f * N * A *B<sub>peak</sub> <br>
+               </p>
+               <p>Where:</p>
+               <p>
+                  • <b>f</b> = supply frequency <br>
+                  • <b>N</b> = number of turns <br>
+                  • <b>A</b> = core cross-sectional area (m²) <br>
+                  • <b>B<sub>peak</sub></b> = peak magnetic flux density (T) <br>
+               </p>
+               <h2 id="functions">what is polarity?</h2>
+               <h3>Polarity</h3>
+               <p>A <b>dot convention</b> is used in transformer diagrams, nameplates, or terminal markings.</p>
+               <p>If current enters the <b>dot end</b> of the primary winding, it induces a voltage with <b>positive polarity</b> at the dot end of the secondary winding.</p>
+               <p>For three-phase transformers, nameplates indicate phase relationships using a phasor diagram or a code showing wye or delta connections.</p>
+               <br>
+               <h3>what is effect of frequency in transformer</h3>
+               <h3>Effect of Frequency</h3>
+               <p>The transformer EMF increases with frequency. Higher frequencies allow smaller cores and fewer turns but also increase:</p>
+               <p>
+                  • <b>Core losses</b> (hysteresis and eddy currents) <br>
+                  • <b>Conductor skin effect</b> (higher resistance due to AC at high frequency) <br>
+               </p>
+               <p><b>Applications of different frequencies:</b></p>
+               <p>
+                  • <b>400 Hz</b> - Used in aircraft and military equipment to reduce transformer weight. <br>
+                  • <b>16.7 Hz or 25 Hz</b>- Used in railway electrification (results in larger transformers). <br>
+               </p>
+               <p><b>Low-frequency operation:</b> At lower than designed frequencies, the magnetizing current increases, which may require checking voltage, losses, and cooling.</p>
+               <p>Transformers used in <b>electric trains</b> must handle different voltages and frequencies (e.g., 50 Hz to 16.7 Hz, up to 25 kV).</p>
+               <p>At <b>very high frequencies</b>, transformer cores can be much smaller. This is used in <b>switch-mode power supplies (SMPS)</b>, where a high-frequency transformer steps up/down voltage.</p>
+               <p><b>High-frequency transformers</b> use special core materials:</p>
+               <p>
+                  • <b>Ferrite cores</b> -Low hysteresis and eddy-current losses but lower flux density than iron. <br>
+                  • <b>Iron-powder cores</b> - Used in power electronics. <br>
+               </p>
+               <p><b>High-frequency issues:</b> Large power transformers are vulnerable to <b>insulation failure</b> due to high-frequency transient voltages caused by switching or lightning.</p>
+               <h2 id="functions1">Energy Losses in Transformers?</h2>
+               <p>Transformers experience energy losses mainly due to winding and core losses. As transformer capacity increases, efficiency improves. Most distribution transformers have an efficiency of 98–99%.</p>
+               <p>Since losses vary with load, it is useful to measure:</p>
+               <ul>
+                  <li>No-load loss</li>
+                  <li>Full-load loss</li>
+                  <li>Half-load loss</li>
+               </ul>
+               <p>At no-load, core losses (hysteresis and eddy currents) dominate, while at full-load, winding losses increase. Even an idle transformer consumes energy.</p>
+               <p>To reduce losses, energy-efficient transformers use:</p>
+               <ul>
+                  <li><b>Larger cores</b></li>
+                  <li><b>High-quality silicon steel</b></li>
+                  <li><b>Amorphous steel</b> (for minimal core loss)</li>
+                  <li><b>Thicker wires</b> (to reduce resistance)</li>
+               </ul>
+               <p>However, these improvements increase initial cost, creating a trade-off between cost and efficiency.</p>
+               <h2 id="functions2">write a Types of Transformer Losses?</h2>
+               <h3>Types of Transformer Losses</h3>
+               <h4>1. Winding Joule Losses</h4>
+               <p>Joule heating occurs due to current passing through the winding resistance. At higher frequencies, <b>skin effect</b> and <b>proximity effect</b> increase resistance and losses.</p>
+               <h3>2. Hysteresis Losses<br></h3>
+               <p>When the magnetic field reverses, energy is lost due to hysteresis in the core material. The heat energy lost per cycle follows Steinmetz's equation:</p>
+               <p>
+                  Hysteresis loss = η × f × B<sub>max</sub><sup>1.6</sup>
+               </p>
+               <p>Where:</p>
+               <ul>
+                  <li><b>f</b> = frequency</li>
+                  <li><b>η</b> = hysteresis coefficient</li>
+                  <li><b>B<sub>max</sub></b> = maximum flux density</li>
+               </ul>
+               <br>
+               <h3>Eddy Current Losses</h3>
+               <p>Changing magnetic fields induce eddy currents in the transformer core, causing heating. Losses depend on:</p>
+               <ul>
+                  <li>Square of frequency</li>
+                  <li>Inverse square of lamination thickness</li>
+               </ul>
+               <p>To reduce eddy currents, transformer cores are made of <b>thin laminated plates</b> rather than solid metal.</p>
+               <br>
+               <h3>what is Magnetostriction and Transformer Hum</h3>
+               <h3>4. Magnetostriction and Transformer Hum</h3>
+               <p>Magnetic flux causes the core to expand and contract slightly, a process called <b>magnetostriction</b>. This produces an audible "transformer hum."</p>
+               <br>
+               <h3>what is Stray Losses</h3>
+               <h3>5. Stray Losses</h3>
+               <p>Leakage flux can induce eddy currents in nearby metal parts, converting energy into heat. This causes additional power loss.</p>
+               <br>
+               <h3>what is Radiative Losses</h3>
+               <h3>6. Radiative Losses</h3>
+               <p>Transformers also lose energy through electromagnetic radiation, but these losses are usually small.</p>
+               <h3>7. Mechanical Vibration and Noise</h3>
+               <p>In addition to magnetostriction, fluctuating magnetic fields cause vibrations between the primary and secondary windings. These vibrations transmit noise through the metal structure, amplifying transformer hum.</p>
+               <h3>Construction of Transformer Cores</h3>
+               <p>Transformers use different types of cores to minimize energy losses. The choice of core material affects efficiency, cost, and performance.</p>
+               <img src="Power_transformer.gif" height="230px" width="350px" style="margin-left:35%;">
+               <h3>Closed-Core Transformers</h3>
+               <p>Closed-core transformers are classified into two types:</p>
+               <ul>
+                  <li><b>Core Form:</b> Windings surround the core.</li>
+                  <li><b>Shell Form:</b> Core surrounds the windings.</li>
+               </ul>
+               <p>Each design has different advantages:</p>
+               <h3>Core Form Transformers</h3>
+               <ul>
+                  <li>More economical.</li>
+                  <li>Common in distribution transformers.</li>
+                  <li>Used for power transformers rated ≤ 230 kV or 75 MVA.</li>
+               </ul>
+               <br>
+               <h3>Shell Form Transformers</h3>
+               <h3>Shell Form Transformers</h3>
+               <ul>
+                  <li>Preferred for extra-high voltage and high MVA applications.</li>
+                  <li>Better short-circuit strength and durability.</li>
+                  <li>More resistant to transportation damage.</li>
+                  <li>More labor-intensive to manufacture.</li>
+               </ul>
+               <h3 id="functions3">what is Laminated Steel Cores i transformer?</h3>
+               <p>Changing magnetic fields induce eddy currents in the transformer core, causing heating. Losses depend on:</p>
+               <img src="Shell.jpg" height="230px" width="350px" style="margin-left:35%;">
+               <h3>Laminated Steel Cores</h3>
+               <p>
+                  Transformers for use at power or audio frequencies typically have cores made of high permeability silicon steel. 
+                  The steel has a permeability many times that of free space, which helps reduce the magnetizing current and 
+                  confines the flux to a path that closely couples the windings.
+               </p>
+               <p>
+                  Early transformer developers found that solid iron cores caused excessive eddy current losses. To mitigate this,
+                  they started using cores made of bundles of insulated iron wires. Later, the design evolved to stacking thin 
+                  steel laminations, which significantly reduced eddy currents.
+               </p>
+               <img src="Laminating_core.png" height="230px" width="350px" style="margin-left:35%;">
+               <h3>E-I and C-Core Laminated Designs</h3>
+               <p>
+                  One common design of laminated cores is the <b>E-I transformer</b>. It consists of interleaved stacks of 
+                  E-shaped steel sheets capped with I-shaped pieces, forming the name "E-I." This design is cost-effective but 
+                  has higher energy losses compared to other core types.
+               </p>
+               <p>
+                  Another type is the <b>C-core transformer</b>. It is made by winding a steel strip into a rectangular shape, 
+                  bonding the layers together, and then cutting it in half to form two C-shaped pieces. These halves are 
+                  reassembled using a steel strap. The benefit of this design is that the magnetic flux flows parallel to the 
+                  metal grain, reducing resistance and improving efficiency.
+               </p>
+               <p>
+                  Steel cores have a property called <b>remanence</b>, which means they retain some magnetism even after the power is turned off. When power is restored, this remaining magnetism can cause a brief surge in current (inrush current) before stabilizing. Fuses and other protection devices are used to handle this temporary surge safely.
+               </p>
+               <h3>Solid Cores</h3>
+               <p>
+                  <b>Powdered iron cores</b> are used in circuits operating at higher frequencies, such as switch-mode power supplies 
+                  (above mains frequency). They offer high magnetic permeability and electrical resistance, reducing energy losses.
+               </p>
+               <p>
+                  For even higher frequencies (VHF and above), <b>ferrite cores</b> are used. These are made from non-conductive magnetic ceramics, which help reduce energy loss. Some radio-frequency transformers use <b>movable cores</b> (also called "slugs") to adjust coupling and bandwidth.
+               </p>
+               <br>
+               <h3>what is Toroidal Cores</h3>
+               <h3>Toroidal Cores</h3>
+               <p>
+                  <b>Toroidal transformers</b> have a ring-shaped core made from a long strip of steel or other materials. Their shape 
+                  eliminates air gaps, reducing energy loss and improving efficiency.
+               </p>
+               <p>
+                  Compared to E-I transformers, toroidal transformers are:
+               <ul>
+                  <li>More efficient</li>
+                  <li>Smaller and lighter</li>
+                  <li>Less noisy (useful for audio applications)</li>
+                  <li>Better at preventing electromagnetic interference</li>
+               </ul>
+               </p>
+               <p>
+                  However, toroidal transformers are also more expensive and difficult to manufacture, making them less common for high-power applications.
+               </p>
+               <img src="Small_toroidaltransformer.jpg" height="230px" width="350px" style="margin-left:35%;">
+               <h2 id="functions4">Windings</h2>
+               <img src="Windings.jpg" height="230px" width="350px" style="margin-left:35%;">
+               <img src="Cut _view_through_transformer_windings..png" height="230px" width="350px" style="margin-left:35%;">
+               <p>The electrical conductor used for the windings depends upon the application, but in all cases, the individual turns must be electrically insulated from each other to ensure that the current travels throughout every turn.</p>
+               <p>For small transformers, enameled magnet wire is used. Larger transformers use copper rectangular strip conductors insulated by oil-impregnated paper.</p>
+               <p>High-frequency transformers use Litz wire to minimize skin-effect and proximity effect losses.</p>
+               <h3>Cooling</h3>
+               <p>Transformers use different cooling methods:</p>
+               <ul>
+                  <li>Natural convection and radiation for small transformers</li>
+                  <li>Forced-air or forced-oil cooling for large transformers</li>
+                  <li>Liquid-immersed transformers use oil for both cooling and insulation</li>
+                  <li>Some transformers use nitrogen or sulfur hexafluoride gas for insulation</li>
+               </ul>
+               <h3> Insulation</h3>
+               <p>Insulation materials include paper, oil, and specialized dielectric fluids.</p>
+               <p>Polychlorinated biphenyls (PCBs) were historically used but are now banned due to environmental concerns.</p>
+               <h3>5. Applications</h3>
+               <p>Transformers are used in:</p>
+               <ul>
+                  <li>Power transmission and distribution</li>
+                  <li>Electronic circuits and power supplies</li>
+                  <li>Industrial machinery and automation</li>
+               </ul>
+               <img src="Substation_transformerundergoingtesting..jpg" height="230px" width="350px" style="margin-left:35%;">
+               <h3>4. Insulation</h3>
+               <p>Insulation must be provided between windings, core, and terminals.</p>
+               <p>Methods include varnish, polymer films, resin coating, and oil-impregnated paper.</p>
+               <p>Proper insulation prevents short circuits and maintains transformer efficiency.</p>
+               <h3> Flux Leakage</h3>
+               <p>Flux leakage occurs when some magnetic flux escapes the core, reducing efficiency.</p>
+               <p>Cutaway view of transformer windings.</p>
+               <h3>Legend:</h3>
+               <p><b>White</b>: Air, liquid, or other insulating medium</p>
+               <p><b>Green spiral</b>: Grain-oriented silicon steel</p>
+               <p><b>Black</b>: Primary winding</p>
+               <p><b>Red</b>: Secondary winding</p>
+               <h3> Bushings</h3>
+               <p>Large transformers have insulated bushings made of porcelain or polymers.</p>
+               <p>They control the electric field gradient and prevent oil leakage.</p>
+               <img src="Schematic.gif" height="230px" width="350px" style="margin-left:35%;">
+               <h3>Applications</h3>
+               <p>Transformers are used in:</p>
+               <ul>
+                  <li>Power transmission and distribution</li>
+                  <li>Electronic circuits and power supplies</li>
+                  <li>Industrial machinery and automation</li>
+               </ul>
+               <p>An electrical substation in Melbourne, Australia showing three of five 220 kV -66 kV transformers, each with a capacity of 150 MVA.</p>
+               <p>Camouflaged transformer in Langley City, Canada.</p>
+               <p>Transformers can be classified in many ways, such as the following:</p>
+               <ul>
+                  <li><b>Power rating:</b> From a fraction of a volt-ampere (VA) to over a thousand MVA.</li>
+                  <li><b>Duty of a transformer:</b> Continuous, short-time, intermittent, periodic, varying.</li>
+                  <li><b>Frequency range:</b> Power-frequency, audio-frequency, or radio-frequency.</li>
+                  <li><b>Voltage class:</b> From a few volts to hundreds of kilovolts.</li>
+                  <li><b>Cooling type:</b> Dry or liquid-immersed; self-cooled, forced air-cooled; forced oil-cooled, water-cooled.</li>
+                  <li><b>Application:</b> Power supply, impedance matching, output voltage and current stabilizer, pulse, circuit isolation, power distribution, rectifier, arc furnace, amplifier output, etc.</li>
+                  <li><b>Basic magnetic form:</b> Core form, shell form, concentric, sandwich.</li>
+                  <li><b>Constant-potential transformer descriptor:</b> Step-up, step-down, isolation.</li>
+                  <li><b>General winding configuration:</b> By IEC vector group, two-winding combinations of the phase designations delta, wye or star, and zigzag; autotransformer, Scott-T.</li>
+                  <li><b>Rectifier phase-shift winding configuration:</b> 2-winding, 6-pulse; 3-winding, 12-pulse; ..., n-winding, [n - 1]·6-pulse; polygon; etc.</li>
+               </ul>
+               <h2 id="functions5">History of transformer</h2>
+               <p>Faraday's experiment with induction between coils of wire
+               </p>
+               <br>Electromagnetic induction, the principle of the operation of the transformer, was discovered independently by Michael Faraday in 1831 and Joseph Henry in 1832. Only Faraday furthered his experiments to the point of working out the equation describing the relationship between EMF and magnetic flux now known as Faraday's law of induction:
+               <br>where   is the magnitude of the EMF in volts and ΦB is the magnetic flux through the circuit in webers.
+               <br>Faraday performed early experiments on induction between coils of wire, including winding a pair of coils around an iron ring, thus creating the first toroidal closed-core transformer.However he only applied individual pulses of current to his transformer, and never discovered the relation between the turns ratio and EMF in the windings.
+               </p>
+               <img src="Faradays_experiment_induction.png" height="230px" width="350px" style="margin-left:35%;">
+               <p>Induction coil, 1900, Bremerhaven, Germany </p>
+               <h3> Induction coils</h3>
+               <p>Main article: Induction coil</p>
+               <img src="Faradaysrin_transformer.png" height="230px" width="350px" style="margin-left:35%;">
+               <h3>Faraday's Ring Transformer</h3>
+               <p>The first type of transformer to see wide use was the induction coil, invented by Irish-Catholic Rev. Nicholas Callan of Maynooth College, Ireland, in 1836. He was one of the first researchers to realize that the more turns the secondary winding has in relation to the primary winding, the larger the induced secondary EMF will be.</p>
+               <p>Induction coils evolved from scientists' and inventors' efforts to get higher voltages from batteries. Since batteries produce direct current (DC) rather than alternating current (AC), induction coils relied upon vibrating electrical contacts that regularly interrupted the current in the primary winding to create the flux changes necessary for induction. Between the 1830s and the 1870s, efforts to build better induction coils, mostly by trial and error, slowly revealed the basic principles of transformers.</p>
+               <h3>First Alternating Current Transformers</h3>
+               <p>By the 1870s, efficient generators producing alternating current (AC) were available, and it was found that AC could power an induction coil directly, without an interrupter.</p>
+               <p>In 1876, Russian engineer Pavel Yablochkov invented a lighting system based on a set of induction coils where the primary windings were connected to a source of AC. The secondary windings could be connected to several 'electric candles' (arc lamps) of his own design. The coils Yablochkov employed functioned essentially as transformers.</p>
+               <p>In 1878, the Ganz factory in Budapest, Hungary, began producing equipment for electric lighting and, by 1883, had installed over fifty systems in Austria-Hungary. Their AC systems used arc and incandescent lamps, generators, and other equipment.</p>
+               <p>In 1882, Lucien Gaulard and John Dixon Gibbs first exhibited a device with a laminated plate open iron core, initially called a 'secondary generator,' in London. Their invention was widely criticized at first but later gained attention. In 1884, they demonstrated it in Turin, Italy, where it was highly successful and adopted for an electric lighting system. The open-core device used a fixed 1:1 ratio to supply a series circuit for the utilization load (lamps), and the voltage was controlled by moving the iron core in or out.</p>
+               <h3>Early Series Circuit Transformer Distribution</h3>
+               <p>Induction coils with open magnetic circuits are inefficient at transferring power to loads. Until about 1880, the paradigm for AC power transmission from a high voltage supply to a low voltage load was a series circuit. Open-core transformers with a ratio near 1:1 were connected with their primaries in series to allow use of a high voltage for transmission while presenting a low voltage to the lamps. The inherent flaw in this method was that turning off a single lamp (or other electric device) affected the voltage supplied to all others on the same circuit. Many adjustable transformer designs were introduced to compensate for this problematic characteristic of the series circuit, including those employing methods of adjusting the core or bypassing the magnetic flux around part of a coil.Efficient, practical transformer designs did not appear until the 1880s, but within a decade, the transformer would be instrumental in the war of the currents, and in seeing AC distribution systems triumph over their DC counterparts, a position in which they have remained dominant ever since.</p>
+               <img src="Shell_transformer.jpg" height="230px" width="350px" style="margin-left:35%;">
+               <p>
+                  <img src="Eshaped_plates_transformer.jpg" height="230px" width="350px" style="margin-left:35%;">
+               <p>E-shaped Plates for Transformer Cores
+               <p>
+               <p>Developed by Westinghouse</p>
+               <h3>Westinghouse Electric and AC Technology</h3>
+               <p>Building on the advancement of AC technology in Europe, George Westinghouse founded the Westinghouse Electric in Pittsburgh, Pennsylvania, on January 8, 1886.</p>
+               <p>The new firm became active in developing alternating current (AC) electric infrastructure throughout the United States.</p>
+               <h3>Challenges with Transformer Designs</h3>
+               <p>The Edison Electric Light Company held an option on the US rights for the ZBD transformers, requiring Westinghouse to pursue alternative designs on the same principles.</p>
+               <p>George Westinghouse bought Gaulard and Gibbs' patents for $50,000 in February 1886.</p>
+               <h3>William Stanley's Contribution</h3>
+               <p>Westinghouse assigned William Stanley the task of redesigning the Gaulard and Gibbs transformer for commercial use in the United States.</p>
+               <p>Stanley's first patented design used induction coils with single cores of soft iron and adjustable gaps to regulate the EMF in the secondary winding.</p>
+               <p>This design was first used commercially in the US in 1886.</p>
+               <h3>Development of E-Shaped Core</h3>
+               <p>Westinghouse, Stanley, and associates developed a core that was easier to manufacture.</p>
+               <p>It consisted of a stack of thin 'E-shaped' iron plates insulated by thin sheets of paper or other insulating material.</p>
+               <p>Pre-wound copper coils could be slid into place, and straight iron plates laid in to create a closed magnetic circuit.</p>
+               <h3>Conclusion </h3>
+               <p>The foundation of Westinghouse Electric and its pivotal role in the advancement of 
+                  AC technology marked a turning point in electrical history. Through the innovative 
+                  efforts of George Westinghouse, William Stanley, and their collaborators, the 
+                  development of practical transformer designs and manufacturing methods laid the 
+                  groundwork for the modern power distribution system. The evolution from early 
+                  transformer challenges to the successful creation of the E-shaped core represents 
+                  not just engineering progress, but a legacy of innovation that continues to power 
+                  the world today.
+               </p>
+         </div>
+      </div>
+      <script>
+         document.querySelectorAll(".questions a").forEach(link => {
+            link.addEventListener("click", function(event) {
+                event.preventDefault();
+                let targetId = this.getAttribute("href").substring(1);
+                let targetElement = document.getElementById(targetId);
+                
+                document.querySelectorAll(".answers h2").forEach(el => {
+                    el.classList.remove("highlight");
+                });
+         
+                targetElement.scrollIntoView({ behavior: "smooth", block: "start" });
+         
+                setTimeout(() => {
+                    targetElement.classList.add("highlight");
+                }, 500);
+         
+                setTimeout(() => {
+                    targetElement.classList.remove("highlight");
+                }, 2000);
+            });
+         });   
+      </script>
+   </body>
+</html>

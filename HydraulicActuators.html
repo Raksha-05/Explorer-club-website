@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>electroyodha.com</title>
+        <style>
+            .mainHeader {
+            color: rgb(0, 0, 0);
+            text-align: center;
+            padding: 10px;
+            font-size: 30px;
+            font-family: 'Times New Roman', Times, serif;
+            font-weight: bolder;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            position: relative;
+            }
+            .bodyAccessButtons {
+            border: none;
+            font-weight: bold;
+            width: 150px;
+            height: 40px;
+            cursor: pointer;
+            font-family: 'Times New Roman', Times, serif;
+            }
+            .bodyAccessButtons:hover {
+            background-color: #a9a9a9c8;
+            }
+            .bodyAccessButtons:active {
+            box-shadow: 1px #666;
+            transform: translateY(2px);
+            }
+            .search-container {
+            position: absolute;
+            top: 30px;
+            right: 30px;
+            display: flex;
+            align-items: center;
+            }
+            .search-icon {
+            cursor: pointer;
+            width: 30px;
+            height: 30px;
+            border: none;
+            background: none;
+            padding: 0;
+            margin-left: 5px;
+            }
+            .search-input {
+            display: none;
+            padding: 10px;
+            font-size: 16px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            margin-left: 5px;
+            }
+            .search-container:focus-within .search-input {
+            display: inline-block;
+            }
+            .electronicComponentsStyles {
+            padding-left: 50px;
+            margin-top: 20px;
+            }
+            .networkAnalysisStyles {
+            padding: 0px;
+            margin-top: 0px;
+            }
+            .clickable {
+            cursor: pointer;
+            }
+            .question p:hover{
+            color: #007bff;
+            }
+            .spacer {
+            height: 0px; /* Space to create scroll effect */
+            }
+            .head{
+            background: #6b6868;
+            color: #fcf6f6;
+            padding: 50px;
+            text-align: center;
+            font-size: 56px;
+            font-weight: bold;
+            margin-top: 0;
+            margin-bottom: 0;
+            }
+            .targetParagraph{
+            text-align: left;
+            background: #fff;
+            padding: 20px;
+            margin-top: 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            }
+            .targetParagraph1{
+            text-align: left;
+            background: #fff;
+            padding: 20px;
+            margin-top: 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            }
+            .targetParagraph2{
+            text-align: left;
+            background: #fff;
+            padding: 20px;
+            margin-top: 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            }
+            .targetParagraph3{
+            text-align: left;
+            background: #fff;
+            padding: 20px;
+            margin-top: 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            }
+            .targetParagraph4{
+            text-align: left;
+            background: #fff;
+            padding: 20px;
+            margin-top: 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            }
+            .targetParagraph5{
+            text-align: left;
+            background: #fff;
+            padding: 20px;
+            margin-top: 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            }
+            .targetParagraph6{
+            text-align: left;
+            background: #fff;
+            padding: 20px;
+            margin-top: 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            }
+            .targetParagraph7{
+            text-align: left;
+            background: #fff;
+            padding: 20px;
+            margin-top: 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            }
+            .question{
+            background: rgb(242, 240, 240);
+            padding: 20px;
+            box-shadow: 5px 5px 10px rgba(148, 49, 10, 0.1);
+            border-radius: 5px;
+            margin: 20px auto;
+            border: 2px solid rgb(244, 243, 243);
+            text-align: left;
+            margin-top: 0;
+            }
+            .container {
+            width: 80%;
+            margin: 0;
+            text-align: center;
+            padding: 20px;
+            }
+            body{
+            font-family: 'Times New Roman', Times, serif;
+            margin: 0;
+            padding: 0;
+            background-color: #d3d0d0;
+            }
+            .answer{
+            background-color: white;
+            }
+        </style>
+        <script>
+            function scrollToParagraph() {
+            document.getElementById('targetParagraph').scrollIntoView({ behavior: 'smooth' });
+            }
+            function scrollToParagraph1() {
+            document.getElementById('targetParagraph1').scrollIntoView({ behavior: 'smooth' });
+            }
+            function scrollToParagraph2() {
+            document.getElementById('targetParagraph2').scrollIntoView({ behavior: 'smooth' });
+            }
+            function scrollToParagraph3() {
+            document.getElementById('targetParagraph3').scrollIntoView({ behavior: 'smooth' });
+            }
+            function scrollToParagraph4() {
+            document.getElementById('targetParagraph4').scrollIntoView({ behavior: 'smooth' });
+            }
+            function scrollToParagraph5() {
+            document.getElementById('targetParagraph5').scrollIntoView({ behavior: 'smooth' });
+            }
+            function scrollToParagraph6() {
+            document.getElementById('targetParagraph6').scrollIntoView({ behavior: 'smooth' });
+            }
+            function scrollToParagraph7() {
+            document.getElementById('targetParagraph7').scrollIntoView({ behavior: 'smooth' });
+            }
+            
+        </script>
+    </head>
+    <body>
+        <div class="mainHeader">
+            <a href="homePage.html">
+            <img src="electroYodha.png" width="440px" height="90px" alt="">
+            </a>
+            <p style="font-family: 'Times New Roman', Times, serif; font-size: 15px; margin-top: 0;">Environment to meet the hardware</p>
+            <div class="search-container" tabindex="0">
+                <input type="text" placeholder="Search" class="search-input">
+                <button class="search-icon">
+                <img src="searchIcon.png" alt="Search" style="width: 100%; height: 100%;">
+                </button>
+            </div>
+        </div>
+        <div>
+        <p class="head">Hydraulic Actuators</p>
+        <div style=" margin-left: 100px; margin-right:100px;">
+        <p style="font-size: 16px;" class="container">
+        <div class="question">
+            <p><span class="clickable" onclick="scrollToParagraph()">What are Hydraulic Actuators? </span></p>
+            <div class="spacer"></div>
+            <hr style="margin: 0;">
+            <p><span class="clickable" onclick="scrollToParagraph1()">Types of Hydraulic Actuators?</span></p>
+            <div class="spacer"></div>
+            <hr style="margin: 0;">
+            <p><span class="clickable" onclick="scrollToParagraph2()">Specifications of hydraulic actuator</span></p>
+            <div class="spacer"></div>
+            <hr style="margin: 0;">
+            <p><span class="clickable" onclick="scrollToParagraph3()">Hydraulic Actuator System & Its Working</span></p>
+            <div class="spacer"></div>
+            <hr style="margin: 0;">
+            <p><span class="clickable" onclick="scrollToParagraph5()">Hydraulic Actuator Advantages & Disadvantages</span></p>
+            <div class="spacer"></div>
+            <hr style="margin: 0;">
+            <p><span class="clickable" onclick="scrollToParagraph6()">Applications of Hydraulic Actuators</span></p>
+            <div class="spacer"></div>
+            <hr style="margin: 0;">
+        </div>
+        <div style="background-color: white;padding-left: 30px;padding-top: 30px;padding-bottom: 30px;">
+            <p id="targetParagraph">
+            <p style="font-weight: bold;font-size: 18px">What are Hydraulic Actuators? </p>
+            <ul>
+                <p>Hydraulic actuator definition is, a device that is used to change the fluid’s pressure energy into mechanical is known as a hydraulic actuator. The hydraulic actuator includes a cylinder or a fluid motor that works through hydraulic power for mechanical operation. The mechanical motion provides an output in the form of rotary, linear otherwise oscillatory motion. When liquids are almost unfeasible to compress, then a hydraulic actuator uses a large force.
+                <p>The Hydraulic actuator working principle is, it uses liquid pressure to work instead of instrument air pressure to provide a force on the diaphragm to move the valve actuator,
+                    then to the stem of the position valve. Almost all types of hydraulic actuators use a piston instead of a diaphragm for changing liquid pressure into mechanical power.
+                </p>
+                <img src="hydralicacctuator.png" height=" 230px" width="350px" style="margin-left: 35%;">
+            </ul>
+            </p>
+            <p id="targetParagraph2">
+            <p style="font-weight: bold;font-size: 18px">Types of Hydraulic Actuators?</p>
+            <ul>
+            <p>Hydraulic actuators are classified into three types based on actuation like linear actuator, rotary actuator, and semi-rotary actuator.</p>
+            <p>•	A linear actuator is used for linear actuation. They provide the force or motion within a straight line, such hydraulic actuators are called a hydraulic cylinders.</p>
+            <p>•	A rotary actuator is used for rotary actuation. They provide the torque or rotational motion; such hydraulic actuators are called hydraulic motors. By using these actuators, constant angular movement can be achieved.</p>
+            <p>•	The semi-rotary actuator is used for the partial angle of actuation. These are capable of partial angular movements that can be numerous complete revolutions although 360 degrees or below is more usual.</p>
+            <p id="targetParagraph3">
+            <p style="font-weight: bold;font-size: 18px">Specifications of hydraulic actuator</p>
+            <ul class="specification-list">
+                <li class="specification-item"><strong>Supply Voltage:</strong> Full bridge supply 24 V ± 10% (Range: 21.6 V to 26.4 V)</li>
+                <li class="specification-item"><strong>Battery Voltage Supply:</strong> 20 V to 36 V</li>
+                <li class="specification-item"><strong>Input Power:</strong> 40 VA max</li>
+                <li class="specification-item"><strong>Controlled Current Outputs:</strong> 0 to 1.6 A</li>
+                <li class="specification-item"><strong>PWM Signal Frequency:</strong> 160 Hz</li>
+                <li class="specification-item"><strong>Supply Voltage:</strong> Full bridge supply 24 V ± 10% (Range: 21.6 V to 26.4 V)</li>
+                <li class="specification-item"><strong>Battery Voltage Supply:</strong> 20 V to 36 V</li>
+                <li class="specification-item"><strong>Input Power:</strong> 40 VA max</li>
+                <li class="specification-item"><strong>Controlled Current Outputs:</strong> 0 to 1.6 A</li>
+                <li class="specification-item"><strong>PWM Signal Frequency:</strong> 160 Hz</li>
+                <li class="specification-item"><strong>Primary Current:</strong> 0.2 to 1.1 A</li>
+                <li class="specification-item"><strong>Maximum Current:</strong> 1.6 A</li>
+                <li class="specification-item"><strong>Differential Inlet:</strong> 0 to ± 10 V (or) 0 to ± 20 mA</li>
+                <li class="specification-item"><strong>Ramp Time:</strong> 1 to 10 seconds @ 100% of nominal value</li>
+                <li class="specification-item"><strong>Ambient Temperature Range:</strong> -10 °C to 70 °C</li>
+                <li class="specification-item"><strong>Connections:</strong> Plug connector, 64-pole & DIN 41612</li>
+            </ul>
+            <p id="targetParagraph4">
+            <p style="font-weight: bold;font-size: 18px">Hydraulic Actuator System & Its Working</p>
+            <p>
+                This system mainly uses Pascal’s Law, which states that when pressure is applied at a particular point to a limited fluid within a container, it transmits evenly in all directions within the liquid and the container's walls without any loss.
+            </p>
+            <p>
+                If pressure (P) is applied to an area (A), then the output force due to the applied force will be:
+                <strong>F = P * A</strong>
+            </p>
+            <p>
+                If a specific force like ‘F’ is applied within a smaller region, the pressure ‘P’ in the limited fluid will generate a larger force on a larger area compared to the initial force.
+            </p>
+            <p>
+                In this method, the applied pressure generates extremely large forces. This principle is used by several hydraulic systems. The major components of a hydraulic actuator mainly include a spool valve or pilot valve and the main or power cylinder.
+            </p>
+            <p>
+                The working of a hydraulic actuator can be described as follows: When a pressure difference is created in the two areas of the main cylinder, the translational movement of the piston occurs.
+            </p>
+            <p>
+                The main cylinder includes two regions and two chambers, which are separated by the main piston. The fluid supply rate within the cylinder can be controlled by the spool valve. This valve includes four ports, each connected to a different part of the system. The first two separate ports are connected to the drain region and fluid supply, while the other two are connected to the two chambers in the main cylinder.
+            </p>
+            <p>
+                Initially, the spool valve is at the neutral point, with no fluid flow in the main cylinder. When input displacement is ‘0’, the output displacement is also ‘0’. Once input displacement is given, the spool valve moves to the right, causing fluid to flow from the high-pressure source to the left chamber in the main cylinder. As a result, the force on the left chamber increases, generating an accelerating force that moves the load.
+            </p>
+            <p>
+                The load moves in the direction of the fluid flow. This process works as power amplification, as the force supplied to move the valve is much smaller compared to the generated force that moves the load.
+            </p>
+            <p id="targetParagraph5">
+            <p style="font-weight: bold;font-size: 18px">Hydraulic Actuator Advantages & Disadvantages</p>
+            <h3>Advantages</h3>
+            <ul class="advantages">
+                <li class="advantages-item">Simple design</li>
+                <li class="advantages-item">Inexpensive</li>
+                <li class="advantages-item">Strong construction</li>
+                <li class="advantages-item">High force capabilities</li>
+                <li class="advantages-item">Protection of the engine from overloads</li>
+                <li class="advantages-item">Quick change of operating modes with rotating parts</li>
+                <li class="advantages-item">Easy transformation from rotating to reciprocating motion</li>
+                <li class="advantages-item">Generate 25 times greater forces compared to pneumatic cylinders of the same size</li>
+                <li class="advantages-item">Can operate up to 4,000 psi</li>
+                <li class="advantages-item">Can hold pressure and torque stable</li>
+                <li class="advantages-item">Pumps and motors can be arranged at considerable distances with minimal power loss</li>
+            </ul>
+            <h3>Disadvantages</h3>
+            <ul class="disadvantages">
+                <li class="disadvantages-item">Inflexibility</li>
+                <li class="disadvantages-item">High maintenance requirements</li>
+                <li class="disadvantages-item">Sensitive to temperature variations</li>
+                <li class="disadvantages-item">Partial motion control capabilities</li>
+                <li class="disadvantages-item">Insufficient data collection capabilities</li>
+                <li class="disadvantages-item">Low operating efficiency</li>
+                <li class="disadvantages-item">Efficiency is low compared to other systems</li>
+                <li class="disadvantages-item">Operating conditions affect performance characteristics</li>
+                <li class="disadvantages-item">Requires complementary parts like liquid reservoir, pump, motor, heat exchangers, and release valves</li>
+                <li class="disadvantages-item">Liquid loss can reduce efficiency and cause hygiene issues, damaging surrounding components</li>
+            </ul>
+            <p id="targetParagraph6">
+            <p style="font-weight: bold;font-size: 18px">Hydraulic Actuator Advantages & Disadvantages</p>
+            <ul class="applications">
+                <li class="applications-item">High force-based applications</li>
+                <li class="applications-item">Crane drives, winches, self-driven cranes, excavators</li>
+                <li class="applications-item">Wheel motors in military vehicles</li>
+                <li class="applications-item">Feeder drives, agitator drives, mixers, roll mills</li>
+                <li class="applications-item">Trammels & kilns, drum drives for digesters</li>
+                <li class="applications-item">Shredders for cars, tires, drilling rigs</li>
+                <li class="applications-item">High-powered lawn trimmers and trench cutters</li>
+                <li class="applications-item">Hydraulic jack</li>
+                <li class="applications-item">Highly precise positioning for heavy loads</li>
+                <li class="applications-item">Hydraulic brake systems</li>
+                <li class="applications-item">Controlling closed-loop velocity</li>
+                <li class="applications-item">Hydraulic ram</li>
+                <li class="applications-item">Used as a sensor in various applications</li>
+            </ul>
+        </div>
+    </body>
+</html>

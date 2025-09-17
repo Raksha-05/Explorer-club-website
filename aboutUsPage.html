@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | ElectroYodha</title>
+    <style>
+        .mainHeader {
+            color: rgb(0, 0, 0);
+            text-align: center;
+            padding: 10px;
+            font-size: 30px;
+            font-family: 'Times New Roman', Times, serif;
+            font-weight: bolder;
+            display: flex; 
+            flex-direction: column; 
+            align-items: center;
+            position: relative;
+        }
+
+        .bodyAccessButtons {
+            border: none; 
+            font-weight: bold;
+            width: 150px;
+            height: 40px;
+            cursor: pointer;
+            font-family: 'Times New Roman', Times, serif;
+        }
+
+        .bodyAccessButtons:hover {
+            background-color: #a9a9a9c8;
+        }
+
+        .bodyAccessButtons:active {
+            box-shadow: 1px #666;
+            transform: translateY(2px);
+        }
+
+        .search-container {
+            position: absolute; 
+            top: 30px; 
+            right: 30px; 
+            display: flex; 
+            align-items: center;
+        }
+
+        .search-icon {
+            cursor: pointer;
+            width: 30px; 
+            height: 30px; 
+            border: none;
+            background: none;
+            padding: 0;
+            margin-left: 5px; 
+        }
+
+        .search-input {
+            display: none; 
+            padding: 10px;
+            font-size: 16px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            margin-left: 5px;
+        }
+
+        .search-container:focus-within .search-input {
+            display: inline-block; 
+        }
+
+        .electronicComponentsStyles {
+            padding-left: 50px;
+            margin-top: 20px;
+        }
+
+        .networkAnalysisStyles {
+            padding: 0px;
+            margin-top: 0px;
+        }
+        .zoom-img 
+        {
+            
+            overflow: hidden;
+        }
+
+        .zoom-img img 
+        {
+            transition: all .3s ease;
+        }
+
+        .zoom-img img:hover 
+        {
+            transform: scale(1.1);
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+        }
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+            background-color: #d3d0d0 ;
+            color: #333;
+            padding: 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+        h1, h2, h3 {
+            color: #004b8d;
+        }
+        .section {
+            margin-bottom: 30px;
+        }
+        .team-member {
+            margin-bottom: 10px;
+        }
+        ul {
+            padding-left: 20px;
+        }
+        .highlight {
+            background-color: #e2f0ff;
+            padding: 10px;
+            border-left: 4px solid #004b8d;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="mainHeader">
+        <a href="homePage.html">
+            <img src="electroYodha.png" width="440px" height="90px" alt="">
+        </a>
+        <p style="font-family: 'Times New Roman', Times, serif; font-size: 15px; margin-top: 0;">Environment to meet the hardware</p>
+        <div class="search-container" tabindex="0"> 
+            <input type="text" placeholder="Search" class="search-input">
+            <button class="search-icon">
+                <img src="searchIcon.png" alt="Search" style="width: 100%; height: 100%;">
+            </button>
+        </div>
+        <div style="text-align: center; padding: 10px;">
+            <button class="bodyAccessButtons" onclick="location.href='homePage.html'">Home</button>
+            <button class="bodyAccessButtons" onclick="location.href='downloadPage.html'">Downloads</button>
+            <button class="bodyAccessButtons" onclick="location.href='aboutUsPage.html'">About Us</button>
+            <button class="bodyAccessButtons" onclick="location.href='contactUsPage.html'">Contact Us</button>
+        </div>
+    </div>
+    <h1>🌐 About ElectroYodha</h1>
+    
+    <div class="section highlight">
+        <p><strong>ElectroYodha</strong> is a student-powered educational initiative dedicated to simplifying electronics education for learners at all levels. From understanding basic components to exploring Arduino applications, our goal is to make electronics engaging, accessible, and fun.</p>
+    </div>
+
+    <div class="section">
+        <h2>🎯 Our Mission</h2>
+        <p>We aim to be a digital knowledge hub covering topics such as:</p>
+        <ul>
+            <li>Core Electronic Components</li>
+            <li>Types and Functions of Sensors & Actuators</li>
+            <li>Basics of Power Supply Systems</li>
+            <li>Insights into Various Arduino Boards</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>👥 The Team Behind ElectroYodha</h2>
+
+        <h3>👨‍💼 Leadership</h3>
+        <p class="team-member"><strong>Thiyanand – Project Head & Organizer:</strong> Led the initiative, conducted selection exams, mentored the team, and coordinated both technical and soft skills training.</p>
+
+        <h3>💻 Core Contributors</h3>
+        <ul>
+            <li><strong>Chaithanya</strong> – Technical Developer</li>
+            <li><strong>Vijeth</strong> – Technical Guider</li>
+            <li><strong>Rukmini</strong> – Event Implementer</li>
+            <li><strong>Shreeraksha</strong> – Web Maker</li>
+            <li><strong>Rishikha</strong> – Technical Reporter</li>
+            <li><strong>Shraddha</strong> – Document Handler</li>
+            <li><strong>Preetha</strong> – Photography & Document Handler</li>
+            <li><strong>Anisha</strong> – Graphic Designer</li>
+        </ul>
+
+        <h3>🚀 Project Implementers</h3>
+        <ul>
+            <li>Shravya</li>
+            <li>Shravya LK</li>
+            <li>Shreerakha</li>
+            <li>Shreekrupa</li>
+            <li>Yasha</li>
+            <li>Bruthi</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>📚 What You'll Find on ElectroYodha</h2>
+        <ul>
+            <li>Easy-to-follow explanations of electronic components</li>
+            <li>Real-world examples of sensors and actuators</li>
+            <li>Clear breakdowns of power supply systems</li>
+            <li>Arduino board comparisons and guides</li>
+            <li>Visuals, diagrams, and student-created interactive content</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>🌟 A Message from the Team</h2>
+        <p><em>“ElectroYodha is more than just a website. It's a reflection of our passion for learning, our strength in teamwork, and our belief in sharing knowledge. We hope this platform inspires others to explore, build, and innovate.”</em></p>
+        <p>We thank everyone who supported us and invite you to explore ElectroYodha — where electronics becomes exciting, engaging, and easy to understand.</p>
+    </div>
+
+</body>
+</html>

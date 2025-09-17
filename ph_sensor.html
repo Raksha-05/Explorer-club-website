@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html>
+   <head>
+      <title>electroyodha.com</title>
+      <style>
+         .mainHeader {
+         color: rgb(0, 0, 0);
+         text-align: center;
+         padding: 10px;
+         font-size: 30px;
+         font-family: 'Times New Roman', Times, serif;
+         font-weight: bolder;
+         display: flex;
+         flex-direction: column;
+         align-items: center;
+         position: relative;
+         }
+         .bodyAccessButtons {
+         border: none;
+         font-weight: bold;
+         width: 150px;
+         height: 40px;
+         cursor: pointer;
+         font-family: 'Times New Roman', Times, serif;
+         }
+         .bodyAccessButtons:hover {
+         background-color: #a9a9a9c8;
+         }
+         .bodyAccessButtons:active {
+         box-shadow: 1px #666;
+         transform: translateY(2px);
+         }
+         .search-container {
+         position: absolute;
+         top: 30px;
+         right: 30px;
+         display: flex;
+         align-items: center;
+         }
+         .search-icon {
+         cursor: pointer;
+         width: 30px;
+         height: 30px;
+         border: none;
+         background: none;
+         padding: 0;
+         margin-left: 5px;
+         }
+         .search-input {
+         display: none;
+         padding: 10px;
+         font-size: 16px;
+         border: 1px solid #ccc;
+         border-radius: 5px;
+         margin-left: 5px;
+         }
+         .search-container:focus-within .search-input {
+         display: inline-block;
+         }
+         .electronicComponentsStyles {
+         padding-left: 50px;
+         margin-top: 20px;
+         }
+         .networkAnalysisStyles {
+         padding: 0px;
+         margin-top: 0px;
+         }
+         .clickable {
+         cursor: pointer;
+         }
+         .question p:hover{
+         color: #007bff;
+         }
+         .spacer {
+         height: 0px;
+         }
+         .head{
+         background: #6b6868;
+         color: #fcf6f6;
+         padding: 50px;
+         text-align: center;
+         font-size: 56px;
+         font-weight: bold;
+         margin-top: 0;
+         margin-bottom: 0;
+         }
+         .targetParagraph{
+         text-align: left;
+         background: #fff;
+         padding: 20px;
+         margin-top: 20px;
+         border-radius: 5px;
+         cursor: pointer;
+         }
+         .targetParagraph1{
+         text-align: left;
+         background: #fff;
+         padding: 20px;
+         margin-top: 20px;
+         border-radius: 5px;
+         cursor: pointer;
+         }
+         .targetParagraph2{
+         text-align: left;
+         background: #fff;
+         padding: 20px;
+         margin-top: 20px;
+         border-radius: 5px;
+         cursor: pointer;
+         }
+         .targetParagraph3{
+         text-align: left;
+         background: #fff;
+         padding: 20px;
+         margin-top: 20px;
+         border-radius: 5px;
+         cursor: pointer;
+         }
+         .targetParagraph4{
+         text-align: left;
+         background: #fff;
+         padding: 20px;
+         margin-top: 20px;
+         border-radius: 5px;
+         cursor: pointer;
+         }
+         .targetParagraph5{
+         text-align: left;
+         background: #fff;
+         padding: 20px;
+         margin-top: 20px;
+         border-radius: 5px;
+         cursor: pointer;
+         }
+         .targetParagraph6{
+         text-align: left;
+         background: #fff;
+         padding: 20px;
+         margin-top: 20px;
+         border-radius: 5px;
+         cursor: pointer;
+         }
+         .targetParagraph7{
+         text-align: left;
+         background: #fff;
+         padding: 20px;
+         margin-top: 20px;
+         border-radius: 5px;
+         cursor: pointer;
+         }
+         .question{
+         background: rgb(242, 240, 240);
+         padding: 20px;
+         box-shadow: 5px 5px 10px rgba(148, 49, 10, 0.1);
+         border-radius: 5px;
+         margin: 20px auto;
+         border: 2px solid rgb(244, 243, 243);
+         text-align: left;
+         margin-top: 0;
+         }
+         .container {
+         width: 80%;
+         margin: 0;
+         text-align: center;
+         padding: 20px;
+         }
+         body{
+         font-family: 'Times New Roman', Times, serif;
+         margin: 0;
+         padding: 0;
+         background-color: #d3d0d0;
+         }
+         .answer{
+         background-color: white;
+         }
+      </style>
+      <script>
+         function scrollToParagraph() {
+         document.getElementById('targetParagraph').scrollIntoView({ behavior: 'smooth' });
+         }
+         function scrollToParagraph1() {
+         document.getElementById('targetParagraph1').scrollIntoView({ behavior: 'smooth' });
+         }
+         function scrollToParagraph2() {
+         document.getElementById('targetParagraph2').scrollIntoView({ behavior: 'smooth' });
+         }
+         function scrollToParagraph3() {
+         document.getElementById('targetParagraph3').scrollIntoView({ behavior: 'smooth' });
+         }
+         function scrollToParagraph4() {
+         document.getElementById('targetParagraph4').scrollIntoView({ behavior: 'smooth' });
+         }
+         function scrollToParagraph5() {
+         document.getElementById('targetParagraph5').scrollIntoView({ behavior: 'smooth' });
+         }
+         function scrollToParagraph6() {
+         document.getElementById('targetParagraph6').scrollIntoView({ behavior: 'smooth' });
+         }
+         function scrollToParagraph7() {
+         document.getElementById('targetParagraph7').scrollIntoView({ behavior: 'smooth' });
+         }
+         
+      </script>
+   </head>
+   <body>
+      <div class="mainHeader">
+         <a href="homePage.html">
+         <img src="electroYodha.png" width="440px" height="90px" alt="">
+         </a>
+         <p style="font-family: 'Times New Roman', Times, serif; font-size: 15px; margin-top: 0;">Environment to meet the hardware</p>
+         <div class="search-container" tabindex="0">
+            <input type="text" placeholder="Search" class="search-input">
+            <button class="search-icon">
+            <img src="searchIcon.png" alt="Search" style="width: 100%; height: 100%;">
+            </button>
+         </div>
+      </div>
+      <div>
+      <p class="head">PH Sensor</p>
+      <div style=" margin-left: 100px; margin-right:100px;">
+         <p style="font-size: 16px;" class="container">
+         <div class="question">
+            <p><span class="clickable" onclick="scrollToParagraph()"> What is a pH sensor?</span></p>
+            <div class="spacer"></div>
+            <hr style="margin: 0;">
+            <p><span class="clickable" onclick="scrollToParagraph1()">Importance of pH sensors:</span></p>
+            <div class="spacer"></div>
+            <hr style="margin: 0;">
+            <p><span class="clickable" onclick="scrollToParagraph2()">Applications of pH sensors</span></p>
+            <div class="spacer"></div>
+            <hr style="margin: 0;">
+            <p><span class="clickable" onclick="scrollToParagraph3()">Types of pH Sensors</span></p>
+            <div class="spacer"></div>
+            <hr style="margin: 0;">
+            <p><span class="clickable" onclick="scrollToParagraph4()"> Differential pH Sensors</span></p>
+            <div class="spacer"></div>
+            <hr style="margin: 0;">
+            <p><span class="clickable" onclick="scrollToParagraph5()"> Laboratory pH Sensors </span></p>
+            <div class="spacer"></div>
+            <hr style="margin: 0;">
+            <p><span class="clickable" onclick="scrollToParagraph6()"> Process pH Sensors </span></p>
+            <div class="spacer"></div>
+            <hr style="margin: 0;">
+            <p><span class="clickable" onclick="scrollToParagraph7()"> Ion-Selective Electrodes</span></p>
+            <div class="spacer"></div>
+            <hr style="margin: 0;">
+            <p><span class="clickable" onclick="scrollToParagraph8()">Types of Ion-Selective Membranes</span></p>
+            <div class="spacer"></div>
+            <hr style="margin: 0;">
+         </div>
+         <div style="background-color: white;padding-left: 30px;padding-top: 30px;padding-bottom: 30px;">
+            <p id="targetParagraph">
+            <p style="font-weight: bold;font-size: 18px">
+            <h3> What is a pH sensor?</h3>
+            </p>
+            <ul>
+               <br>	A pH sensor is a device used to measure the acidity or alkalinity of water and other solutions.
+               <br>	It helps ensure the safety and quality of products in various industries.
+            </ul>
+            </p>
+            <p id="targetParagraph1">
+            <p style="font-weight: bold;font-size: 18px">
+            </p>
+            <ul>
+               <br>
+               <h3> Importance of pH sensors:</h3>
+               <br> •	Widely used in water testing, wastewater treatment, and manufacturing plants.
+               <br> •	Helps monitor and control processes to prevent damage or poor product quality.
+               <br> pH Scale:
+               <br> •	Ranges from 0 to 14:
+               <br>	pH 7 = Neutral (e.g., pure water)
+               <br>pH smallerthen 7 = Acidic (e.g., stomach acid, pH 2)
+               <br>pH greaterthen 7 = Alkaline (e.g., toothpaste, pH 8-9)
+               <br> Real-life examples:
+               <br>•Toothpaste has a slightly alkaline pH (around 8-9).
+               <br>•	Stomach acid is strongly acidic (around pH 2).
+            </ul>
+            </p>
+            <p id="targetParagraph2">
+            <p style="font-weight: bold;font-size: 18px">.
+            <h3>  Applications of pH sensors:</h3>
+            </p>
+            <ul>
+               <br>Compliance: Soft and compliant, allowing deformation and movement like biological 
+               <br>tissues:Noiseless Operation: Operate quietly, unlike many other actuators.
+               <br>Lightweight and Flexible: Suitable for applications where size and weight are critical.
+               <br>Low Power Consumption: Can operate with low power requirements. 
+               <br>Fast Response Times: Some EAP actuators, like dielectric elastomers, have very fast 
+               <br>response times: Large Strain Capabilities: Certain EAP actuators can generate large strains.
+               <br>Self-Healing: Some EAP materials have self-healing properties, making them more durable.
+            </ul>
+            </p>
+            <p id="targetParagraph3">
+            <p style="font-weight: bold;font-size: 18px">
+            <h3> Types of pH Sensors</h3>
+            </p>
+            <ul>
+               <br>
+               <h3> 1. Combination pH Sensors</h3>
+               <br> •	Contains two electrodes:
+               <br>Measuring electrode: detects changes in pH.
+               <br>Reference electrode: provides a stable signal.
+               <br> •	Commonly used in many types of pH sensors.
+               <h3>2. Differential pH Sensors</h3>
+               <br> •	Has three electrodes:
+               <br>Includes a metal ground electrode.
+               <br>Designed to prevent reference fouling (damage or contamination of the reference electrode).
+               <br>Suitable for harsher or industrial environments.
+               <h3>3. Laboratory pH Sensors</h3>
+               <br> •	Made using combination sensor design.
+               <br> •	Comes in plastic or 12mm glass bodies.
+               <br>•Used in lighter applications like:
+               <br>Pool monitoring
+               <br>Environmental sampling
+               <h3> 4. Process pH Sensors</h3>
+               <br> •	Also based on combination sensor design.
+               <br>•Built with large and durable bodies.
+               <br>•Includes process connection for continuous pH monitoring in industrial setups.
+            </ul>
+            </p>
+            <p id="targetParagraph4">
+            <p style="font-weight: bold;font-size: 18px">
+            <h3>Differential pH Sensors</h3>
+            </p>
+            <ul>
+               <br> 
+               <h3>1. Structure:</h3>
+               <br>•	Contains three electrodes:
+               <br> o	Measuring electrode (detects pH)
+               <br> o	Reference electrode (provides stable signal)
+               <br> o	Metal ground electrode (extra protection)
+               <h3>2. Difference from Combination Sensors:</h3>
+               <br> •	Combination sensors have only two electrodes.
+               <br> •	Differential sensors include a third (ground) electrode, making them more durable.
+               <h3>3. Function of the Third Electrode:</h3>
+               <br>•	Acts as a buffer for the measuring electrode.
+               <br>•Helps prevent reference fouling (contamination or degradation of the reference).
+               <br>•Maintains accurate readings even if contamination occurs.
+               <h3> 4. Applications:</h3>
+               <br> •	Ideal for heavy-duty use.
+               <br> •	Commonly used in wastewater and industrial environments.
+               <br> •	Long-lasting and more reliable in harsh conditions.
+               </p>
+               <img src="ph_sensors.jpg"height="230px" width="350px" style="margin-left:35%;">
+               <p>
+               <h3> There are 3 main series of differential sensors:</h3>
+               <br>1.	SD7000 Series
+               <br>2.	SD7420 Series
+               <br>3.	SD7500 Series
+               <h2>Common Features:</h2>
+               <br>•	All offer reliable pH measurement.
+               <br>•	Designed for accurate water quality monitoring.
+               <br>•	Each series has additional features suited for specific needs.
+            </ul>
+            </p>      
+            <p id="targetParagraph5">
+            <p style="font-weight: bold;font-size: 18px">
+            <h3>Laboratory pH Sensors </h3>
+            </p>
+            <ul>
+            <p><br> 
+            <h3>1. Design:</h3>
+            <br>•	Based on combination pH sensor technology.
+            <br>•	Housed in plastic or 12mm glass bodies.
+            <h3>2. Applications:</h3>
+            <br>•	Used in lightweight and less harsh settings, like:
+            <br> o	Research and education
+            <br> o	Swimming pool monitoring
+            <br> o	Environmental sampling
+            <h3>3. Advantages:</h3>
+            <br> •	Lightweight and versatile.
+            <br>•	Customizable:
+            <br>o	Junctions
+            <br>o	Cables
+            <br> o	Sensor fill
+            <h3> 4. Ideal for:</h3>
+            <br> •	Users needing flexible and easy-to-use sensors for non-industrial applications.
+            </p>
+            <img src="diff_phsensors.jpg"height="230px" width="350px" style="margin-left:35%;">
+            <p>
+               <br>
+            <h3> 1. Basic Sensors (e.g., pH1000):</h3>
+            <br> •	Simple and durable
+            <br> •	Easy to use
+            <br> •	Ideal for:
+            <br> o	Swimming pools
+            <br>  o	Aquariums
+            <br> o	Hydroponics
+            <h3> 2. Advanced Sensors (e.g., pH2000):</h3>
+            <br> •	Suitable for varied sample types
+            <br>  •	More versatile than basic models
+            <br>  •	Perfect for:
+            <br>  o	Wastewater testing
+            <br>  o	Environmental sampling
+            <h3> 3. Research-Grade Sensors (e.g., pH3000):</h3>
+            <br>  •	Designed for high-precision work
+            <br> •	Works well with low ionic strength samples
+            <br>  •	Used in:
+            <br>  o	Drinking water testing
+            <br>  o	Pharmaceutical applications
+            </p>
+            </u1>
+            <p id="targetParagraph6">
+            <p style="font-weight: bold;font-size: 18px">
+            <h3>Process pH Sensors</h3>
+            </p>
+            <ul>
+               <br>
+               <h3>1. Design:</h3>
+               <br>•	Based on combination sensor technology.
+               <br>•	Built with larger and highly durable bodies.
+               <br>•	Includes a process connection for easy installation.
+               <br>
+               <h3>2. Main Features:</h3>
+               <br>•	Suitable for continuous pH monitoring.
+               <br>•	Can be:
+               <br>o	Placed into tanks
+               <br>o	Mounted directly into pipes
+               <h3>3. Applications:</h3>
+               <br>•	Used for:
+               <br>o	Industrial source water
+               <br>o	Process water
+               <br>o	Wastewater monitoring
+               <h3>4. Categories of Process Sensors:</h3>	
+               <h3>1. Moderate Sensors</h3>
+               <br>o	For less demanding environments.
+               <h3>2. Moderate to Heavy-Duty Sensors</h3>
+               <br>o	Can handle more challenging industrial conditions.	
+               <h3>3. Heavy-Duty / Coating Sensors</h3>
+               <br>o	Highly robust
+               <br>o	Can be equipped with flat bulb glass (considered a self-cleaning design).
+               </p>
+               <img src="sen.jpg" height="230px" width="350px" style="margin-left:35%;">
+               <p>
+                  <br> 
+               <h3>Choosing the Right Process pH Sensor - Key Models</h3>
+               <h3>1. SD7000 Series (Heavy-Duty)</h3>
+               <br>•	Ideal for eliminating ground loop errors.
+               <br>•	Uses differential measurement technique.
+               <br>•	Best for harsh industrial environments.
+               <h3>2. S8000 Series (Moderate to Heavy-Duty)</h3>
+               <br>•	Allows quick cartridge replacement.
+               <br>•	Offers economical maintenance.
+               <br> •	Good balance of durability and convenience.
+               <h3>3. S272CD Sensor (Moderate)</h3>
+               <br>•	Comes with integrated cable assembly.
+               <br>•	Designed for easy and simple use.
+               <br>•	Best for less demanding applications.
+               <h3>Tip for Selection:</h3>
+               <br>•	First, identify your pH measurement needs (e.g., environment, frequency, maintenance requirements).
+               <br>•	Then choose the sensor series that matches those needs.
+            </ul>
+            <p id="targetParagraph7">
+            <p style="font-weight: bold;font-size: 18px">
+            <h3>Ion-Selective Electrodes</h3>
+            </p>
+            <ul>
+               <br>Ion-Selective Electrode (ISE) - Overview
+               <br>•	Also known as Specific Ion Electrode (SIE).
+               <br>•	Potentiometric sensor that measures ion activity in a solution.
+               <br>•	Converts ion concentration into electrical potential.
+               <br>•	Common in biology, chemistry, environmental science, and agriculture.
+              
+               <br>
+               <h3>Working Principle</h3>
+               <br>•	Based on Nernst equation - voltage depends on the logarithm of ionic activity.
+               <br>•	Made of a selective membrane that allows specific ions to pass through.
+               <br>•	Measures potential difference between:
+               <br>o	Internal reference electrode
+               <br>o	External reference electrode
+               </p>
+               <img src="ion_selsec.png"height="230px" width="350px" style="margin-left:35%;">
+               <br>General set-up of ion-selective electrode highlighting the internal and external reference electrodes, voltmeter, and analyte solution.
+               <p>
+                  <br>Cell Potential Formula
+                  <br>E<sub>cell</sub> = E<sub>ISE</sub> -E<sub>ref</sub>
+                  <br>•	EISE = internal reference potential + membrane potential (Em)
+                  <br>•	Eref = potential of external reference electrode
+                  ________________________________________
+                  <br>Common Reference Electrodes
+                  <br>
+               <h3>1.	Standard Hydrogen Electrode (SHE)</h3>
+               <br>o	Potential = 0 V
+               <br>o	Uses H₂ gas and Pt wire
+               <br>
+               <h3>2.	Saturated Calomel Electrode (SCE)</h3>
+               <br> o	Contains Hg/Hg₂Cl₂ paste in KCl
+               <br>o	Less preferred due to mercury toxicity
+               <br>
+               <h3>3.	Silver/Silver Chloride Electrode (Ag/AgCl)</h3>
+               <br>o	Most commonly used due to safety and stability
+               </p>
+               <img src="com_ref.png" height="230px" width="350px" style="margin-left:35%;">
+               <br>Common reference electrodes for ion-selective electrode systems: Standard Hydrogen Electrode (left), Ag/AgCl Reference Electrode (middle), and Standard Calomel Electrode
+               </p>
+            </ul>
+            <p id="targetParagraph8">
+            <p style="font-weight: bold;font-size: 18px">
+            <h3>Types of Ion-Selective Membranes</h3>
+            </p>
+            <ul>
+               <br> Types of Ion-Selective Membranes
+               <br> 
+               <h3>1.	Glass Membranes</h3>
+               <br>o	Good for H⁺, Na⁺, Ag⁺
+               <br>o	Used in pH electrodes
+               <br> 
+               <h3>2.	Crystalline Membranes</h3>
+               <br> o	Made from LaF₃ crystals
+               <br> o	Good for F⁻, Pb²⁺, Cd²⁺
+               <br> o	High selectivity, no internal solution needed
+               <br>
+               <h3>3.	Ion-Exchange Resin Membranes</h3>
+               <br>o	Organic polymers with specific resins
+               <br>o	Commonly used, but low durability
+               <br> o	Example: K⁺ electrode with valinomycin
+               <br> 
+               <h3>4.	Enzyme Electrodes</h3>
+               <br> o	Combine enzyme reaction + ion-selective detection
+               <br> o	Detects reaction products like H⁺ or OH⁻
+               <br> o	Example: Glucose-selective electrode
+               <br>
+               <h3>Alkali Metal ISEs</h3>
+               <br>•	Specialized electrodes for Li⁺, Na⁺, K⁺, Rb⁺, Cs⁺
+               <br>  •	Use molecular cavities to fit specific ion sizes
+               <br> •	Valinomycin is used for detecting K⁺
+            </ul>
+         </div>
+         </p>
+      </div>
+   </body>
+</html>

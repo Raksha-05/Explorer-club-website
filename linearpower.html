@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>electroyodha.com</title>
+    <style>
+        .mainHeader {
+            color: rgb(0, 0, 0);
+            text-align: center;
+            padding: 10px;
+            font-size: 30px;
+            font-family: 'Times New Roman', Times, serif;
+            font-weight: bolder;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            position: relative;
+        }
+ 
+        .bodyAccessButtons {
+            border: none;
+            font-weight: bold;
+            width: 150px;
+            height: 40px;
+            cursor: pointer;
+            font-family: 'Times New Roman', Times, serif;
+        }
+ 
+        .bodyAccessButtons:hover {
+            background-color:  #a9a9a9c8;
+        }
+ 
+        .bodyAccessButtons:active {
+            box-shadow: 1px  #666;
+            transform: translateY(2px);
+        }
+ 
+        .search-container {
+            position: absolute;
+            top: 30px;
+            right: 30px;
+            display: flex;
+            align-items: center;
+        }
+ 
+        .search-icon {
+            cursor: pointer;
+            width: 30px;
+            height: 30px;
+            border: none;
+            background: none;
+            padding: 0;
+            margin-left: 5px;
+        }
+ 
+        .search-input {
+            display: none;
+            padding: 10px;
+            font-size: 16px;
+            border: 1px solid  #ccc;
+            border-radius: 5px;
+            margin-left: 5px;
+        }
+ 
+        .search-container:focus-within .search-input {
+            display: inline-block;
+        }
+ 
+        .electronicComponentsStyles {
+            padding-left: 50px;
+            margin-top: 20px;
+        }
+ 
+        .networkAnalysisStyles {
+            padding: 0px;
+            margin-top: 0px;
+        }
+    </style>
+</head>
+<body>
+    <div class="mainHeader">
+        <a href="homePage.html">
+            <img src="electroYodha.png" width="440px" height="90px" alt="">
+        </a>
+        <p style="font-family: 'Times New Roman', Times, serif; font-size: 15px; margin-top: 0;">Environment to meet the hardware</p>
+        <div class="search-container" tabindex="0">
+            <input type="text" placeholder="Search" class="search-input">
+            <button class="search-icon">
+                <img src="searchIcon.png" alt="Search" style="width: 100%; height: 100%;">
+            </button>
+        </div>
+    </div>
+</body>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Battery</title>
+    <style>
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            margin: 0;
+            padding: 0;
+            background-color: #d3d0d0 ;
+        }
+        .container {
+            width: 80%;
+            margin: auto;
+            text-align: center;
+            padding: 20px;
+            background: #ffffff;
+        }
+        header {
+            background:  #7e7d7d;
+            color:  #fcf6f6;
+            padding: 20px;
+            text-align: center;
+            font-size: 24px;
+        }
+        .questions {
+            background: rgb(242, 240, 240);
+            padding: 20px;
+            box-shadow: 5px 5px 10px rgba(148, 49, 10, 0.1);
+            border-radius: 5px;
+            margin: 20px auto;
+            border: 2px solid rgb(244, 243, 243);
+            text-align: left;
+        }
+        .questions a {
+            display: block;
+            padding: 10px;
+            text-decoration: none;
+            color: #0c0b0b;
+            border-bottom: 1px solid #ccc;
+        } .questions a:last-child {
+            border-bottom: none;
+       
+        }
+        .questions a:hover {
+            color: #007bff;
+        }
+        .answers {
+            text-align: left;
+            background:  #fff;
+            padding: 20px;
+            margin-top: 20px;
+            border-radius: 5px;
+        }
+        .highlight {
+            background-color: rgb(185, 185, 183);
+            transition: background-color 0.5s ease-in-out;
+        }
+    </style>
+</head>
+<body>
+        <header>
+            <h1> REGULATED POWER SUPPLY</h1>
+        </header>
+        <div class="container">
+            <div class="questions">
+                <a href="#1. What is a Regulated Power Supply?">1. What is a Regulated Power Supply?</a>
+                <a href="#2. Why is regulation important in a power supply?">2. Why is regulation important in a power supply?</a>
+                <a href="#3. What are the main components of a regulated power supply?">3. What are the main components of a regulated power supply?
+                </a>
+                <a href="#4. What is the function of a transformer in RPS?">4. What is the function of a transformer in RPS?</a>
+                <a href="#5. What is the role of a rectifier? ">5. What is the role of a rectifier?</a>
+                <a href="#6. Why is a filter used in a power supply?">6. Why is a filter used in a power supply?</a>
+                <a href="#7. What is the difference between linear and switching regulators?">7. What is the difference between linear and switching regulators?</a>
+                <a href="#8.Can a regulated power supply be used for both AC and DC loads?">8.Can a regulated power supply be used for both AC and DC loads?</a>
+            </div>
+        </div>
+        <div class="answers">
+        <h2 id="1. What is a Regulated Power Supply?">1. What is a Regulated Power Supply?</h2>
+        <p>A regulated power supply is an electronic device that provides a constant output voltage regardless of changes in input voltage or load current.</p>
+        <h2 id="2. Why is regulation important in a power supply?">2. Why is regulation important in a power supply?</h2>
+        <p>Regulation ensures that sensitive electronic devices receive a steady voltage, preventing malfunction or damage due to voltage fluctuations.</p>
+        <h2 id="3. What are the main components of a regulated power supply?">3. What are the main components of a regulated power supply?</h2>
+        <p> Transformer
+            Rectifier
+            Filter
+            Voltage Regulator
+        </p>
+        <h2 id="4. What is the function of a transformer in RPS?"> 4. What is the function of a transformer in RPS? </h2>
+        <p>It steps up or steps down the AC voltage and provides electrical isolation between the power source and the load.</p>
+        <h2 id="5. What is the role of a rectifier? ">5. What is the role of a rectifier? </h2>
+        <p>It converts alternating current (AC) into direct current (DC).</p>
+        <h2 id="6. Why is a filter used in a power supply?">6. Why is a filter used in a power supply?</h2>
+        <p>To smooth the pulsating DC from the rectifier and reduce voltage ripple.</p>
+        <h2 id="7. What is the difference between linear and switching regulators?">7. What is the difference between linear and switching regulators?</h2>
+        <p>Linear regulators are simple and low-noise but less efficient.
+            Switching regulators are highly efficient but can produce high-frequency noise.
+        </p>
+        <h2 id="8.Can a regulated power supply be used for both AC and DC loads?">8.Can a regulated power supply be used for both AC and DC loads?</h2>
+        <p>No, it is designed specifically for DC loads only.</p>
+        <h1 class="link-heading" onclick="toggleSection(' Regulated Power Supply (RPS)')"> Regulated Power Supply (RPS)</h1>
+        <div id=" Regulated Power Supply (RPS)" class="info-box">
+            <P>
+            <li>A regulated power supply is an electronic circuit that provides a constant and stable voltage output regardless of changes in input voltage or load conditions.
+                It is commonly used to power electronic devices that require a specific, steady voltage.
+            </li>
+            </P>
+            <p>
+                <b> Key Components of a Regulated Power Supply:</b>
+            </p>
+            <p>
+                <b>Transformer</b>
+                Steps up or steps down the input AC voltage.
+                Provides electrical isolation from the main supply.
+            </p>
+            <p>
+                <b>Rectifier</b>
+                Converts AC (alternating current) to DC (direct current).
+                Types: Half-wave, Full-wave, and Bridge Rectifier.
+            </p>
+            <p>
+                <b>Filter</b>
+                Smooths out the ripples in the rectified DC.
+                Usually consists of capacitors or inductors.
+            </p>
+            <p>
+                <b>Voltage Regulator</b>
+                Maintains a constant output voltage despite variations in input or load.
+                Can be linear (e.g., 7805) or switching (e.g., buck or boost converters).
+            </p>
+        </div>
+        <h1 class="link-heading" onclick="toggleSection(' Types of Regulated Power Supplies:')"> Types of Regulated Power Supplies:</h1>
+        <div id=" Types of Regulated Power Supplies:" class="info-box">
+            <p>
+                <b>Linear Regulated Power Supply</b><br>
+                Simple design.<br>
+                Low noise.<br>
+                Less efficient (excess energy is lost as heat).<br>
+            </p>
+            <p>   
+                <b>Switching Regulated Power Supply</b><br>
+                High efficiency.<br>
+                Can step up or step down voltage.<br>
+                Slightly more complex and can introduce noise.<br>
+            </p>
+        </div>
+        <h1 class="link-heading" onclick="toggleSection('  Applications:')">  Applications:</h1>
+        <div id="  Applications:" class="info-box">
+            <p>
+                1. Microcontroller and microprocessor systems<br>
+                2. Lab testing and measurements<br>
+                3. Mobile chargers and computer power supplies<br>
+                4. Medical instruments<br>
+                5. Communication equipment<br>
+            </p>
+        </div>
+        <h1 class="link-heading" onclick="toggleSection('Main Components of a Regulated Power Supply:')">Main Components of a Regulated Power Supply:</h1>
+        <div id="Main Components of a Regulated Power Supply:" class="info-box">
+            <p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Component </th>
+                        <th> Function</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td> Transformer</td>
+                        <td> Step up/down AC voltage, isolation</td>
+                    </tr>
+                    <tr>
+                        <td> Rectifier</td>
+                        <td> Convert AC to pulsating DC</td>
+                    </tr>
+                    <tr>
+                        <td> Filter	 </td>
+                        <td> Smooth out the ripples</td>
+                    </tr>
+                    <tr>
+                        <td>Voltage Regulator</td>
+                        <td> Provide steady DC voltage</td>
+                    </tr>
+                    <tr>
+                        <td> Capacitor</td>
+                        <td> Store charge, filter out noise</td>
+                    </tr>
+                    <tr>
+                        <td> Heat Sink </td>
+                        <td> Dissipate heat from regulators</td>
+                    </tr>
+                </tbody>
+            </table>
+            </p>
+        </div>
+        <h1 class="link-heading" onclick="toggleSection(' Types of Regulated Power Supply ')"> Types of Regulated Power Supply</h1>
+        <div id=" Types of Regulated Power Supply " class="info-box">
+            <p>
+                <b> Linear Regulated Power Supply</b><br>
+            <li>Uses linear regulators.</li>
+            <br>
+            <li>Simple, low-noise, but less efficient.</li>
+            <br>
+            <li>Example: 7805 IC for +5V output.</li>
+            <br>
+            </p>
+            <p>
+                <b>Switch Mode Power Supply (SMPS)</b>
+            <li>Uses high-speed switching and inductors.<br></li>
+            <li>Very efficient, compact, but noisier.<br></li>
+            <li>Can step-up or step-down voltage.<br></li>
+            <li>Used in phone chargers, computer PSUs, etc.<br></li>
+            </p>
+            <p>
+                <b>Zener Diode Regulated Supply</b>
+            <li>Uses a Zener diode in reverse breakdown to maintain a fixed voltage.</li>
+            <li>Suitable for low-current applications.</li>
+            </p>
+        </div>
+        <h1 class="link-heading" onclick="toggleSection('Advantages and Disadvantage of Regulated Power Supply')"> Advantages and Disadvantage of Regulated Power Supply </h1>
+        <div id="Advantages and Disadvantage of Regulated Power Supply"class="info-box">
+            <p>
+                <b>Advantages</b>
+            <li>Provides constant voltage</li>
+            <li>Protects circuits from voltage fluctuations</li>
+            <li>Increases the reliability and lifespan of electronic devices</li>
+            <li>Can supply both low and high currents depending on design</li>
+            </p>
+            <p>
+                <b>Disadvantages</b>
+            <li>Linear types can waste power as heat (inefficient)</li>
+            <li>Complex regulated supplies may be expensive</li>
+            <li>SMPS may produce high-frequency noise affecting sensitive circuits</li>
+            </p>
+        </div>
+        <h1 class="link-heading" onclick="toggleSection('Conclusion')">Conclusion </h1>
+        <div id="Conclusion"class="info-box">
+            <p>
+                In conclusion, a regulated linear power supply is a crucial component in modern electronics,
+                providing a stable and precise DC output voltage that is essential for powering sensitive circuits and devices. 
+                By utilizing a linear voltage regulator, it effectively regulates the output voltage, ensuring a consistent and dependable 
+                power source for a wide range of applications. The advantages of a regulated linear power supply, including low noise, high accuracy,
+                and reliability, make it an ideal choice for various industries, such as industrial control systems, laboratory equipment, medical devices, and audio equipment.
+                Its ability to provide a clean and stable power output ensures the optimal performance and longevity of electronic devices, making it a vital component in many
+                modern technologies. Overall, the regulated linear power supply plays a significant role in ensuring the reliability and efficiency of electronic systems, and its importance cannot be overstated."
+            </p>
+        </div>
+        <script>
+            document.querySelectorAll(".questions a").forEach(link => {
+            link.addEventListener("click", function(event) {
+                event.preventDefault();
+                let targetId = this.getAttribute("href").substring(1);
+                let targetElement = document.getElementById(targetId);
+                
+                document.querySelectorAll(".answers h2").forEach(el => {
+                    el.classList.remove("highlight");
+                });
+            
+                targetElement.scrollIntoView({ behavior: "smooth", block: "start" });
+            
+                setTimeout(() => {
+                    targetElement.classList.add("highlight");
+                }, 500);
+            
+                setTimeout(() => {
+                    targetElement.classList.remove("highlight");
+                }, 2000);
+            });
+            });   
+            function toggleSubSection(id) {
+                var element = document.getElementById(id);
+                if (element) {
+                    element.style.display = element.style.display === "none" ? "block" : "none";
+                }
+            }
+            
+            function toggleSection(id) {
+                var element = document.getElementById(id);
+                if (element) {
+                    element.style.display = element.style.display === "none" ? "block" : "none";
+                }
+            }
+        </script>
+    </body>
+</html>
